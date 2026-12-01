@@ -2924,17 +2924,7 @@
           "BP3"
         ],
         "exit": "Exit A",
-        "distance": 482
-      },
-      {
-        "id": "choa-chu-kang",
-        "name": "Choa Chu Kang",
-        "codes": [
-          "NS4",
-          "BP1"
-        ],
-        "exit": "MRT Exit B",
-        "distance": 871
+        "distance": 487
       },
       {
         "id": "bukit-panjang",
@@ -2944,7 +2934,17 @@
           "BP6"
         ],
         "exit": "MRT Exit A",
-        "distance": 873
+        "distance": 867
+      },
+      {
+        "id": "choa-chu-kang",
+        "name": "Choa Chu Kang",
+        "codes": [
+          "NS4",
+          "BP1"
+        ],
+        "exit": "MRT Exit B",
+        "distance": 876
       }
     ]
   },
@@ -5099,7 +5099,7 @@
           "BP2"
         ],
         "exit": "Exit A",
-        "distance": 254
+        "distance": 255
       },
       {
         "id": "choa-chu-kang",
@@ -5118,7 +5118,7 @@
           "BP3"
         ],
         "exit": "Exit A",
-        "distance": 689
+        "distance": 690
       }
     ]
   },
@@ -5576,7 +5576,7 @@
           "BP2"
         ],
         "exit": "Exit A",
-        "distance": 337
+        "distance": 336
       },
       {
         "id": "choa-chu-kang",
@@ -5595,7 +5595,7 @@
           "BP3"
         ],
         "exit": "Exit A",
-        "distance": 801
+        "distance": 800
       }
     ]
   },
@@ -5662,7 +5662,7 @@
           "BP2"
         ],
         "exit": "Exit A",
-        "distance": 405
+        "distance": 404
       },
       {
         "id": "choa-chu-kang",
@@ -5672,7 +5672,7 @@
           "BP1"
         ],
         "exit": "MRT Exit B",
-        "distance": 644
+        "distance": 643
       },
       {
         "id": "keat-hong",
@@ -5681,7 +5681,7 @@
           "BP3"
         ],
         "exit": "Exit A",
-        "distance": 865
+        "distance": 864
       }
     ]
   },
@@ -5705,7 +5705,7 @@
           "BP2"
         ],
         "exit": "Exit A",
-        "distance": 422
+        "distance": 429
       },
       {
         "id": "choa-chu-kang",
@@ -5715,7 +5715,7 @@
           "BP1"
         ],
         "exit": "MRT Exit B",
-        "distance": 708
+        "distance": 743
       },
       {
         "id": "keat-hong",
@@ -5724,7 +5724,7 @@
           "BP3"
         ],
         "exit": "Exit A",
-        "distance": 853
+        "distance": 838
       }
     ]
   },
@@ -5748,7 +5748,7 @@
           "BP2"
         ],
         "exit": "Exit A",
-        "distance": 479
+        "distance": 478
       },
       {
         "id": "choa-chu-kang",
@@ -5791,7 +5791,7 @@
           "BP2"
         ],
         "exit": "Exit A",
-        "distance": 493
+        "distance": 500
       },
       {
         "id": "choa-chu-kang",
@@ -5801,7 +5801,7 @@
           "BP1"
         ],
         "exit": "MRT Exit B",
-        "distance": 713
+        "distance": 720
       },
       {
         "id": "keat-hong",
@@ -5810,7 +5810,7 @@
           "BP3"
         ],
         "exit": "Exit A",
-        "distance": 945
+        "distance": 951
       }
     ]
   },
@@ -5988,7 +5988,7 @@
           "BP2"
         ],
         "exit": "Exit A",
-        "distance": 497
+        "distance": 498
       },
       {
         "id": "choa-chu-kang",
@@ -6007,7 +6007,7 @@
           "BP3"
         ],
         "exit": "Exit A",
-        "distance": 917
+        "distance": 919
       }
     ]
   },
@@ -17579,7 +17579,7 @@
           "BP3"
         ],
         "exit": "Exit A",
-        "distance": 641
+        "distance": 640
       },
       {
         "id": "south-view",
@@ -17597,7 +17597,7 @@
           "BP4"
         ],
         "exit": "Exit A",
-        "distance": 933
+        "distance": 931
       }
     ]
   },

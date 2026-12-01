@@ -12792,7 +12792,7 @@
           "NS10"
         ],
         "exit": "Exit B",
-        "distance": 84
+        "distance": 98
       }
     ]
   },
@@ -12816,8 +12816,8 @@
         "codes": [
           "NS10"
         ],
-        "exit": "Exit B",
-        "distance": 85
+        "exit": "Exit A",
+        "distance": 87
       }
     ]
   },
@@ -12867,7 +12867,7 @@
           "NS10"
         ],
         "exit": "Exit A",
-        "distance": 53
+        "distance": 44
       }
     ]
   },
@@ -14757,7 +14757,7 @@
           "NS10"
         ],
         "exit": "Exit C",
-        "distance": 121
+        "distance": 128
       }
     ]
   },
@@ -14834,7 +14834,7 @@
           "NS10"
         ],
         "exit": "Exit D",
-        "distance": 126
+        "distance": 122
       }
     ]
   },
@@ -20497,7 +20497,7 @@
           "TE2"
         ],
         "exit": "Exit 5",
-        "distance": 616
+        "distance": 612
       },
       {
         "id": "admiralty",
@@ -20506,7 +20506,7 @@
           "NS10"
         ],
         "exit": "Exit B",
-        "distance": 756
+        "distance": 760
       }
     ]
   },

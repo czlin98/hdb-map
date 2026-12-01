@@ -115,7 +115,7 @@
           "DT30"
         ],
         "exit": "Exit B",
-        "distance": 663
+        "distance": 608
       }
     ]
   },
@@ -490,7 +490,7 @@
           "DT30"
         ],
         "exit": "Exit B",
-        "distance": 461
+        "distance": 460
       }
     ]
   },
@@ -885,7 +885,16 @@
           "EW6"
         ],
         "exit": "Exit B",
-        "distance": 453
+        "distance": 457
+      },
+      {
+        "id": "eunos",
+        "name": "Eunos",
+        "codes": [
+          "EW7"
+        ],
+        "exit": "Exit C",
+        "distance": 995
       }
     ]
   },
@@ -3018,7 +3027,7 @@
           "DT29"
         ],
         "exit": "Exit C",
-        "distance": 483
+        "distance": 485
       },
       {
         "id": "kaki-bukit",
@@ -3027,7 +3036,7 @@
           "DT28"
         ],
         "exit": "Exit A",
-        "distance": 499
+        "distance": 500
       }
     ]
   },
@@ -4112,7 +4121,7 @@
           "TE29"
         ],
         "exit": "Exit 4",
-        "distance": 638
+        "distance": 633
       },
       {
         "id": "tanah-merah",
@@ -4121,7 +4130,7 @@
           "EW4"
         ],
         "exit": "Exit A",
-        "distance": 907
+        "distance": 914
       }
     ]
   },
@@ -5500,16 +5509,7 @@
           "EW5"
         ],
         "exit": "Exit B",
-        "distance": 622
-      },
-      {
-        "id": "bedok-reservoir",
-        "name": "Bedok Reservoir",
-        "codes": [
-          "DT30"
-        ],
-        "exit": "Exit A",
-        "distance": 996
+        "distance": 570
       }
     ]
   },
@@ -8224,7 +8224,7 @@
           "EW5"
         ],
         "exit": "Exit C",
-        "distance": 746
+        "distance": 744
       },
       {
         "id": "bedok-north",
@@ -8233,7 +8233,7 @@
           "DT29"
         ],
         "exit": "Exit B",
-        "distance": 861
+        "distance": 863
       }
     ]
   },
@@ -10566,7 +10566,7 @@
           "DT29"
         ],
         "exit": "Exit B",
-        "distance": 920
+        "distance": 915
       },
       {
         "id": "kembangan",
@@ -10575,7 +10575,7 @@
           "EW6"
         ],
         "exit": "Exit B",
-        "distance": 928
+        "distance": 929
       }
     ]
   },

@@ -5553,7 +5553,7 @@
           "NS19"
         ],
         "exit": "Exit D",
-        "distance": 259
+        "distance": 257
       },
       {
         "id": "caldecott",
@@ -5563,7 +5563,7 @@
           "TE9"
         ],
         "exit": "Exit 4",
-        "distance": 822
+        "distance": 830
       }
     ]
   },
@@ -5812,7 +5812,7 @@
           "NS19"
         ],
         "exit": "Exit D",
-        "distance": 460
+        "distance": 448
       },
       {
         "id": "caldecott",
@@ -5822,7 +5822,7 @@
           "TE9"
         ],
         "exit": "Exit 4",
-        "distance": 639
+        "distance": 646
       }
     ]
   },
@@ -6009,7 +6009,7 @@
           "NS19"
         ],
         "exit": "Exit D",
-        "distance": 562
+        "distance": 554
       },
       {
         "id": "caldecott",
@@ -6019,7 +6019,7 @@
           "TE9"
         ],
         "exit": "Exit 4",
-        "distance": 774
+        "distance": 779
       }
     ]
   },
@@ -6573,7 +6573,7 @@
           "NE10"
         ],
         "exit": "Exit C",
-        "distance": 1064
+        "distance": 1156
       }
     ]
   },
@@ -7021,7 +7021,7 @@
           "NS18"
         ],
         "exit": "Exit C",
-        "distance": 246
+        "distance": 266
       },
       {
         "id": "bishan",
@@ -7031,7 +7031,7 @@
           "CC15"
         ],
         "exit": "Exit A",
-        "distance": 952
+        "distance": 956
       }
     ]
   },
@@ -7092,17 +7092,7 @@
           "NS18"
         ],
         "exit": "Exit C",
-        "distance": 191
-      },
-      {
-        "id": "bishan",
-        "name": "Bishan",
-        "codes": [
-          "NS17",
-          "CC15"
-        ],
-        "exit": "Exit A",
-        "distance": 924
+        "distance": 174
       },
       {
         "id": "caldecott",
@@ -7112,7 +7102,17 @@
           "TE9"
         ],
         "exit": "Exit 2",
-        "distance": 962
+        "distance": 927
+      },
+      {
+        "id": "bishan",
+        "name": "Bishan",
+        "codes": [
+          "NS17",
+          "CC15"
+        ],
+        "exit": "Exit C",
+        "distance": 933
       }
     ]
   },
@@ -7357,7 +7357,7 @@
           "NS18"
         ],
         "exit": "Exit A",
-        "distance": 200
+        "distance": 173
       },
       {
         "id": "caldecott",
@@ -7367,7 +7367,7 @@
           "TE9"
         ],
         "exit": "Exit 2",
-        "distance": 708
+        "distance": 739
       },
       {
         "id": "marymount",
@@ -7376,7 +7376,7 @@
           "CC16"
         ],
         "exit": "Exit B",
-        "distance": 836
+        "distance": 867
       }
     ]
   },
@@ -9056,7 +9056,7 @@
           "NS18"
         ],
         "exit": "Exit C",
-        "distance": 951
+        "distance": 921
       }
     ]
   },
@@ -9414,7 +9414,7 @@
           "NE10"
         ],
         "exit": "Exit A",
-        "distance": 1169
+        "distance": 1151
       }
     ]
   },
@@ -13274,7 +13274,7 @@
           "CC12"
         ],
         "exit": "Exit A",
-        "distance": 824
+        "distance": 816
       },
       {
         "id": "tai-seng",
@@ -13283,7 +13283,7 @@
           "CC11"
         ],
         "exit": "Exit A",
-        "distance": 929
+        "distance": 905
       },
       {
         "id": "mattar",
@@ -13292,7 +13292,7 @@
           "DT25"
         ],
         "exit": "Exit A",
-        "distance": 931
+        "distance": 926
       }
     ]
   },

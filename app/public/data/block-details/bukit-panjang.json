@@ -9921,7 +9921,7 @@
           "BP10"
         ],
         "exit": "Exit A",
-        "distance": 436
+        "distance": 461
       },
       {
         "id": "jelapang",
@@ -9930,7 +9930,7 @@
           "BP12"
         ],
         "exit": "Exit A",
-        "distance": 487
+        "distance": 501
       },
       {
         "id": "bukit-panjang",
@@ -9940,7 +9940,7 @@
           "BP6"
         ],
         "exit": "LRT Exit D",
-        "distance": 702
+        "distance": 672
       }
     ]
   },
@@ -10096,16 +10096,16 @@
           "BP10"
         ],
         "exit": "Exit A",
-        "distance": 333
+        "distance": 356
       },
       {
-        "id": "segar",
-        "name": "Segar",
+        "id": "jelapang",
+        "name": "Jelapang",
         "codes": [
-          "BP11"
+          "BP12"
         ],
         "exit": "Exit A",
-        "distance": 411
+        "distance": 431
       },
       {
         "id": "bukit-panjang",
@@ -10115,7 +10115,7 @@
           "BP6"
         ],
         "exit": "LRT Exit D",
-        "distance": 876
+        "distance": 829
       }
     ]
   },
@@ -10831,7 +10831,7 @@
           "BP12"
         ],
         "exit": "Exit A",
-        "distance": 175
+        "distance": 174
       },
       {
         "id": "segar",
@@ -13718,7 +13718,7 @@
           "BP13"
         ],
         "exit": "Exit A",
-        "distance": 476
+        "distance": 462
       },
       {
         "id": "jelapang",
@@ -13727,7 +13727,7 @@
           "BP12"
         ],
         "exit": "Exit A",
-        "distance": 492
+        "distance": 493
       },
       {
         "id": "bukit-panjang",
@@ -13737,7 +13737,7 @@
           "BP6"
         ],
         "exit": "MRT Exit A",
-        "distance": 658
+        "distance": 642
       }
     ]
   },

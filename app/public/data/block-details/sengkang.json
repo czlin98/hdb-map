@@ -536,7 +536,7 @@
           "SE4"
         ],
         "exit": "Exit A",
-        "distance": 57
+        "distance": 58
       },
       {
         "id": "ranggung",
@@ -545,7 +545,7 @@
           "SE5"
         ],
         "exit": "Exit A",
-        "distance": 488
+        "distance": 486
       },
       {
         "id": "buangkok",
@@ -554,7 +554,7 @@
           "NE15"
         ],
         "exit": "Exit B",
-        "distance": 924
+        "distance": 923
       }
     ]
   },
@@ -3348,7 +3348,7 @@
           "SE2"
         ],
         "exit": "Exit B",
-        "distance": 55
+        "distance": 53
       },
       {
         "id": "bakau",
@@ -3357,7 +3357,7 @@
           "SE3"
         ],
         "exit": "Exit A",
-        "distance": 376
+        "distance": 373
       },
       {
         "id": "meridian",
@@ -3366,7 +3366,7 @@
           "PE2"
         ],
         "exit": "Exit A",
-        "distance": 647
+        "distance": 650
       }
     ]
   },
@@ -11375,7 +11375,7 @@
           "SE1"
         ],
         "exit": "Exit A",
-        "distance": 63
+        "distance": 74
       },
       {
         "id": "sengkang",
@@ -11385,7 +11385,7 @@
           "STC"
         ],
         "exit": "Exit D",
-        "distance": 598
+        "distance": 582
       },
       {
         "id": "rumbia",
@@ -11394,7 +11394,7 @@
           "SE2"
         ],
         "exit": "Exit A",
-        "distance": 635
+        "distance": 639
       }
     ]
   },
@@ -23736,7 +23736,7 @@
           "SW5"
         ],
         "exit": "Exit A",
-        "distance": 363
+        "distance": 358
       },
       {
         "id": "layar",
@@ -23745,7 +23745,7 @@
           "SW6"
         ],
         "exit": "Exit A",
-        "distance": 473
+        "distance": 469
       },
       {
         "id": "thanggam",
@@ -23754,7 +23754,7 @@
           "SW4"
         ],
         "exit": "Exit B",
-        "distance": 924
+        "distance": 918
       }
     ]
   },

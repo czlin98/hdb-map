@@ -5317,7 +5317,7 @@
           "PE1"
         ],
         "exit": "Exit B",
-        "distance": 212
+        "distance": 209
       },
       {
         "id": "damai",
@@ -5326,7 +5326,7 @@
           "PE7"
         ],
         "exit": "Exit B",
-        "distance": 482
+        "distance": 486
       },
       {
         "id": "punggol",
@@ -5336,7 +5336,7 @@
           "PTC"
         ],
         "exit": "LRT Exit C",
-        "distance": 634
+        "distance": 629
       }
     ]
   },
@@ -12756,7 +12756,7 @@
           "PW6"
         ],
         "exit": "Exit B",
-        "distance": 252
+        "distance": 262
       },
       {
         "id": "punggol",
@@ -12766,7 +12766,7 @@
           "PTC"
         ],
         "exit": "MRT Exit A",
-        "distance": 310
+        "distance": 306
       },
       {
         "id": "nibong",
@@ -12775,7 +12775,7 @@
           "PW5"
         ],
         "exit": "Exit A",
-        "distance": 456
+        "distance": 458
       }
     ]
   },
@@ -12801,7 +12801,7 @@
           "PW6"
         ],
         "exit": "Exit B",
-        "distance": 122
+        "distance": 81
       },
       {
         "id": "soo-teck",
@@ -12810,7 +12810,7 @@
           "PW7"
         ],
         "exit": "Exit B",
-        "distance": 370
+        "distance": 325
       },
       {
         "id": "punggol",
@@ -12820,7 +12820,7 @@
           "PTC"
         ],
         "exit": "MRT Exit A",
-        "distance": 406
+        "distance": 467
       }
     ]
   },
@@ -19136,7 +19136,7 @@
           "PE6"
         ],
         "exit": "Exit B",
-        "distance": 256
+        "distance": 260
       },
       {
         "id": "meridian",
@@ -19145,16 +19145,16 @@
           "PE2"
         ],
         "exit": "Exit B",
-        "distance": 457
+        "distance": 455
       },
       {
-        "id": "damai",
-        "name": "Damai",
+        "id": "cove",
+        "name": "Cove",
         "codes": [
-          "PE7"
+          "PE1"
         ],
         "exit": "Exit B",
-        "distance": 552
+        "distance": 548
       }
     ]
   },
@@ -22193,7 +22193,7 @@
           "PE6"
         ],
         "exit": "Exit B",
-        "distance": 92
+        "distance": 100
       },
       {
         "id": "kadaloor",
@@ -22202,7 +22202,7 @@
           "PE5"
         ],
         "exit": "Exit A",
-        "distance": 405
+        "distance": 411
       },
       {
         "id": "damai",
@@ -22211,7 +22211,7 @@
           "PE7"
         ],
         "exit": "Exit A",
-        "distance": 637
+        "distance": 634
       }
     ]
   },
@@ -23230,7 +23230,7 @@
           "PE7"
         ],
         "exit": "Exit A",
-        "distance": 164
+        "distance": 173
       },
       {
         "id": "oasis",
@@ -23239,7 +23239,7 @@
           "PE6"
         ],
         "exit": "Exit A",
-        "distance": 379
+        "distance": 367
       },
       {
         "id": "punggol",
@@ -23249,7 +23249,7 @@
           "PTC"
         ],
         "exit": "MRT Exit B",
-        "distance": 847
+        "distance": 855
       }
     ]
   },

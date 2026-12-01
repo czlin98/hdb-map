@@ -5998,7 +5998,7 @@
           "TE8"
         ],
         "exit": "Exit 4",
-        "distance": 666
+        "distance": 665
       }
     ]
   },
@@ -6286,7 +6286,7 @@
           "CC16"
         ],
         "exit": "Exit A",
-        "distance": 350
+        "distance": 349
       },
       {
         "id": "upper-thomson",
@@ -6295,7 +6295,7 @@
           "TE8"
         ],
         "exit": "Exit 4",
-        "distance": 441
+        "distance": 439
       }
     ]
   },
@@ -6767,22 +6767,22 @@
     },
     "nearest_stations": [
       {
-        "id": "bright-hill",
-        "name": "Bright Hill",
-        "codes": [
-          "TE7"
-        ],
-        "exit": "Exit 3",
-        "distance": 363
-      },
-      {
         "id": "upper-thomson",
         "name": "Upper Thomson",
         "codes": [
           "TE8"
         ],
         "exit": "Exit 2",
-        "distance": 373
+        "distance": 348
+      },
+      {
+        "id": "bright-hill",
+        "name": "Bright Hill",
+        "codes": [
+          "TE7"
+        ],
+        "exit": "Exit 3",
+        "distance": 384
       }
     ]
   },
