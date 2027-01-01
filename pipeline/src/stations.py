@@ -1,4 +1,5 @@
 import json
+import logging
 import math
 import re
 import time
@@ -18,6 +19,8 @@ from config import (
     slugify,
 )
 from fetch import _api_get, _download_url
+
+log = logging.getLogger("pipeline.stations")
 
 _TRANSIENT = {429, 500, 502, 503, 504}
 
@@ -109,6 +112,11 @@ def load_live_stations(path: Path) -> list[dict]:
     return [f for f in features if f["properties"]["kind"] == "station"]
 
 
+def load_live_codes(path: Path) -> dict[str, list[str]]:
+    """Line codes by station id in a written stations.geojson; {} if none."""
+    return {f["properties"]["id"]: f["properties"]["codes"] for f in load_live_stations(path)}
+
+
 def _line(code: str) -> str:
     # The whole prefix, so STC is never read as an SE code.
     prefix = re.match(r"[A-Z]+", code)
@@ -126,11 +134,19 @@ def _is_open(code: str) -> bool:
     return _line(code) in OPEN_LINES
 
 
+def _open_codes(codes: list[str]) -> list[str]:
+    return sorted({c for c in codes if _is_open(c)}, key=_code_order)
+
+
 def _is_lrt_only(codes: list[str]) -> bool:
     return all(_line(code) in LRT_LINES for code in codes)
 
 
-def build_stations(exits: list[dict], codes_by_station: dict[str, list[str]]) -> list[dict]:
+def build_stations(
+    exits: list[dict],
+    codes_by_station: dict[str, list[str]],
+    live_codes: dict[str, list[str]],
+) -> list[dict]:
     """One station per name with its open line codes, mean point and exits, sorted by id."""
     by_station: dict[str, list[dict]] = {}
     for row in exits:
@@ -138,15 +154,28 @@ def build_stations(exits: list[dict], codes_by_station: dict[str, list[str]]) ->
 
     stations, uncoded = [], []
     for raw_name, rows in by_station.items():
-        codes = sorted(
-            {c for c in codes_by_station.get(raw_name, []) if _is_open(c)}, key=_code_order
-        )
+        name = STATION_NAME_OVERRIDES.get(raw_name, raw_name.title())
+        found = codes_by_station.get(raw_name, [])
+        codes = _open_codes(found)
+        live = _open_codes(live_codes.get(slugify(name), []))
+        if not codes and live:
+            # OneMap can replace a station's codes with one for a line not open yet (Jurong East).
+            log.warning(
+                "%s: no open-line code on OneMap (found: %s), keeping %s from the live data",
+                name,
+                ", ".join(found) or "none",
+                ", ".join(live),
+            )
+            codes = live
         if not codes:
-            uncoded.append(raw_name)
+            uncoded.append(f"{raw_name} (found: {', '.join(found) or 'none'})")
             continue
+        # Only a warning, since a code can be withdrawn for good.
+        dropped = [c for c in live if c not in codes]
+        if dropped:
+            log.warning("%s: OneMap no longer lists %s", name, ", ".join(dropped))
         # A merged stop can have an "Exit A" in both buildings.
         merged = len({row["kind"] for row in rows}) > 1
-        name = STATION_NAME_OVERRIDES.get(raw_name, raw_name.title())
         stations.append(
             {
                 "id": slugify(name),
@@ -169,8 +198,8 @@ def build_stations(exits: list[dict], codes_by_station: dict[str, list[str]]) ->
         )
     if uncoded:
         raise ValueError(
-            "stations with no code on an open line (add the new line to OPEN_LINES): "
-            + ", ".join(sorted(uncoded))
+            "stations with no code on an open line, on OneMap or in the live data "
+            "(if a new line has opened, add it to OPEN_LINES): " + ", ".join(sorted(uncoded))
         )
     # A name override could make two names slug alike. Checked here, before the geocode, so the
     # run fails before writing anything.
@@ -180,10 +209,13 @@ def build_stations(exits: list[dict], codes_by_station: dict[str, list[str]]) ->
     return sorted(stations, key=lambda s: s["id"])
 
 
-def fetch_stations(session: requests.Session, token: str) -> list[dict]:
+def fetch_stations(
+    session: requests.Session, token: str, live_codes: dict[str, list[str]]
+) -> list[dict]:
     exits = fetch_exits(session)
     names = sorted({row["station"] for row in exits})
-    return build_stations(exits, {name: lookup_codes(session, token, name) for name in names})
+    codes_by_station = {name: lookup_codes(session, token, name) for name in names}
+    return build_stations(exits, codes_by_station, live_codes)
 
 
 def haversine_m(lon1: float, lat1: float, lon2: float, lat2: float) -> float:

@@ -11,7 +11,7 @@ import config
 from export import write_meta, write_outputs, write_stations
 from fetch import fetch_blocks
 from geocode import geocode_all, get_token
-from stations import fetch_stations, load_live_stations
+from stations import fetch_stations, load_live_codes, load_live_stations
 from summarize import Snapshot, load_snapshot, summarize, write_summary
 from towns import load_towns
 from transform import transform
@@ -91,10 +91,11 @@ def run() -> None:
     data_accessed = today_sgt()
     blocks = fetch_blocks(session)
     log.info("Fetched %d residential blocks", len(blocks))
-    stations = fetch_stations(session, token)
+    stations_path = Path(config.APP_DATA_DIR) / "stations.geojson"
+    stations = fetch_stations(session, token, load_live_codes(stations_path))
     log.info("Found %d stations", len(stations))
     # Before the hour-long geocode, so a truncated exits download fails in a couple of minutes.
-    check_station_count(len(stations), Path(config.APP_DATA_DIR) / "stations.geojson")
+    check_station_count(len(stations), stations_path)
 
     successes, failures = geocode_all(session, token, blocks)
     log.info("Geocoded %d, failed %d", len(successes), len(failures))
