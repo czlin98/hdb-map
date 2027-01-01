@@ -200,7 +200,7 @@ def _one(stations, station_id):
 
 def test_build_stations_drops_codes_on_lines_not_yet_open():
     result = build_stations(
-        [_row("ANG MO KIO", "Exit A", 103.85, 1.37)], {"ANG MO KIO": ["CR11", "NS16"]}
+        [_row("ANG MO KIO", "Exit A", 103.85, 1.37)], {"ANG MO KIO": ["CR11", "NS16"]}, {}
     )
 
     assert result[0]["codes"] == ["NS16"]
@@ -213,6 +213,7 @@ def test_build_stations_orders_codes_by_line_then_number_without_duplicates():
             "OUTRAM PARK": ["TE17", "EW16", "NE3", "EW16"],
             "SENGKANG": ["STC", "SE5", "NE16"],
         },
+        {},
     )
 
     assert _one(result, "outram-park")["codes"] == ["EW16", "NE3", "TE17"]
@@ -223,11 +224,11 @@ def test_build_stations_raises_when_two_names_share_an_id():
     rows = [_row("ONE-NORTH", "Exit A", 103.787, 1.299), _row("ONE NORTH", "Exit B", 103.788, 1.3)]
 
     with pytest.raises(ValueError, match="Duplicate station id"):
-        build_stations(rows, {"ONE-NORTH": ["CC23"], "ONE NORTH": ["CC23"]})
+        build_stations(rows, {"ONE-NORTH": ["CC23"], "ONE NORTH": ["CC23"]}, {})
 
 
 def test_build_stations_orders_codes_on_one_line_by_number():
-    result = build_stations([_row("X", "Exit A", 103.8, 1.3)], {"X": ["DT10", "DT9"]})
+    result = build_stations([_row("X", "Exit A", 103.8, 1.3)], {"X": ["DT10", "DT9"]}, {})
 
     assert result[0]["codes"] == ["DT9", "DT10"]
 
@@ -240,8 +241,37 @@ def test_build_stations_names_every_station_left_without_an_open_code():
     ]
     codes = {"ANG MO KIO": ["NS16"], "NEW ONE": ["CR5"], "OTHER NEW": []}
 
-    with pytest.raises(ValueError, match="NEW ONE.*OTHER NEW"):
-        build_stations(exits, codes)
+    with pytest.raises(ValueError, match=r"NEW ONE \(found: CR5\), OTHER NEW \(found: none\)"):
+        build_stations(exits, codes, {})
+
+
+def _jurong_east(found, live):
+    rows = [_row("JURONG EAST", "Exit A", 103.742, 1.333)]
+    return build_stations(rows, {"JURONG EAST": found}, {"jurong-east": live})[0]["codes"]
+
+
+@pytest.mark.parametrize("found", [["JE5"], []])
+def test_build_stations_keeps_the_live_codes_when_onemap_has_no_open_one(found, caplog):
+    assert _jurong_east(found, live=["NS1", "EW24"]) == ["NS1", "EW24"]
+    assert [r.getMessage() for r in caplog.records] == [
+        f"Jurong East: no open-line code on OneMap (found: {', '.join(found) or 'none'}), "
+        "keeping NS1, EW24 from the live data"
+    ]
+
+
+def test_build_stations_follows_onemap_but_warns_when_it_drops_a_live_code(caplog):
+    assert _jurong_east(["JE5", "NS1"], live=["NS1", "EW24"]) == ["NS1"]
+    assert [r.getMessage() for r in caplog.records] == ["Jurong East: OneMap no longer lists EW24"]
+
+
+def test_build_stations_does_not_warn_when_onemap_lists_every_live_code(caplog):
+    assert _jurong_east(["EW24", "JE5", "NS1"], live=["NS1"]) == ["NS1", "EW24"]
+    assert caplog.records == []
+
+
+def test_build_stations_ignores_live_codes_on_lines_not_open():
+    with pytest.raises(ValueError, match="JURONG EAST"):
+        _jurong_east([], live=["JE5"])
 
 
 def test_build_stations_title_cases_names_with_official_spellings():
@@ -252,7 +282,7 @@ def test_build_stations_title_cases_names_with_official_spellings():
     ]
     codes = {"OUTRAM PARK": ["EW16"], "HARBOURFRONT": ["NE1"], "ONE-NORTH": ["CC23"]}
 
-    result = build_stations(exits, codes)
+    result = build_stations(exits, codes, {})
 
     assert [(s["id"], s["name"]) for s in result] == [
         ("harbourfront", "HarbourFront"),
@@ -268,7 +298,7 @@ def test_build_stations_places_the_station_at_the_mean_of_every_exit_point():
         _row("HARBOURFRONT", "Exit B", 103.82, 1.25),
     ]
 
-    station = build_stations(exits, {"HARBOURFRONT": ["NE1"]})[0]
+    station = build_stations(exits, {"HARBOURFRONT": ["NE1"]}, {})[0]
 
     assert station["lon"] == pytest.approx(103.82)
     assert station["lat"] == pytest.approx(1.23)
@@ -287,7 +317,7 @@ def test_build_stations_prefixes_exit_names_only_at_a_merged_stop():
     ]
     codes = {"BUKIT PANJANG": ["DT1", "BP6"], "OUTRAM PARK": ["EW16"]}
 
-    result = build_stations(exits, codes)
+    result = build_stations(exits, codes, {})
 
     assert [e["exit"] for e in _one(result, "bukit-panjang")["exits"]] == [
         "LRT Exit A",

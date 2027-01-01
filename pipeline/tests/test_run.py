@@ -216,7 +216,7 @@ def test_check_block_count_skips_when_no_index_yet(tmp_path):
 def _write_stations_file(data_dir, n_stations, n_exits=0):
     data_dir.mkdir(parents=True, exist_ok=True)
     features = [
-        {"type": "Feature", "properties": {"kind": "station", "id": str(i)}}
+        {"type": "Feature", "properties": {"kind": "station", "id": str(i), "codes": ["NS1"]}}
         for i in range(n_stations)
     ]
     features += [{"type": "Feature", "properties": {"kind": "exit", "station": "0"}}] * n_exits
@@ -311,6 +311,22 @@ def test_run_writes_nothing_when_the_stations_stage_fails(tmp_path, monkeypatch)
         run_module.run()
 
     assert calls == []
+
+
+def test_run_passes_the_live_codes_to_the_stations_stage(tmp_path, monkeypatch):
+    _write_stations_file(tmp_path / "data", 2)
+    _stub_stages(monkeypatch, tmp_path, n_records=995)
+    received = []
+
+    def fetch_stations(_session, _token, live_codes):
+        received.append(live_codes)
+        return [{}] * 2
+
+    monkeypatch.setattr(run_module, "fetch_stations", fetch_stations)
+
+    run_module.run()
+
+    assert received == [{"0": ["NS1"], "1": ["NS1"]}]
 
 
 def test_station_guard_trips_before_geocoding(tmp_path, monkeypatch):

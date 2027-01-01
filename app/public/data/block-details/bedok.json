@@ -3760,6 +3760,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 37
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -3767,6 +3776,16 @@
         ],
         "exit": "Exit 4",
         "distance": 699
+      },
+      {
+        "id": "sungei-bedok",
+        "name": "Sungei Bedok",
+        "codes": [
+          "DT37",
+          "TE31"
+        ],
+        "exit": "Exit 2",
+        "distance": 935
       }
     ]
   },
@@ -3786,6 +3805,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 88
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -3795,13 +3823,14 @@
         "distance": 729
       },
       {
-        "id": "tanah-merah",
-        "name": "Tanah Merah",
+        "id": "sungei-bedok",
+        "name": "Sungei Bedok",
         "codes": [
-          "EW4"
+          "DT37",
+          "TE31"
         ],
-        "exit": "Exit A",
-        "distance": 980
+        "exit": "Exit 2",
+        "distance": 931
       }
     ]
   },
@@ -3819,6 +3848,15 @@
       "5room": 60
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 156
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -3854,6 +3892,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 224
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -3887,6 +3934,15 @@
       "5room": 68
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 228
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -3922,6 +3978,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 179
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -3955,6 +4020,15 @@
       "4room": 85
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 128
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -3990,6 +4064,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 88
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -3997,6 +4080,16 @@
         ],
         "exit": "Exit 4",
         "distance": 662
+      },
+      {
+        "id": "sungei-bedok",
+        "name": "Sungei Bedok",
+        "codes": [
+          "DT37",
+          "TE31"
+        ],
+        "exit": "Exit 2",
+        "distance": 987
       }
     ]
   },
@@ -4013,6 +4106,15 @@
       "exec": 8
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 214
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -4048,6 +4150,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 258
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -4080,6 +4191,15 @@
       "4room": 96
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 258
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -4115,6 +4235,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 314
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -4147,6 +4276,15 @@
       "4room": 96
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 286
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -4181,6 +4319,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 338
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -4213,6 +4360,15 @@
       "exec": 20
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 305
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -4247,6 +4403,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 303
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -4279,6 +4444,15 @@
       "4room": 96
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 276
+      },
       {
         "id": "tanah-merah",
         "name": "Tanah Merah",
@@ -4314,6 +4488,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 318
+      },
+      {
         "id": "tanah-merah",
         "name": "Tanah Merah",
         "codes": [
@@ -4346,6 +4529,15 @@
       "4room": 110
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 361
+      },
       {
         "id": "tanah-merah",
         "name": "Tanah Merah",
@@ -4380,6 +4572,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 396
+      },
+      {
         "id": "tanah-merah",
         "name": "Tanah Merah",
         "codes": [
@@ -4412,6 +4613,15 @@
       "exec": 72
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 385
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -4447,6 +4657,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 446
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -4479,6 +4698,15 @@
       "4room": 96
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 432
+      },
       {
         "id": "tanah-merah",
         "name": "Tanah Merah",
@@ -4514,6 +4742,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 401
+      },
+      {
         "id": "tanah-merah",
         "name": "Tanah Merah",
         "codes": [
@@ -4548,6 +4785,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 455
+      },
+      {
         "id": "tanah-merah",
         "name": "Tanah Merah",
         "codes": [
@@ -4581,6 +4827,15 @@
       "5room": 40
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 485
+      },
       {
         "id": "tanah-merah",
         "name": "Tanah Merah",
@@ -6668,6 +6923,15 @@
         ],
         "exit": "Exit 3",
         "distance": 932
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 999
       }
     ]
   },
@@ -6779,6 +7043,15 @@
         ],
         "exit": "Exit A",
         "distance": 907
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 984
       }
     ]
   },
@@ -6864,6 +7137,15 @@
         ],
         "exit": "Exit A",
         "distance": 932
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 956
       }
     ]
   },
@@ -7225,6 +7507,15 @@
         ],
         "exit": "Exit A",
         "distance": 851
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 860
       }
     ]
   },
@@ -7609,6 +7900,15 @@
         ],
         "exit": "Exit 3",
         "distance": 880
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 891
       }
     ]
   },
@@ -8019,6 +8319,15 @@
         "distance": 753
       },
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 812
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -8143,6 +8452,15 @@
       "4room": 120
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 779
+      },
       {
         "id": "tanah-merah",
         "name": "Tanah Merah",
@@ -8650,6 +8968,15 @@
         ],
         "exit": "Exit A",
         "distance": 547
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 893
       }
     ]
   },
@@ -8995,6 +9322,15 @@
         ],
         "exit": "Exit A",
         "distance": 491
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 916
       }
     ]
   },
@@ -9365,6 +9701,15 @@
         ],
         "exit": "Exit A",
         "distance": 468
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 959
       }
     ]
   },
@@ -9704,6 +10049,15 @@
         ],
         "exit": "Exit A",
         "distance": 423
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 999
       }
     ]
   },
@@ -10701,6 +11055,15 @@
         "distance": 701
       },
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 904
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -11128,6 +11491,15 @@
         ],
         "exit": "Exit A",
         "distance": 721
+      },
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 965
       }
     ]
   },
@@ -13022,6 +13394,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 436
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -13344,6 +13725,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 432
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -13460,6 +13850,15 @@
     },
     "nearest_stations": [
       {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 498
+      },
+      {
         "id": "bayshore",
         "name": "Bayshore",
         "codes": [
@@ -13494,6 +13893,15 @@
       "5room": 3
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 494
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -13553,6 +13961,15 @@
       "exec": 3
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 605
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -13814,6 +14231,15 @@
       "exec": 1
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 638
+      },
       {
         "id": "bayshore",
         "name": "Bayshore",
@@ -14133,6 +14559,15 @@
       "5room": 84
     },
     "nearest_stations": [
+      {
+        "id": "bedok-south",
+        "name": "Bedok South",
+        "codes": [
+          "TE30"
+        ],
+        "exit": "Exit 5",
+        "distance": 548
+      },
       {
         "id": "tanah-merah",
         "name": "Tanah Merah",

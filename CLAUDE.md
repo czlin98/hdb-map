@@ -95,7 +95,8 @@ whole-token matching in `config.py`.
 
 The stations stage (`stations.py`) reads LTA's exit dataset from data.gov.sg, merges shared MRT/LRT
 stops into one station, and looks up each station's line codes on OneMap, keeping only codes whose
-prefix is in `OPEN_LINES` (`config.py`). A station left with no code fails the run, and a station
+prefix is in `OPEN_LINES` (`config.py`). A station with no open code on OneMap keeps its codes from
+the live `stations.geojson`, with a warning; if it has none there either, the run fails. A station
 guard like the block guard (`MIN_STATION_RATIO`) runs before geocoding. `transform` gives each block
 its station list (`nearest_stations` in `stations.py`): each station is measured to its nearest exit
 by straight-line (haversine) distance; the nearest comes first, then up to `MAX_STATIONS - 1` more

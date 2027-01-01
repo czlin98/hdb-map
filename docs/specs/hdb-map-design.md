@@ -340,11 +340,17 @@ Steps:
   other code. Showing planned codes was rejected: nothing would mark them as
   not yet open, and OneMap's are patchy (Ang Mo Kio has its Cross Island Line
   code, Pasir Ris doesn't).
-- **Every station must have a code.** A station left with none fails the run
-  before any write. This is how a new line announces itself: its first
-  stations reach LTA's data with only unlisted codes, and the run fails until
-  their prefix joins `OPEN_LINES`, a one-line change. A OneMap error during
-  the lookup fails the run too, since the codes can't be partly right.
+- **Every station must have a code.** If OneMap gives a station no open-line
+  code, it keeps the ones in the live `stations.geojson` and the run logs a
+  warning: OneMap can list an interchange under only its future code, as it
+  did for Jurong East (JE5) in January 2027. If OneMap drops only some of a
+  station's live codes, the run logs a warning but follows OneMap, since a
+  code can be withdrawn for good. A station with no open-line code in either
+  place fails the run before any write. This is how a new line announces
+  itself: its first stations reach LTA's data with only unlisted codes, and
+  the run fails until their prefix joins `OPEN_LINES`, a one-line change.
+  A OneMap error during the lookup fails the run too, since the codes can't
+  be partly right.
 - **Name and id:** the display name is title case ("Outram Park"), with an
   override table in `config.py` for official spellings that title case gets
   wrong (HarbourFront, one-north, MacPherson). The station `id` is the slug of
@@ -1215,11 +1221,12 @@ out.
 - **Commit only if diff**, then push. The push triggers the Vercel redeploy.
   Needs `contents: write`; a concurrency guard prevents overlapping runs.
 - **Failure = safe:** if the OneMap token request, a data.gov.sg fetch, the
-  station lookup (a station with no open-line code, or a OneMap error), or
-  town decoding fails, or the block- or station-count guard trips (§3.2,
-  §3.6), the run stops before any write, so nothing is committed and the last
-  good data stays live. The failed run shows in Actions, and GitHub notifies
-  the user who created the workflow or last changed its cron schedule.
+  station lookup (a station with no open-line code on OneMap or in the live
+  data, or a OneMap error), or town decoding fails, or the
+  block- or station-count guard trips (§3.2, §3.6), the run stops before any
+  write, so nothing is committed and the last good data stays live. The failed
+  run shows in Actions, and GitHub notifies the user who created the workflow
+  or last changed its cron schedule.
 
 **`ci.yml`** (quality gate on PRs + `main`):
 
