@@ -13,8 +13,8 @@ export const SOLD_FLAT_TYPES: FlatTypeDef[] = [
   { key: "4room", label: "4-Room" },
   { key: "5room", label: "5-Room" },
   { key: "exec", label: "Executive" },
-  { key: "multigen", label: "Multi-Generation" },
-  { key: "studio_apartment", label: "Studio Apartment" },
+  { key: "multigen", label: "Multi-Gen" },
+  { key: "studio_apartment", label: "Studio Apt" },
 ];
 
 export const RENTAL_FLAT_TYPES: FlatTypeDef[] = [

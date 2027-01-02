@@ -106,20 +106,20 @@ function UnitsTable({
       <h3 id={headingId} className="text-base font-medium">
         {title}
       </h3>
-      {/* Without prices the table is as wide as the first two columns (38% + 14%) of the one
+      {/* Without prices the table is as wide as the first two columns (26% + 14%) of the one
           with them, so the units of both line up. */}
       <table
         aria-labelledby={headingId}
-        className={`table-fixed text-right tabular-nums ${resale ? "w-full" : "w-[52%]"}`}
+        className={`table-fixed text-right tabular-nums ${resale ? "w-full" : "w-[40%]"}`}
       >
         <colgroup>
-          <col className={resale ? "w-[38%]" : "w-[calc(100%*38/52)]"} />
+          <col className={resale ? "w-[26%]" : "w-[calc(100%*26/40)]"} />
           <col className={resale ? "w-[14%]" : undefined} />
           {resale && (
             <>
+              <col className="w-[22%]" />
               <col className="w-[19%]" />
-              <col className="w-[15%]" />
-              <col className="w-[14%]" />
+              <col className="w-[19%]" />
             </>
           )}
         </colgroup>
