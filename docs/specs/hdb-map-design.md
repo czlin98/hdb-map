@@ -8,7 +8,8 @@ panel added 2026-10-22)
 `docs/plans/` are the original execution record; the two v1 plans list their
 later deviations under "Post-implementation deltas".
 **Scope:** v1 (core map + block details + search), plus marker coloring (§5.10),
-filtering (§5.11), and the nearest MRT/LRT station (§5.12)
+filtering (§5.11), the nearest MRT/LRT station (§5.12), and resale prices
+(§5.13)
 
 ## 1. Overview
 
@@ -398,10 +399,11 @@ Turns HDB's resale transactions into a median price per block and flat type.
   An unknown name fails the run, like an unknown town code.
 - **Guards:** the run aborts with no writes if the window holds far fewer sales
   than the live shards' counts add up to, or if too few of its sales match a
-  fetched block. The first catches a truncated download, the second a change
-  in how either dataset writes addresses. Checking that the newest month is
-  recent was rejected for the first: the file is not strictly in month order,
-  so a truncated one can still hold recent sales.
+  fetched block. The first catches most truncated downloads, the second a
+  change in how either dataset writes addresses. Known gaps, accepted: an
+  out-of-date file holds about as many sales in its own 24 months, and a file
+  cut near its end can lose about half the sales of a few towns while the total
+  stays above the limit.
 
 ## 4. Data Contract
 
@@ -718,7 +720,8 @@ without knowing about filters. They are not persisted either (§5.11).
   shard record: the header (full address `{blk_no} {street_full} {postal}`),
   then town, year completed, floors, total units, the nearest stations
   (§5.12), and the units-by-flat-type breakdown as a **Sold** group, with its
-  resale prices (§5.13), and, when present, a **Rental** group. One source, no split between index and shard.
+  resale prices (§5.13), and, when present, a **Rental** group. One source, no
+  split between index and shard.
 - While a coloring mode is on, the row for that value (year completed, floors,
   or nearest station) shows its band's color swatch. On mobile the open sheet
   covers the legend (§5.10), so the swatch is how the selected block's band
@@ -1229,7 +1232,10 @@ The details panel shows what flats in the block have sold for (§3.7).
   prices and 0 sales, so a gap never looks like missing data. A "No recent
   sales" note across the columns was rejected because it broke their alignment.
   Many of these blocks are recent ones whose flats are probably too new to be
-  resold.
+  resold. Studio apartments always read this way: the resale dataset has none.
+- **Short flat-type names** ("Studio Apt", "Multi-Gen"), here and on the filter
+  chips, leave the prices enough room on a phone and in the equally narrow
+  desktop panel.
 - **The window is stated** under the table ("last 24 months").
 
 ## 6. Deployment & CI
@@ -1293,10 +1299,10 @@ The details panel shows what flats in the block have sold for (§3.7).
 - **Failure = safe:** if the OneMap token request, a data.gov.sg fetch, the
   station lookup (a station with no open-line code on OneMap or in the live
   data, or a OneMap error), or town decoding fails, or the
-  block-count, station-count, or resale guard trips (§3.2, §3.6, §3.7), the run stops before any
-  write, so nothing is committed and the last good data stays live. The failed
-  run shows in Actions, and GitHub notifies the user who created the workflow
-  or last changed its cron schedule.
+  block-count, station-count, or resale guard trips (§3.2, §3.6, §3.7), the
+  run stops before any write, so nothing is committed and the last good data
+  stays live. The failed run shows in Actions, and GitHub notifies the user who
+  created the workflow or last changed its cron schedule.
 
 **`ci.yml`** (quality gate on PRs + `main`):
 
