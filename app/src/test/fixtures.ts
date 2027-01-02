@@ -62,6 +62,7 @@ export const sampleShard: Record<string, BlockDetail> = {
     total_dwelling_units: 200,
     sold_units_by_type: { "3room": 40, "4room": 60 },
     rental_units_by_type: { "1room": 20 },
+    resale_by_type: { "3room": { price: 417500, psf: 569, sales: 10 } },
     nearest_stations: [
       { id: "ang-mo-kio", name: "Ang Mo Kio", codes: ["NS16"], exit: "Exit A", distance: 350 },
       { id: "mayflower", name: "Mayflower", codes: ["TE6"], exit: "Exit 2", distance: 720 },
