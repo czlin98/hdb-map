@@ -12,6 +12,13 @@
       "5room": 84,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 958220,
+        "psf": 736,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -55,6 +62,13 @@
     "sold_units_by_type": {
       "5room": 84,
       "exec": 8
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 940000,
+        "psf": 722,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -100,6 +114,13 @@
       "5room": 84,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 931944,
+        "psf": 716,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -143,6 +164,18 @@
     "sold_units_by_type": {
       "3room": 16,
       "4room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 525000,
+        "psf": 762,
+        "sales": 1
+      },
+      "4room": {
+        "price": 640000,
+        "psf": 708,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -191,6 +224,18 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 481000,
+        "psf": 698,
+        "sales": 4
+      },
+      "4room": {
+        "price": 848000,
+        "psf": 758,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -234,6 +279,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 730000,
+        "psf": 807,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -276,6 +328,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 818000,
+        "psf": 742,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -321,6 +380,13 @@
       "3room": 16,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 520000,
+        "psf": 755,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -363,6 +429,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 722000,
+        "psf": 787,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -408,6 +481,18 @@
       "3room": 66,
       "4room": 50
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 535000,
+        "psf": 777,
+        "sales": 11
+      },
+      "4room": {
+        "price": 721944,
+        "psf": 727,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -450,6 +535,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 860000,
+        "psf": 773,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -494,6 +586,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 728000,
+        "psf": 697,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -527,6 +626,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 725000,
+        "psf": 760,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -570,6 +676,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 808000,
+        "psf": 795,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -616,6 +729,18 @@
       "4room": 50,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 560000,
+        "psf": 813,
+        "sales": 3
+      },
+      "4room": {
+        "price": 836000,
+        "psf": 747,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -660,6 +785,13 @@
       "3room": 64,
       "4room": 46
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 550000,
+        "psf": 766,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -694,6 +826,13 @@
     "sold_units_by_type": {
       "5room": 84,
       "exec": 8
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1039000,
+        "psf": 798,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -730,6 +869,13 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 675000,
+        "psf": 705,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -763,6 +909,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1405000,
+        "psf": 864,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -798,6 +951,13 @@
     "sold_units_by_type": {
       "3room": 19,
       "4room": 7
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 820000,
+        "psf": 837,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -837,6 +997,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 550000,
+        "psf": 798,
+        "sales": 1
+      },
+      "4room": {
+        "price": 740000,
+        "psf": 755,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -871,6 +1043,13 @@
     "sold_units_by_type": {
       "4room": 114
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 734000,
+        "psf": 750,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -904,6 +1083,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 788000,
+        "psf": 750,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -940,6 +1126,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 672500,
+        "psf": 744,
+        "sales": 6
+      },
+      "5room": {
+        "price": 905000,
+        "psf": 695,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -974,6 +1172,18 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 739,
+        "sales": 1
+      },
+      "5room": {
+        "price": 968000,
+        "psf": 743,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1010,6 +1220,18 @@
       "4room": 44,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 728,
+        "sales": 1
+      },
+      "5room": {
+        "price": 926944,
+        "psf": 712,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1044,6 +1266,18 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 675000,
+        "psf": 747,
+        "sales": 2
+      },
+      "5room": {
+        "price": 960000,
+        "psf": 676,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1080,6 +1314,13 @@
       "5room": 84,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 940000,
+        "psf": 722,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1115,6 +1356,13 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 507000,
+        "psf": 736,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1149,6 +1397,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 752500,
+        "psf": 738,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1182,6 +1437,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 719,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1218,6 +1480,7 @@
       "3room": 21,
       "4room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1253,6 +1516,13 @@
       "3room": 21,
       "4room": 7
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 788000,
+        "psf": 832,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1286,6 +1556,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1295000,
+        "psf": 797,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1322,6 +1599,18 @@
       "5room": 84,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 958000,
+        "psf": 736,
+        "sales": 4
+      },
+      "exec": {
+        "price": 1550000,
+        "psf": 883,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -1357,6 +1646,18 @@
       "4room": 44,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 730,
+        "sales": 1
+      },
+      "5room": {
+        "price": 865000,
+        "psf": 675,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -1390,6 +1691,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "multigen": 48
+    },
+    "resale_by_type": {
+      "multigen": {
+        "price": 1468888,
+        "psf": 827,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1426,6 +1734,18 @@
       "4room": 52,
       "5room": 53
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 655000,
+        "psf": 688,
+        "sales": 4
+      },
+      "5room": {
+        "price": 895000,
+        "psf": 699,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -1461,6 +1781,7 @@
       "4room": 10,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1495,6 +1816,13 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 40
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 920888,
+        "psf": 679,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1531,6 +1859,18 @@
       "4room": 42,
       "5room": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 719,
+        "sales": 5
+      },
+      "5room": {
+        "price": 850000,
+        "psf": 647,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1565,6 +1905,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 728800,
+        "psf": 806,
+        "sales": 1
+      },
+      "5room": {
+        "price": 900000,
+        "psf": 703,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1601,6 +1953,13 @@
       "4room": 10,
       "5room": 6
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 818888,
+        "psf": 732,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1635,6 +1994,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 740000,
+        "psf": 664,
+        "sales": 6
+      },
+      "5room": {
+        "price": 899999,
+        "psf": 664,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1671,6 +2042,18 @@
       "4room": 74,
       "5room": 41
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 680,
+        "sales": 2
+      },
+      "5room": {
+        "price": 879888,
+        "psf": 670,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1706,6 +2089,18 @@
       "4room": 70,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 678,
+        "sales": 5
+      },
+      "5room": {
+        "price": 865000,
+        "psf": 659,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -1740,6 +2135,13 @@
     "sold_units_by_type": {
       "4room": 52,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 552500,
+        "psf": 611,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1777,6 +2179,13 @@
       "4room": 18,
       "multigen": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 663000,
+        "psf": 733,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -1811,6 +2220,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 669,
+        "sales": 2
+      },
+      "5room": {
+        "price": 930000,
+        "psf": 708,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1847,6 +2268,13 @@
       "3room": 8,
       "4room": 19
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 648000,
+        "psf": 717,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1882,6 +2310,13 @@
       "3room": 8,
       "4room": 19
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 645000,
+        "psf": 644,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1908,6 +2343,7 @@
       "3room": 16,
       "4room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1934,6 +2370,7 @@
       "3room": 9,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -1969,6 +2406,7 @@
       "2room": 41,
       "studio_apartment": 135
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2004,6 +2442,18 @@
       "4room": 56,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 644000,
+        "psf": 712,
+        "sales": 5
+      },
+      "5room": {
+        "price": 950000,
+        "psf": 693,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2030,6 +2480,18 @@
       "4room": 64,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 680000,
+        "psf": 661,
+        "sales": 5
+      },
+      "5room": {
+        "price": 922500,
+        "psf": 708,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2055,6 +2517,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 102
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1008888,
+        "psf": 772,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2091,6 +2560,13 @@
       "4room": 12,
       "5room": 102
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 963000,
+        "psf": 739,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2116,6 +2592,7 @@
     "sold_units_by_type": {
       "4room": 182
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2143,6 +2620,7 @@
       "3room": 80,
       "4room": 90
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -2167,6 +2645,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 102
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1005000,
+        "psf": 772,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2203,6 +2688,13 @@
       "4room": 4,
       "5room": 94
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 963000,
+        "psf": 723,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2237,6 +2729,13 @@
     "sold_units_by_type": {
       "exec": 20
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1200000,
+        "psf": 774,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2270,6 +2769,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "exec": 16
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1236400,
+        "psf": 798,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2306,6 +2812,13 @@
       "4room": 4,
       "5room": 94
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1039000,
+        "psf": 770,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2339,6 +2852,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "exec": 24
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1150000,
+        "psf": 752,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2375,6 +2895,13 @@
       "4room": 4,
       "5room": 94
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 940000,
+        "psf": 722,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2409,6 +2936,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 102
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 960000,
+        "psf": 722,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2445,6 +2979,18 @@
       "4room": 12,
       "5room": 102
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 688,
+        "sales": 1
+      },
+      "5room": {
+        "price": 952888,
+        "psf": 732,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2479,6 +3025,18 @@
     "sold_units_by_type": {
       "4room": 64,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 708000,
+        "psf": 715,
+        "sales": 5
+      },
+      "5room": {
+        "price": 957500,
+        "psf": 729,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2515,6 +3073,18 @@
       "4room": 64,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 702,
+        "sales": 1
+      },
+      "5room": {
+        "price": 980000,
+        "psf": 746,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2550,6 +3120,13 @@
       "5room": 68,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1025000,
+        "psf": 787,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2574,6 +3151,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "exec": 16
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1160000,
+        "psf": 738,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2600,6 +3184,13 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 48
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 923500,
+        "psf": 709,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2639,6 +3230,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 567000,
+        "psf": 823,
+        "sales": 3
+      },
+      "4room": {
+        "price": 693888,
+        "psf": 767,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2674,6 +3277,18 @@
       "4room": 64,
       "5room": 34
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 784,
+        "sales": 1
+      },
+      "5room": {
+        "price": 875000,
+        "psf": 672,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2700,6 +3315,13 @@
       "5room": 68,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 919444,
+        "psf": 706,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2725,6 +3347,7 @@
     "sold_units_by_type": {
       "exec": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2750,6 +3373,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 675444,
+        "psf": 726,
+        "sales": 4
+      },
+      "5room": {
+        "price": 850000,
+        "psf": 653,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2777,6 +3412,18 @@
       "3room": 80,
       "4room": 40
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 556000,
+        "psf": 807,
+        "sales": 5
+      },
+      "4room": {
+        "price": 708444,
+        "psf": 784,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2803,6 +3450,18 @@
       "4room": 64,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 709000,
+        "psf": 771,
+        "sales": 4
+      },
+      "5room": {
+        "price": 873888,
+        "psf": 671,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2828,6 +3487,18 @@
     "sold_units_by_type": {
       "4room": 71,
       "5room": 53
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 728000,
+        "psf": 815,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1014000,
+        "psf": 772,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2864,6 +3535,13 @@
       "5room": 84,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1020000,
+        "psf": 783,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2889,6 +3567,13 @@
     "sold_units_by_type": {
       "3room": 44,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 531500,
+        "psf": 772,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2916,6 +3601,18 @@
       "4room": 87,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 718000,
+        "psf": 804,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1010000,
+        "psf": 775,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2941,6 +3638,18 @@
     "sold_units_by_type": {
       "4room": 43,
       "5room": 41
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 702500,
+        "psf": 786,
+        "sales": 2
+      },
+      "5room": {
+        "price": 980000,
+        "psf": 752,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2968,6 +3677,13 @@
       "5room": 68,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1012444,
+        "psf": 777,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -2993,6 +3709,18 @@
     "sold_units_by_type": {
       "3room": 44,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 625000,
+        "psf": 907,
+        "sales": 1
+      },
+      "4room": {
+        "price": 750000,
+        "psf": 839,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3020,6 +3748,18 @@
       "3room": 44,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 548000,
+        "psf": 795,
+        "sales": 5
+      },
+      "4room": {
+        "price": 738000,
+        "psf": 781,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3045,6 +3785,13 @@
     "sold_units_by_type": {
       "exec": 80
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1288888,
+        "psf": 843,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3069,6 +3816,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "exec": 80
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1418888,
+        "psf": 903,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3096,6 +3850,13 @@
       "3room": 44,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 544000,
+        "psf": 790,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3121,6 +3882,13 @@
     "sold_units_by_type": {
       "3room": 44,
       "4room": 44
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 720000,
+        "psf": 787,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3148,6 +3916,18 @@
       "5room": 68,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1000000,
+        "psf": 768,
+        "sales": 5
+      },
+      "exec": {
+        "price": 1320000,
+        "psf": 818,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3173,6 +3953,13 @@
     "sold_units_by_type": {
       "4room": 43,
       "5room": 41
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 900000,
+        "psf": 691,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3200,6 +3987,18 @@
       "5room": 84,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1105000,
+        "psf": 855,
+        "sales": 2
+      },
+      "exec": {
+        "price": 1650000,
+        "psf": 946,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3225,6 +4024,18 @@
     "sold_units_by_type": {
       "3room": 44,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 605000,
+        "psf": 878,
+        "sales": 2
+      },
+      "4room": {
+        "price": 830000,
+        "psf": 929,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3261,6 +4072,18 @@
       "5room": 84,
       "exec": 8
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1049000,
+        "psf": 805,
+        "sales": 4
+      },
+      "exec": {
+        "price": 1588000,
+        "psf": 905,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3295,6 +4118,13 @@
     "sold_units_by_type": {
       "3room": 44,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 559444,
+        "psf": 812,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3331,6 +4161,13 @@
       "4room": 36,
       "5room": 48
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 995000,
+        "psf": 764,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3366,6 +4203,13 @@
       "4room": 63,
       "5room": 33
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1050000,
+        "psf": 806,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3391,6 +4235,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1200000,
+        "psf": 738,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3415,6 +4266,13 @@
     "total_dwelling_units": 6,
     "sold_units_by_type": {
       "exec": 6
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1088000,
+        "psf": 683,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3442,6 +4300,13 @@
       "4room": 47,
       "5room": 13
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 815000,
+        "psf": 735,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3467,6 +4332,18 @@
     "sold_units_by_type": {
       "4room": 53,
       "5room": 19
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 848888,
+        "psf": 704,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1105000,
+        "psf": 778,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3494,6 +4371,13 @@
       "4room": 54,
       "5room": 19
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 856500,
+        "psf": 717,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3519,6 +4403,13 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 13
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 805000,
+        "psf": 716,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3546,6 +4437,18 @@
       "4room": 53,
       "5room": 19
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 891500,
+        "psf": 804,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1120000,
+        "psf": 765,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3570,6 +4473,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "exec": 16
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1215000,
+        "psf": 773,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3597,6 +4507,13 @@
       "4room": 52,
       "5room": 13
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 841500,
+        "psf": 722,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3623,6 +4540,7 @@
       "4room": 61,
       "5room": 13
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3649,6 +4567,18 @@
       "4room": 48,
       "5room": 13
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 870000,
+        "psf": 685,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1130000,
+        "psf": 766,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3673,6 +4603,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "exec": 80
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1249000,
+        "psf": 779,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -3700,6 +4637,13 @@
       "4room": 81,
       "5room": 23
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 850000,
+        "psf": 752,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3725,6 +4669,13 @@
     "sold_units_by_type": {
       "4room": 67,
       "5room": 16
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 980000,
+        "psf": 655,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3752,6 +4703,7 @@
       "4room": 45,
       "5room": 15
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3777,6 +4729,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 13
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 840000,
+        "psf": 746,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1169000,
+        "psf": 793,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3804,6 +4768,13 @@
       "4room": 54,
       "5room": 19
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 791000,
+        "psf": 701,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3828,6 +4799,13 @@
     "total_dwelling_units": 14,
     "sold_units_by_type": {
       "exec": 14
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1160000,
+        "psf": 728,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3854,6 +4832,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1268440,
+        "psf": 799,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3879,6 +4864,13 @@
     "sold_units_by_type": {
       "3room": 280,
       "5room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 362888,
+        "psf": 496,
+        "sales": 13
+      }
     },
     "nearest_stations": [
       {
@@ -3923,6 +4915,18 @@
       "4room": 47,
       "5room": 17
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 777500,
+        "psf": 695,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1020000,
+        "psf": 682,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3949,6 +4953,18 @@
       "4room": 45,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 838000,
+        "psf": 689,
+        "sales": 3
+      },
+      "5room": {
+        "price": 970000,
+        "psf": 745,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -3973,6 +4989,13 @@
     "total_dwelling_units": 67,
     "sold_units_by_type": {
       "exec": 67
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1200000,
+        "psf": 764,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -4001,6 +5024,13 @@
       "5room": 29,
       "exec": 23
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1071944,
+        "psf": 823,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4028,6 +5058,18 @@
       "5room": 26,
       "exec": 21
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 886500,
+        "psf": 807,
+        "sales": 4
+      },
+      "exec": {
+        "price": 1388000,
+        "psf": 915,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4053,6 +5095,18 @@
     "sold_units_by_type": {
       "4room": 37,
       "5room": 17
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 738000,
+        "psf": 653,
+        "sales": 1
+      },
+      "5room": {
+        "price": 958888,
+        "psf": 670,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4080,6 +5134,13 @@
       "4room": 89,
       "5room": 23
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 825000,
+        "psf": 697,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4105,6 +5166,13 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 9
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 800000,
+        "psf": 658,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4132,6 +5200,13 @@
       "4room": 80,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 880000,
+        "psf": 732,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4158,6 +5233,13 @@
       "4room": 108,
       "5room": 10
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 790000,
+        "psf": 720,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4183,6 +5265,13 @@
     "sold_units_by_type": {
       "3room": 140,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 354000,
+        "psf": 506,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -4226,6 +5315,13 @@
     "sold_units_by_type": {
       "4room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 825000,
+        "psf": 730,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4250,6 +5346,13 @@
     "total_dwelling_units": 94,
     "sold_units_by_type": {
       "exec": 94
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1240000,
+        "psf": 789,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -4277,6 +5380,13 @@
       "4room": 68,
       "5room": 7
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 823000,
+        "psf": 735,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4301,6 +5411,13 @@
     "total_dwelling_units": 61,
     "sold_units_by_type": {
       "4room": 61
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 798800,
+        "psf": 657,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4328,6 +5445,13 @@
       "4room": 43,
       "5room": 9
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 880500,
+        "psf": 772,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4354,6 +5478,13 @@
       "4room": 45,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 840000,
+        "psf": 724,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4379,6 +5510,18 @@
     "sold_units_by_type": {
       "4room": 80,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 835000,
+        "psf": 747,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1050000,
+        "psf": 739,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4407,6 +5550,13 @@
       "5room": 33,
       "exec": 10
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 860000,
+        "psf": 776,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4431,6 +5581,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1230000,
+        "psf": 772,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4458,6 +5615,18 @@
       "4room": 84,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 895000,
+        "psf": 760,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1090000,
+        "psf": 761,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4482,6 +5651,13 @@
     "total_dwelling_units": 144,
     "sold_units_by_type": {
       "3room": 144
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 368000,
+        "psf": 526,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4525,6 +5701,13 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1200000,
+        "psf": 758,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4551,6 +5734,13 @@
       "5room": 24,
       "exec": 10
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 871000,
+        "psf": 723,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4576,6 +5766,13 @@
       "4room": 24,
       "5room": 46
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1050000,
+        "psf": 806,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4599,6 +5796,13 @@
     "total_dwelling_units": 116,
     "sold_units_by_type": {
       "4room": 116
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 810000,
+        "psf": 731,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4624,6 +5828,7 @@
     "sold_units_by_type": {
       "exec": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -4648,6 +5853,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1220000,
+        "psf": 752,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4675,6 +5887,13 @@
       "4room": 70,
       "5room": 10
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 835444,
+        "psf": 746,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -4699,6 +5918,7 @@
     "sold_units_by_type": {
       "exec": 10
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -4722,6 +5942,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "4room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 950000,
+        "psf": 761,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4748,6 +5975,18 @@
       "4room": 70,
       "5room": 10
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 795000,
+        "psf": 703,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1090000,
+        "psf": 767,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4771,6 +6010,13 @@
     "total_dwelling_units": 198,
     "sold_units_by_type": {
       "4room": 198
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 508000,
+        "psf": 536,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -4815,6 +6061,18 @@
       "4room": 80,
       "5room": 10
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 775000,
+        "psf": 679,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1080000,
+        "psf": 766,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4840,6 +6098,13 @@
       "4room": 24,
       "5room": 46
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1112500,
+        "psf": 854,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4863,6 +6128,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "4room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 983500,
+        "psf": 826,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4889,6 +6161,13 @@
       "4room": 35,
       "5room": 47
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 710000,
+        "psf": 589,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4913,6 +6192,13 @@
     "sold_units_by_type": {
       "4room": 113,
       "5room": 5
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 894444,
+        "psf": 740,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4939,6 +6225,13 @@
       "4room": 54,
       "5room": 17
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 865000,
+        "psf": 718,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -4964,6 +6257,7 @@
       "4room": 50,
       "5room": 13
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -4987,6 +6281,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "exec": 90
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1290000,
+        "psf": 821,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -5013,6 +6314,13 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1050000,
+        "psf": 650,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -5037,6 +6345,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 15
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 738000,
+        "psf": 659,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1080000,
+        "psf": 754,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5063,6 +6383,13 @@
       "4room": 54,
       "5room": 15
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 850000,
+        "psf": 705,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -5086,6 +6413,13 @@
     "total_dwelling_units": 85,
     "sold_units_by_type": {
       "exec": 85
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1285000,
+        "psf": 816,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5113,6 +6447,13 @@
       "4room": 72,
       "5room": 13
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 810000,
+        "psf": 679,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -5137,6 +6478,13 @@
     "sold_units_by_type": {
       "4room": 96,
       "5room": 25
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 725000,
+        "psf": 635,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5164,6 +6512,13 @@
       "4room": 58,
       "5room": 17
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 875000,
+        "psf": 726,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "upper-thomson",
@@ -5188,6 +6543,13 @@
     "sold_units_by_type": {
       "4room": 67,
       "5room": 17
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 815000,
+        "psf": 706,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5214,6 +6576,13 @@
       "4room": 54,
       "5room": 15
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 785000,
+        "psf": 701,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "upper-thomson",
@@ -5237,6 +6606,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "4room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 790000,
+        "psf": 706,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5263,6 +6639,13 @@
     "sold_units_by_type": {
       "4room": 88,
       "5room": 11
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 776000,
+        "psf": 669,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5298,6 +6681,13 @@
     "sold_units_by_type": {
       "4room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 847500,
+        "psf": 753,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5332,6 +6722,13 @@
     "sold_units_by_type": {
       "4room": 63,
       "5room": 8
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 845000,
+        "psf": 755,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5377,6 +6774,13 @@
       "4room": 85,
       "5room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 795000,
+        "psf": 710,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5420,6 +6824,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 801444,
+        "psf": 692,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5454,6 +6865,18 @@
     "sold_units_by_type": {
       "4room": 80,
       "5room": 80
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1250000,
+        "psf": 1222,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1594000,
+        "psf": 1234,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5490,6 +6913,18 @@
       "4room": 40,
       "5room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1090000,
+        "psf": 1066,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1475000,
+        "psf": 1142,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5524,6 +6959,18 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1120000,
+        "psf": 1095,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1469000,
+        "psf": 1137,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -5560,6 +7007,13 @@
       "4room": 68,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 800000,
+        "psf": 688,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5585,6 +7039,7 @@
     "sold_units_by_type": {
       "4room": 25
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5610,6 +7065,13 @@
     "sold_units_by_type": {
       "4room": 68,
       "exec": 8
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 880000,
+        "psf": 757,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5637,6 +7099,18 @@
       "4room": 84,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 850000,
+        "psf": 731,
+        "sales": 3
+      },
+      "exec": {
+        "price": 1580000,
+        "psf": 985,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5661,6 +7135,13 @@
     "total_dwelling_units": 32,
     "sold_units_by_type": {
       "4room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 795000,
+        "psf": 717,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5688,6 +7169,18 @@
       "4room": 67,
       "5room": 64
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 894000,
+        "psf": 822,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1138444,
+        "psf": 860,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5713,6 +7206,18 @@
     "sold_units_by_type": {
       "4room": 67,
       "5room": 64
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 901500,
+        "psf": 831,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1050000,
+        "psf": 806,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5740,6 +7245,18 @@
       "4room": 65,
       "5room": 92
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 940444,
+        "psf": 852,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1075000,
+        "psf": 821,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5765,6 +7282,13 @@
     "sold_units_by_type": {
       "4room": 65,
       "5room": 92
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1130000,
+        "psf": 854,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5792,6 +7316,18 @@
       "4room": 67,
       "5room": 64
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 900000,
+        "psf": 820,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1120000,
+        "psf": 860,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5818,6 +7354,18 @@
       "4room": 67,
       "5room": 64
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 823000,
+        "psf": 765,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1068000,
+        "psf": 820,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -5842,6 +7390,13 @@
     "total_dwelling_units": 70,
     "sold_units_by_type": {
       "exec": 70
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1353000,
+        "psf": 849,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -5877,6 +7432,7 @@
       "3room": 16,
       "4room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "marymount",
@@ -5910,6 +7466,13 @@
     "sold_units_by_type": {
       "4room": 16,
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 945000,
+        "psf": 703,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5946,6 +7509,23 @@
       "4room": 48,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 540000,
+        "psf": 749,
+        "sales": 5
+      },
+      "4room": {
+        "price": 746000,
+        "psf": 753,
+        "sales": 2
+      },
+      "5room": {
+        "price": 915000,
+        "psf": 634,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "marymount",
@@ -5981,6 +7561,18 @@
       "4room": 48,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 540000,
+        "psf": 749,
+        "sales": 5
+      },
+      "4room": {
+        "price": 779000,
+        "psf": 787,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "marymount",
@@ -6014,6 +7606,18 @@
     "sold_units_by_type": {
       "3room": 16,
       "4room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 542000,
+        "psf": 663,
+        "sales": 1
+      },
+      "4room": {
+        "price": 720000,
+        "psf": 687,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6062,6 +7666,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 550000,
+        "psf": 763,
+        "sales": 3
+      },
+      "4room": {
+        "price": 625000,
+        "psf": 638,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "marymount",
@@ -6096,6 +7712,18 @@
       "3room": 116,
       "4room": 48,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 540000,
+        "psf": 749,
+        "sales": 3
+      },
+      "4room": {
+        "price": 693000,
+        "psf": 700,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6132,6 +7760,18 @@
       "4room": 48,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 533000,
+        "psf": 739,
+        "sales": 7
+      },
+      "4room": {
+        "price": 655000,
+        "psf": 656,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "marymount",
@@ -6166,6 +7806,13 @@
       "4room": 24,
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 905000,
+        "psf": 695,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "marymount",
@@ -6199,6 +7846,18 @@
     "sold_units_by_type": {
       "3room": 16,
       "4room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 500000,
+        "psf": 693,
+        "sales": 1
+      },
+      "4room": {
+        "price": 697500,
+        "psf": 665,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6244,6 +7903,13 @@
       "4room": 16,
       "5room": 74
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 950000,
+        "psf": 729,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "marymount",
@@ -6278,6 +7944,18 @@
       "3room": 81,
       "4room": 81
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 544500,
+        "psf": 755,
+        "sales": 8
+      },
+      "4room": {
+        "price": 782000,
+        "psf": 794,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "marymount",
@@ -6310,6 +7988,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "exec": 24
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1280444,
+        "psf": 767,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6352,6 +8037,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 900000,
+        "psf": 697,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6396,6 +8088,18 @@
       "3room": 68,
       "4room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 555828,
+        "psf": 807,
+        "sales": 3
+      },
+      "4room": {
+        "price": 685000,
+        "psf": 736,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -6438,6 +8142,7 @@
     "sold_units_by_type": {
       "exec": 24
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -6479,6 +8184,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 925000,
+        "psf": 716,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6523,6 +8235,18 @@
       "3room": 93,
       "4room": 69
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 580000,
+        "psf": 842,
+        "sales": 9
+      },
+      "4room": {
+        "price": 740000,
+        "psf": 804,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -6566,6 +8290,18 @@
       "3room": 96,
       "4room": 48
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 538000,
+        "psf": 781,
+        "sales": 1
+      },
+      "4room": {
+        "price": 729000,
+        "psf": 806,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -6607,6 +8343,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 962500,
+        "psf": 745,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6652,6 +8395,7 @@
       "1room": 168,
       "2room": 240
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -6696,6 +8440,13 @@
       "5room": 18,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 801388,
+        "psf": 710,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -6729,6 +8480,18 @@
     "sold_units_by_type": {
       "5room": 72,
       "exec": 8
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 970000,
+        "psf": 721,
+        "sales": 5
+      },
+      "exec": {
+        "price": 1624444,
+        "psf": 959,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6765,6 +8528,13 @@
       "5room": 14,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 840000,
+        "psf": 697,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "upper-thomson",
@@ -6798,6 +8568,13 @@
     "sold_units_by_type": {
       "5room": 84,
       "exec": 8
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1007500,
+        "psf": 764,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6834,6 +8611,18 @@
       "5room": 18,
       "exec": 7
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 856500,
+        "psf": 758,
+        "sales": 2
+      },
+      "5room": {
+        "price": 950000,
+        "psf": 723,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "upper-thomson",
@@ -6869,6 +8658,18 @@
       "5room": 14,
       "exec": 6
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 890000,
+        "psf": 725,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1158000,
+        "psf": 882,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "upper-thomson",
@@ -6902,6 +8703,13 @@
     "sold_units_by_type": {
       "5room": 76,
       "exec": 8
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1020000,
+        "psf": 759,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6938,6 +8746,23 @@
       "5room": 18,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 677,
+        "sales": 3
+      },
+      "5room": {
+        "price": 888000,
+        "psf": 671,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1350000,
+        "psf": 671,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "upper-thomson",
@@ -6973,6 +8798,18 @@
       "5room": 16,
       "exec": 6
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 760000,
+        "psf": 663,
+        "sales": 2
+      },
+      "5room": {
+        "price": 835000,
+        "psf": 631,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "upper-thomson",
@@ -7006,6 +8843,13 @@
     "sold_units_by_type": {
       "5room": 84,
       "exec": 8
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1175000,
+        "psf": 873,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7041,6 +8885,13 @@
       "4room": 50,
       "exec": 4
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 810000,
+        "psf": 717,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "upper-thomson",
@@ -7073,6 +8924,13 @@
     "total_dwelling_units": 30,
     "sold_units_by_type": {
       "exec": 30
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1315000,
+        "psf": 825,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7107,6 +8965,13 @@
     "sold_units_by_type": {
       "5room": 52,
       "exec": 8
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1000000,
+        "psf": 765,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7143,6 +9008,13 @@
       "5room": 18,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 784000,
+        "psf": 701,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -7178,6 +9050,18 @@
       "5room": 9,
       "exec": 4
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 842944,
+        "psf": 722,
+        "sales": 2
+      },
+      "5room": {
+        "price": 970000,
+        "psf": 739,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "upper-thomson",
@@ -7211,6 +9095,13 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 10
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 884000,
+        "psf": 753,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7247,6 +9138,7 @@
       "4room": 13,
       "5room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -7290,6 +9182,18 @@
     "sold_units_by_type": {
       "4room": 35,
       "5room": 5
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 955000,
+        "psf": 785,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1070000,
+        "psf": 783,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7335,6 +9239,13 @@
       "4room": 42,
       "5room": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 860000,
+        "psf": 776,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bishan",
@@ -7369,6 +9280,7 @@
     "sold_units_by_type": {
       "4room": 221
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -7394,6 +9306,7 @@
     "sold_units_by_type": {
       "4room": 244
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -7421,6 +9334,7 @@
       "3room": 54,
       "4room": 56
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -7446,6 +9360,7 @@
     "sold_units_by_type": {
       "4room": 230
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -7471,6 +9386,7 @@
     "sold_units_by_type": {
       "4room": 301
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",
@@ -7497,6 +9413,7 @@
       "3room": 70,
       "4room": 170
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bishan",

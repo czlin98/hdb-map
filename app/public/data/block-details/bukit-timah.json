@@ -11,6 +11,13 @@
     "sold_units_by_type": {
       "5room": 88
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 977500,
+        "psf": 732,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-road",
@@ -45,6 +52,18 @@
       "4room": 72,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 908000,
+        "psf": 811,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1240000,
+        "psf": 944,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -68,6 +87,13 @@
     "total_dwelling_units": 36,
     "sold_units_by_type": {
       "exec": 36
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1450000,
+        "psf": 875,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -94,6 +120,18 @@
       "4room": 69,
       "5room": 46
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 925000,
+        "psf": 811,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1100000,
+        "psf": 838,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -118,6 +156,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 860000,
+        "psf": 768,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1222888,
+        "psf": 931,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -144,6 +194,18 @@
       "4room": 81,
       "5room": 57
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 960888,
+        "psf": 858,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1195000,
+        "psf": 888,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -169,6 +231,18 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 959000,
+        "psf": 857,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1124600,
+        "psf": 856,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -192,6 +266,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "exec": 16
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1290000,
+        "psf": 825,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -218,6 +299,18 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 920000,
+        "psf": 822,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1200000,
+        "psf": 914,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -242,6 +335,18 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 63
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 899000,
+        "psf": 803,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1245000,
+        "psf": 926,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -268,6 +373,7 @@
       "3room": 13,
       "4room": 9
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -293,6 +399,13 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 601444,
+        "psf": 873,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -317,6 +430,13 @@
     "sold_units_by_type": {
       "3room": 10,
       "4room": 56
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 655000,
+        "psf": 684,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -350,6 +470,13 @@
     "total_dwelling_units": 78,
     "sold_units_by_type": {
       "exec": 78
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1437500,
+        "psf": 902,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -385,6 +512,7 @@
       "2room": 57,
       "studio_apartment": 75
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -409,6 +537,18 @@
     "sold_units_by_type": {
       "3room": 28,
       "4room": 122
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 516944,
+        "psf": 632,
+        "sales": 2
+      },
+      "4room": {
+        "price": 638000,
+        "psf": 651,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -453,6 +593,13 @@
     "sold_units_by_type": {
       "exec": 64
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1350000,
+        "psf": 859,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -486,6 +633,13 @@
     "sold_units_by_type": {
       "3room": 184,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 484000,
+        "psf": 633,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -531,6 +685,18 @@
       "4room": 72,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 946500,
+        "psf": 846,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1115000,
+        "psf": 849,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -563,6 +729,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1030000,
+        "psf": 787,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -598,6 +771,18 @@
       "4room": 72,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 931500,
+        "psf": 832,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1209000,
+        "psf": 899,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -631,6 +816,13 @@
     "sold_units_by_type": {
       "3room": 16,
       "4room": 74
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 577584,
+        "psf": 590,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -675,6 +867,13 @@
     "sold_units_by_type": {
       "exec": 78
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1423000,
+        "psf": 893,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "beauty-world",
@@ -707,6 +906,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1350000,
+        "psf": 871,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -742,6 +948,13 @@
       "3room": 180,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 459444,
+        "psf": 657,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-road",
@@ -765,6 +978,13 @@
     "total_dwelling_units": 32,
     "sold_units_by_type": {
       "exec": 32
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1400000,
+        "psf": 891,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -790,6 +1010,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 966555,
+        "psf": 863,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1280000,
+        "psf": 936,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {

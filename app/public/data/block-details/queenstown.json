@@ -12,6 +12,13 @@
       "3room": 118,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 500,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "one-north",
@@ -56,6 +63,13 @@
       "3room": 216,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 385500,
+        "psf": 551,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -91,6 +105,7 @@
     "rental_units_by_type": {
       "1room": 319
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -133,6 +148,13 @@
     "total_dwelling_units": 101,
     "sold_units_by_type": {
       "4room": 101
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 633,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -179,6 +201,18 @@
       "3room": 59,
       "4room": 6
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 280000,
+        "psf": 553,
+        "sales": 1
+      },
+      "3room": {
+        "price": 400000,
+        "psf": 554,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -213,6 +247,18 @@
       "2room": 10,
       "3room": 62,
       "4room": 4
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 300000,
+        "psf": 648,
+        "sales": 1
+      },
+      "3room": {
+        "price": 340000,
+        "psf": 574,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -249,6 +295,13 @@
       "3room": 80,
       "4room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 591,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -283,6 +336,7 @@
     "rental_units_by_type": {
       "2room": 99
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -317,6 +371,7 @@
     "rental_units_by_type": {
       "2room": 99
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -351,6 +406,7 @@
     "rental_units_by_type": {
       "2room": 99
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -395,6 +451,7 @@
     "rental_units_by_type": {
       "2room": 99
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -443,6 +500,13 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 619,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -487,6 +551,13 @@
       "2room": 10,
       "3room": 68,
       "4room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 364000,
+        "psf": 555,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -533,6 +604,18 @@
       "4room": 84,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 505000,
+        "psf": 715,
+        "sales": 13
+      },
+      "4room": {
+        "price": 650000,
+        "psf": 686,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -578,6 +661,18 @@
       "3room": 62,
       "4room": 4
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 285000,
+        "psf": 563,
+        "sales": 2
+      },
+      "3room": {
+        "price": 355000,
+        "psf": 550,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -622,6 +717,13 @@
       "2room": 10,
       "3room": 66,
       "4room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 394000,
+        "psf": 546,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -671,6 +773,13 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 318000,
+        "psf": 492,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -716,6 +825,13 @@
       "3room": 64,
       "4room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 313500,
+        "psf": 460,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -759,6 +875,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 855000,
+        "psf": 679,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "one-north",
@@ -794,6 +917,23 @@
       "3room": 268,
       "4room": 80,
       "5room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 502500,
+        "psf": 715,
+        "sales": 14
+      },
+      "4room": {
+        "price": 615000,
+        "psf": 649,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1108000,
+        "psf": 700,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -838,6 +978,13 @@
     "sold_units_by_type": {
       "4room": 95
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 950000,
+        "psf": 849,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -870,6 +1017,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 880000,
+        "psf": 717,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -905,6 +1059,7 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -943,6 +1098,23 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 498000,
+        "psf": 712,
+        "sales": 11
+      },
+      "4room": {
+        "price": 640000,
+        "psf": 676,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1380000,
+        "psf": 872,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -987,6 +1159,13 @@
     "sold_units_by_type": {
       "4room": 95
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1019000,
+        "psf": 910,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -1020,6 +1199,13 @@
     "sold_units_by_type": {
       "5room": 59
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1207500,
+        "psf": 910,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -1043,6 +1229,13 @@
     "total_dwelling_units": 50,
     "sold_units_by_type": {
       "5room": 50
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1188888,
+        "psf": 913,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1077,6 +1270,13 @@
     "sold_units_by_type": {
       "5room": 40
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1300000,
+        "psf": 998,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -1109,6 +1309,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 908000,
+        "psf": 717,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1143,6 +1350,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 910000,
+        "psf": 723,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1188,6 +1402,18 @@
       "4room": 39,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 888000,
+        "psf": 757,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1108500,
+        "psf": 838,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1213,6 +1439,13 @@
       "4room": 32,
       "5room": 19
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1220000,
+        "psf": 867,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1236,6 +1469,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1230000,
+        "psf": 866,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1261,6 +1501,13 @@
     "sold_units_by_type": {
       "exec": 24
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1510000,
+        "psf": 961,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1284,6 +1531,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "exec": 110
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1355000,
+        "psf": 868,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1309,6 +1563,13 @@
     "sold_units_by_type": {
       "exec": 68
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1390000,
+        "psf": 884,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1332,6 +1593,13 @@
     "total_dwelling_units": 156,
     "sold_units_by_type": {
       "4room": 156
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 657,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1376,6 +1644,13 @@
     "sold_units_by_type": {
       "exec": 109
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1405250,
+        "psf": 903,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1410,6 +1685,7 @@
     "rental_units_by_type": {
       "1room": 196
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1446,6 +1722,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 368000,
+        "psf": 460,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1470,6 +1753,13 @@
     "sold_units_by_type": {
       "3room": 80
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 549,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1493,6 +1783,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "3room": 140
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 541,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1519,6 +1816,7 @@
     "rental_units_by_type": {
       "2room": 144
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1544,6 +1842,7 @@
     "rental_units_by_type": {
       "2room": 144
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1567,6 +1866,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "3room": 140
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 416000,
+        "psf": 560,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1593,6 +1899,13 @@
       "3room": 101,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 409500,
+        "psf": 576,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1618,6 +1931,7 @@
     "rental_units_by_type": {
       "2room": 208
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -1657,6 +1971,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 548,
+        "sales": 5
+      },
+      "4room": {
+        "price": 554888,
+        "psf": 606,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1686,6 +2012,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 444000,
+        "psf": 573,
+        "sales": 6
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 634,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1709,6 +2047,13 @@
     "total_dwelling_units": 100,
     "sold_units_by_type": {
       "3room": 100
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 499,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1738,6 +2083,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 364944,
+        "psf": 514,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1763,6 +2115,13 @@
       "3room": 101,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 368000,
+        "psf": 493,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1787,6 +2146,13 @@
     "sold_units_by_type": {
       "3room": 104,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 360888,
+        "psf": 559,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1816,6 +2182,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 310000,
+        "psf": 480,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1843,6 +2216,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 353000,
+        "psf": 547,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1867,6 +2247,13 @@
     "sold_units_by_type": {
       "3room": 144
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 343800,
+        "psf": 532,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1890,6 +2277,13 @@
     "total_dwelling_units": 228,
     "sold_units_by_type": {
       "4room": 228
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 528000,
+        "psf": 584,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1916,6 +2310,13 @@
       "3room": 198,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 370000,
+        "psf": 573,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1940,6 +2341,18 @@
     "sold_units_by_type": {
       "4room": 102,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 845444,
+        "psf": 863,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1035000,
+        "psf": 859,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1985,6 +2398,7 @@
     "rental_units_by_type": {
       "2room": 208
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -2020,6 +2434,13 @@
       "3room": 194,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 547,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2047,6 +2468,13 @@
     "rental_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 588,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2071,6 +2499,13 @@
     "sold_units_by_type": {
       "4room": 102,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 762500,
+        "psf": 804,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2108,6 +2543,13 @@
     },
     "rental_units_by_type": {
       "2room": 157
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 300000,
+        "psf": 619,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2153,6 +2595,18 @@
       "4room": 75,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 880000,
+        "psf": 861,
+        "sales": 5
+      },
+      "5room": {
+        "price": 940000,
+        "psf": 759,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2178,6 +2632,13 @@
       "4room": 75,
       "5room": 12
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1080000,
+        "psf": 872,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2202,6 +2663,18 @@
     "sold_units_by_type": {
       "4room": 27,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 879000,
+        "psf": 860,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1035444,
+        "psf": 836,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2237,6 +2710,18 @@
       "4room": 26,
       "5room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 930000,
+        "psf": 919,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1138000,
+        "psf": 919,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2270,6 +2755,18 @@
     "sold_units_by_type": {
       "3room": 156,
       "4room": 78
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 788000,
+        "psf": 1093,
+        "sales": 3
+      },
+      "4room": {
+        "price": 1250000,
+        "psf": 1262,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2306,6 +2803,18 @@
       "3room": 60,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 888000,
+        "psf": 1231,
+        "sales": 3
+      },
+      "4room": {
+        "price": 1025000,
+        "psf": 1095,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -2340,6 +2849,18 @@
     "sold_units_by_type": {
       "4room": 117,
       "5room": 117
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1109500,
+        "psf": 1120,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1459000,
+        "psf": 1159,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2376,6 +2897,13 @@
       "4room": 156,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1132500,
+        "psf": 1174,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -2410,6 +2938,18 @@
     "sold_units_by_type": {
       "4room": 102,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 820000,
+        "psf": 828,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1102500,
+        "psf": 923,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2455,6 +2995,13 @@
       "3room": 210,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 605,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -2490,6 +3037,13 @@
       "4room": 45,
       "5room": 31
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 795000,
+        "psf": 690,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2514,6 +3068,13 @@
     "sold_units_by_type": {
       "3room": 122,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 509,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2558,6 +3119,13 @@
     "sold_units_by_type": {
       "3room": 214,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 386000,
+        "psf": 550,
+        "sales": 13
+      }
     },
     "nearest_stations": [
       {
@@ -2604,6 +3172,18 @@
       "4room": 84,
       "5room": 10
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 495000,
+        "psf": 700,
+        "sales": 11
+      },
+      "4room": {
+        "price": 630000,
+        "psf": 665,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -2648,6 +3228,13 @@
       "3room": 164,
       "5room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 579,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -2691,6 +3278,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 982500,
+        "psf": 782,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "holland-village",
@@ -2726,6 +3320,13 @@
       "4room": 53,
       "5room": 33
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 860000,
+        "psf": 747,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2750,6 +3351,13 @@
     "sold_units_by_type": {
       "3room": 140,
       "5room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 412500,
+        "psf": 590,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2795,6 +3403,13 @@
       "3room": 186,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 542,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -2828,6 +3443,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1000000,
+        "psf": 794,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2864,6 +3486,18 @@
       "4room": 41,
       "5room": 62
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 822500,
+        "psf": 704,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1000000,
+        "psf": 749,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2897,6 +3531,13 @@
     "sold_units_by_type": {
       "5room": 26,
       "exec": 39
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1170000,
+        "psf": 744,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2942,6 +3583,18 @@
       "4room": 214,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1042500,
+        "psf": 1113,
+        "sales": 8
+      },
+      "5room": {
+        "price": 1450000,
+        "psf": 1192,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -2977,6 +3630,13 @@
       "4room": 42,
       "5room": 31
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1099000,
+        "psf": 807,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3009,6 +3669,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 507500,
+        "psf": 536,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -3054,6 +3721,18 @@
       "4room": 215,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 945000,
+        "psf": 1008,
+        "sales": 9
+      },
+      "5room": {
+        "price": 1504444,
+        "psf": 1237,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -3097,6 +3776,13 @@
     "sold_units_by_type": {
       "3room": 126
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 408000,
+        "psf": 522,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3130,6 +3816,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 442500,
+        "psf": 462,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3162,6 +3855,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 840000,
+        "psf": 626,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3207,6 +3907,18 @@
       "2room": 84,
       "3room": 143
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 515000,
+        "psf": 1018,
+        "sales": 4
+      },
+      "3room": {
+        "price": 700000,
+        "psf": 971,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -3250,6 +3962,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 775000,
+        "psf": 585,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "dover",
@@ -3287,6 +4006,23 @@
     },
     "rental_units_by_type": {
       "2room": 1
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 487500,
+        "psf": 964,
+        "sales": 2
+      },
+      "3room": {
+        "price": 758944,
+        "psf": 1052,
+        "sales": 4
+      },
+      "4room": {
+        "price": 960000,
+        "psf": 992,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -3332,6 +4068,18 @@
       "4room": 233,
       "5room": 75
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 940000,
+        "psf": 949,
+        "sales": 13
+      },
+      "5room": {
+        "price": 1288888,
+        "psf": 1060,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -3366,6 +4114,18 @@
     "sold_units_by_type": {
       "4room": 126,
       "5room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 980000,
+        "psf": 958,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1225000,
+        "psf": 918,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3410,6 +4170,18 @@
     "sold_units_by_type": {
       "3room": 78,
       "4room": 182
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 680500,
+        "psf": 910,
+        "sales": 8
+      },
+      "4room": {
+        "price": 927000,
+        "psf": 955,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -3456,6 +4228,18 @@
       "4room": 195,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 708888,
+        "psf": 941,
+        "sales": 1
+      },
+      "4room": {
+        "price": 935000,
+        "psf": 914,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "dover",
@@ -3499,6 +4283,18 @@
     "sold_units_by_type": {
       "4room": 138,
       "5room": 68
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 981500,
+        "psf": 960,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1235000,
+        "psf": 925,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3546,6 +4342,18 @@
       "4room": 146,
       "studio_apartment": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 735500,
+        "psf": 1005,
+        "sales": 4
+      },
+      "4room": {
+        "price": 1046500,
+        "psf": 1045,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "dover",
@@ -3583,6 +4391,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 500,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3628,6 +4443,13 @@
       "3room": 214,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 543,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -3671,6 +4493,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1113000,
+        "psf": 985,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1450000,
+        "psf": 1086,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3718,6 +4552,18 @@
       "4room": 147,
       "studio_apartment": 54
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 798000,
+        "psf": 1090,
+        "sales": 5
+      },
+      "4room": {
+        "price": 1064000,
+        "psf": 1063,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "dover",
@@ -3752,6 +4598,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1200000,
+        "psf": 1062,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1210000,
+        "psf": 899,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3797,6 +4655,13 @@
       "3room": 120,
       "4room": 40
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 878444,
+        "psf": 1316,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3830,6 +4695,13 @@
     "sold_units_by_type": {
       "4room": 59,
       "5room": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 913944,
+        "psf": 801,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3874,6 +4746,13 @@
     "sold_units_by_type": {
       "4room": 147
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1124000,
+        "psf": 1123,
+        "sales": 18
+      }
+    },
     "nearest_stations": [
       {
         "id": "dover",
@@ -3911,6 +4790,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 360000,
+        "psf": 567,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3956,6 +4842,13 @@
       "2room": 80,
       "3room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 795000,
+        "psf": 1191,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3989,6 +4882,18 @@
     "sold_units_by_type": {
       "3room": 148,
       "4room": 74
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 770000,
+        "psf": 1052,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1045000,
+        "psf": 1044,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4027,6 +4932,13 @@
     },
     "rental_units_by_type": {
       "3room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 609,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4072,6 +4984,18 @@
       "3room": 123,
       "4room": 40
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 864000,
+        "psf": 1295,
+        "sales": 4
+      },
+      "4room": {
+        "price": 1110000,
+        "psf": 1172,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -4105,6 +5029,18 @@
     "sold_units_by_type": {
       "3room": 74,
       "4room": 147
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 711000,
+        "psf": 971,
+        "sales": 4
+      },
+      "4room": {
+        "price": 1190000,
+        "psf": 1189,
+        "sales": 13
+      }
     },
     "nearest_stations": [
       {
@@ -4142,6 +5078,13 @@
       "4room": 82,
       "5room": 41
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 818000,
+        "psf": 1226,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -4178,6 +5121,7 @@
       "3room": 83,
       "other_room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -4212,6 +5156,13 @@
       "3room": 41,
       "4room": 80,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1250000,
+        "psf": 1399,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4249,6 +5200,7 @@
       "3room": 86,
       "other_room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -4282,6 +5234,18 @@
     "sold_units_by_type": {
       "2room": 104,
       "3room": 22
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 560000,
+        "psf": 1107,
+        "sales": 2
+      },
+      "3room": {
+        "price": 680000,
+        "psf": 1019,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4319,6 +5283,7 @@
       "3room": 88,
       "other_room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -4354,6 +5319,7 @@
       "4room": 39,
       "5room": 39
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -4390,6 +5356,7 @@
       "3room": 87,
       "other_room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -4424,6 +5391,7 @@
       "3room": 116,
       "4room": 42
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -4460,6 +5428,7 @@
       "3room": 88,
       "other_room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -4496,6 +5465,7 @@
       "3room": 84,
       "other_room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -4531,6 +5501,23 @@
       "4room": 84,
       "5room": 42
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 844000,
+        "psf": 1245,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1160000,
+        "psf": 1225,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1566000,
+        "psf": 1347,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -4564,6 +5551,13 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 26
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 974000,
+        "psf": 854,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4609,6 +5603,7 @@
     "rental_units_by_type": {
       "2room": 182
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "one-north",
@@ -4643,6 +5638,13 @@
     "sold_units_by_type": {
       "3room": 212,
       "5room": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 383500,
+        "psf": 548,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4679,6 +5681,18 @@
       "3room": 286,
       "4room": 84,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 490000,
+        "psf": 669,
+        "sales": 9
+      },
+      "4room": {
+        "price": 629000,
+        "psf": 664,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4723,6 +5737,7 @@
     "sold_units_by_type": {
       "3room": 17
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -4768,6 +5783,23 @@
       "4room": 42,
       "5room": 42
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 810000,
+        "psf": 1194,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1190000,
+        "psf": 1256,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1390000,
+        "psf": 1196,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -4802,6 +5834,13 @@
       "2room": 50,
       "3room": 100
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 800000,
+        "psf": 1180,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -4825,6 +5864,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "3room": 24
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475888,
+        "psf": 749,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4869,6 +5915,7 @@
     "sold_units_by_type": {
       "4room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -4905,6 +5952,7 @@
       "3room": 87,
       "other_room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -4939,6 +5987,18 @@
       "2room": 93,
       "3room": 93
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 560000,
+        "psf": 1107,
+        "sales": 1
+      },
+      "3room": {
+        "price": 810000,
+        "psf": 1194,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -4963,6 +6023,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -5006,6 +6067,13 @@
     "sold_units_by_type": {
       "4room": 10
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 998000,
+        "psf": 756,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5042,6 +6110,7 @@
       "3room": 87,
       "other_room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -5077,6 +6146,13 @@
       "4room": 84,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1340000,
+        "psf": 1426,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5104,6 +6180,13 @@
     },
     "rental_units_by_type": {
       "3room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 669,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5148,6 +6231,7 @@
     "sold_units_by_type": {
       "4room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5184,6 +6268,7 @@
       "3room": 70,
       "other_room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -5219,6 +6304,7 @@
       "3room": 64,
       "4room": 126
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5243,6 +6329,7 @@
     "sold_units_by_type": {
       "4room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5279,6 +6366,7 @@
       "3room": 83,
       "other_room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -5313,6 +6401,7 @@
       "3room": 4,
       "5room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -5359,6 +6448,7 @@
       "2room": 77,
       "3room": 14
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5392,6 +6482,7 @@
     "sold_units_by_type": {
       "3room": 19
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -5435,6 +6526,7 @@
     "sold_units_by_type": {
       "4room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -5468,6 +6560,13 @@
     "sold_units_by_type": {
       "3room": 14,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 661,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5512,6 +6611,7 @@
     "sold_units_by_type": {
       "4room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5548,6 +6648,7 @@
       "2room": 77,
       "3room": 14
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5582,6 +6683,18 @@
       "4room": 195,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 988000,
+        "psf": 1022,
+        "sales": 9
+      },
+      "5room": {
+        "price": 1258000,
+        "psf": 1062,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5609,6 +6722,7 @@
       "2room": 66,
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5643,6 +6757,18 @@
       "4room": 147,
       "5room": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 945000,
+        "psf": 975,
+        "sales": 8
+      },
+      "5room": {
+        "price": 1250000,
+        "psf": 1056,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5668,6 +6794,18 @@
       "3room": 128,
       "4room": 26,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 617,
+        "sales": 1
+      },
+      "4room": {
+        "price": 610000,
+        "psf": 603,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5713,6 +6851,13 @@
       "3room": 212,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 579,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -5747,6 +6892,13 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1200000,
+        "psf": 1062,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5793,6 +6945,18 @@
       "4room": 133,
       "5room": 39
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 750000,
+        "psf": 1106,
+        "sales": 10
+      },
+      "4room": {
+        "price": 1038000,
+        "psf": 1075,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -5826,6 +6990,13 @@
     "total_dwelling_units": 8,
     "sold_units_by_type": {
       "3room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 1040888,
+        "psf": 944,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5861,6 +7032,18 @@
       "4room": 147,
       "5room": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 938000,
+        "psf": 981,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1150000,
+        "psf": 971,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5886,6 +7069,23 @@
       "2room": 19,
       "3room": 64,
       "4room": 28
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 522500,
+        "psf": 1033,
+        "sales": 2
+      },
+      "3room": {
+        "price": 700000,
+        "psf": 1032,
+        "sales": 3
+      },
+      "4room": {
+        "price": 969000,
+        "psf": 948,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5922,6 +7122,18 @@
       "4room": 147,
       "5room": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 888000,
+        "psf": 929,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1145000,
+        "psf": 967,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5947,6 +7159,23 @@
       "2room": 28,
       "3room": 50,
       "4room": 28
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 525000,
+        "psf": 1038,
+        "sales": 2
+      },
+      "3room": {
+        "price": 692500,
+        "psf": 1021,
+        "sales": 2
+      },
+      "4room": {
+        "price": 948444,
+        "psf": 963,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5991,6 +7220,13 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 880888,
+        "psf": 906,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6025,6 +7261,18 @@
       "4room": 156,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 915000,
+        "psf": 945,
+        "sales": 13
+      },
+      "5room": {
+        "price": 1280000,
+        "psf": 1081,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6050,6 +7298,23 @@
       "3room": 106,
       "4room": 134,
       "5room": 39
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 785000,
+        "psf": 1158,
+        "sales": 5
+      },
+      "4room": {
+        "price": 1059444,
+        "psf": 1088,
+        "sales": 10
+      },
+      "5room": {
+        "price": 1350000,
+        "psf": 1100,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6094,6 +7359,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6129,6 +7395,23 @@
       "3room": 123,
       "4room": 82
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 540000,
+        "psf": 1067,
+        "sales": 1
+      },
+      "3room": {
+        "price": 816000,
+        "psf": 1223,
+        "sales": 16
+      },
+      "4room": {
+        "price": 1094188,
+        "psf": 1185,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6153,6 +7436,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6186,6 +7470,13 @@
     "sold_units_by_type": {
       "4room": 105,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 855000,
+        "psf": 836,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6223,6 +7514,7 @@
       "3room": 86,
       "other_room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -6256,6 +7548,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6290,6 +7583,13 @@
       "4room": 78,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 809,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6323,6 +7623,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6359,6 +7660,7 @@
       "3room": 85,
       "other_room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -6391,6 +7693,13 @@
     "total_dwelling_units": 8,
     "sold_units_by_type": {
       "3room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 788888,
+        "psf": 934,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6425,6 +7734,18 @@
     "sold_units_by_type": {
       "4room": 94,
       "5room": 29
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 925000,
+        "psf": 895,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1195556,
+        "psf": 1010,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6462,6 +7783,7 @@
       "3room": 82,
       "other_room": 5
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -6496,6 +7818,18 @@
       "4room": 101,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 842500,
+        "psf": 864,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1180000,
+        "psf": 997,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6529,6 +7863,13 @@
     "sold_units_by_type": {
       "3room": 212,
       "5room": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 370000,
+        "psf": 529,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -6568,6 +7909,18 @@
     },
     "rental_units_by_type": {
       "3room": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 636,
+        "sales": 7
+      },
+      "4room": {
+        "price": 661500,
+        "psf": 715,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6615,6 +7968,7 @@
       "3room": 86,
       "other_room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -6648,6 +8002,18 @@
     "sold_units_by_type": {
       "4room": 108,
       "5room": 29
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 902500,
+        "psf": 951,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1010000,
+        "psf": 845,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6685,6 +8051,18 @@
       "4room": 78,
       "studio_apartment": 56
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 728000,
+        "psf": 980,
+        "sales": 1
+      },
+      "4room": {
+        "price": 988888,
+        "psf": 948,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6719,6 +8097,18 @@
       "3room": 52,
       "4room": 110
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 766500,
+        "psf": 1017,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1072500,
+        "psf": 1019,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6752,6 +8142,18 @@
     "sold_units_by_type": {
       "3room": 52,
       "4room": 110
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 755000,
+        "psf": 1009,
+        "sales": 3
+      },
+      "4room": {
+        "price": 940000,
+        "psf": 934,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6789,6 +8191,7 @@
       "3room": 86,
       "other_room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -6822,6 +8225,18 @@
     "sold_units_by_type": {
       "4room": 29,
       "5room": 81
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 944000,
+        "psf": 974,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1295000,
+        "psf": 1028,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6859,6 +8274,18 @@
       "4room": 52,
       "studio_apartment": 56
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 758000,
+        "psf": 1021,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1006888,
+        "psf": 991,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -6895,6 +8322,7 @@
       "3room": 84,
       "other_room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -6922,6 +8350,7 @@
       "3room": 77,
       "other_room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -6968,6 +8397,7 @@
       "3room": 86,
       "other_room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -7001,6 +8431,18 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 979000,
+        "psf": 858,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1230000,
+        "psf": 900,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7044,6 +8486,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 900000,
+        "psf": 715,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7089,6 +8538,18 @@
       "3room": 27,
       "4room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 735000,
+        "psf": 1101,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1050000,
+        "psf": 1109,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7124,6 +8585,23 @@
       "4room": 38,
       "5room": 37
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 765000,
+        "psf": 1146,
+        "sales": 9
+      },
+      "4room": {
+        "price": 1125000,
+        "psf": 1188,
+        "sales": 13
+      },
+      "5room": {
+        "price": 1400000,
+        "psf": 1216,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7157,6 +8635,18 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 29
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 858000,
+        "psf": 731,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1315000,
+        "psf": 919,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7201,6 +8691,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 797500,
+        "psf": 636,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "buona-vista",
@@ -7239,6 +8736,18 @@
     },
     "rental_units_by_type": {
       "3room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 482000,
+        "psf": 735,
+        "sales": 7
+      },
+      "4room": {
+        "price": 554000,
+        "psf": 628,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7285,6 +8794,13 @@
       "5room": 60,
       "exec": 2
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1185000,
+        "psf": 847,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7322,6 +8838,18 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 297000,
+        "psf": 600,
+        "sales": 3
+      },
+      "3room": {
+        "price": 312500,
+        "psf": 484,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -7357,6 +8885,18 @@
       "5room": 64,
       "exec": 2
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 953750,
+        "psf": 844,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1200000,
+        "psf": 845,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7385,6 +8925,18 @@
     },
     "rental_units_by_type": {
       "2room": 4
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 290000,
+        "psf": 586,
+        "sales": 3
+      },
+      "3room": {
+        "price": 315000,
+        "psf": 488,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -7420,6 +8972,13 @@
       "4room": 67,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1022500,
+        "psf": 880,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7448,6 +9007,18 @@
     },
     "rental_units_by_type": {
       "2room": 5
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 287500,
+        "psf": 581,
+        "sales": 8
+      },
+      "3room": {
+        "price": 350000,
+        "psf": 542,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -7483,6 +9054,18 @@
       "4room": 54,
       "5room": 27
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 950000,
+        "psf": 865,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1228000,
+        "psf": 913,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7508,6 +9091,13 @@
       "2room": 8,
       "3room": 60,
       "4room": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 368400,
+        "psf": 558,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7553,6 +9143,13 @@
       "2room": 10,
       "3room": 90
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 348000,
+        "psf": 549,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -7596,6 +9193,13 @@
     "sold_units_by_type": {
       "2room": 10,
       "3room": 90
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 230000,
+        "psf": 465,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7641,6 +9245,18 @@
       "4room": 240,
       "5room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1139400,
+        "psf": 1230,
+        "sales": 26
+      },
+      "5room": {
+        "price": 1520000,
+        "psf": 1358,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7669,6 +9285,13 @@
     },
     "rental_units_by_type": {
       "2room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 561,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7714,6 +9337,18 @@
       "3room": 160,
       "4room": 160
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 800000,
+        "psf": 1143,
+        "sales": 16
+      },
+      "4room": {
+        "price": 1167000,
+        "psf": 1271,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7739,6 +9374,23 @@
       "2room": 10,
       "3room": 84,
       "4room": 3
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 233000,
+        "psf": 471,
+        "sales": 1
+      },
+      "3room": {
+        "price": 330000,
+        "psf": 529,
+        "sales": 4
+      },
+      "4room": {
+        "price": 800000,
+        "psf": 585,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7784,6 +9436,18 @@
       "4room": 282,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1086500,
+        "psf": 1216,
+        "sales": 36
+      },
+      "5room": {
+        "price": 1350000,
+        "psf": 1161,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7812,6 +9476,13 @@
     },
     "rental_units_by_type": {
       "3room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 375000,
+        "psf": 565,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7860,6 +9531,23 @@
       "5room": 12,
       "studio_apartment": 14
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 798000,
+        "psf": 1141,
+        "sales": 5
+      },
+      "4room": {
+        "price": 1180444,
+        "psf": 1187,
+        "sales": 8
+      },
+      "5room": {
+        "price": 1484000,
+        "psf": 1393,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7896,6 +9584,23 @@
       "4room": 185,
       "5room": 40,
       "studio_apartment": 28
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 750000,
+        "psf": 1161,
+        "sales": 7
+      },
+      "4room": {
+        "price": 985888,
+        "psf": 1022,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1368000,
+        "psf": 1155,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7934,6 +9639,18 @@
     },
     "rental_units_by_type": {
       "3room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 500000,
+        "psf": 715,
+        "sales": 19
+      },
+      "4room": {
+        "price": 642500,
+        "psf": 694,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7979,6 +9696,13 @@
       "2room": 9,
       "3room": 81,
       "4room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 306944,
+        "psf": 475,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8027,6 +9751,23 @@
       "5room": 12,
       "studio_apartment": 14
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 795000,
+        "psf": 1136,
+        "sales": 3
+      },
+      "4room": {
+        "price": 1126050,
+        "psf": 1216,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1340000,
+        "psf": 1257,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8064,6 +9805,23 @@
       "5room": 40,
       "studio_apartment": 27
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 697500,
+        "psf": 1080,
+        "sales": 10
+      },
+      "4room": {
+        "price": 990000,
+        "psf": 1032,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1256888,
+        "psf": 1062,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -8098,6 +9856,13 @@
       "2room": 10,
       "3room": 80,
       "4room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 340000,
+        "psf": 526,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8146,6 +9911,23 @@
       "5room": 12,
       "studio_apartment": 19
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 840000,
+        "psf": 1201,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1200000,
+        "psf": 1198,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1575000,
+        "psf": 1478,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8181,6 +9963,18 @@
       "4room": 254,
       "5room": 39,
       "studio_apartment": 27
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1000000,
+        "psf": 1051,
+        "sales": 13
+      },
+      "5room": {
+        "price": 1253440,
+        "psf": 1059,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8220,6 +10014,13 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 325000,
+        "psf": 503,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -8257,6 +10058,23 @@
       "5room": 25,
       "studio_apartment": 13
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 812500,
+        "psf": 1161,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1155000,
+        "psf": 1202,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1510000,
+        "psf": 1389,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8291,6 +10109,13 @@
       "2room": 9,
       "3room": 83,
       "4room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 347550,
+        "psf": 519,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8329,6 +10154,23 @@
       "5room": 23,
       "studio_apartment": 15
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 760000,
+        "psf": 1086,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1288888,
+        "psf": 1242,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1650000,
+        "psf": 1256,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8364,6 +10206,7 @@
       "3room": 86,
       "4room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -8398,6 +10241,18 @@
       "3room": 122,
       "4room": 148
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 839000,
+        "psf": 1237,
+        "sales": 19
+      },
+      "4room": {
+        "price": 1100500,
+        "psf": 1228,
+        "sales": 22
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8423,6 +10278,13 @@
       "2room": 10,
       "3room": 82,
       "4room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 330000,
+        "psf": 479,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8461,6 +10323,18 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 650000,
+        "psf": 1285,
+        "sales": 5
+      },
+      "3room": {
+        "price": 863944,
+        "psf": 1259,
+        "sales": 24
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8495,6 +10369,18 @@
       "2room": 9,
       "3room": 65,
       "4room": 3
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 270000,
+        "psf": 534,
+        "sales": 1
+      },
+      "3room": {
+        "price": 335444,
+        "psf": 506,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8531,6 +10417,23 @@
       "4room": 74,
       "5room": 74
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 823000,
+        "psf": 1214,
+        "sales": 22
+      },
+      "4room": {
+        "price": 1100000,
+        "psf": 1231,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1500000,
+        "psf": 1290,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8565,6 +10468,13 @@
       "2room": 9,
       "3room": 87,
       "4room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 349000,
+        "psf": 494,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -8601,6 +10511,13 @@
       "3room": 85,
       "4room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 330000,
+        "psf": 480,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "commonwealth",
@@ -8635,6 +10552,18 @@
       "2room": 10,
       "3room": 84,
       "4room": 3
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 280000,
+        "psf": 605,
+        "sales": 1
+      },
+      "3room": {
+        "price": 355000,
+        "psf": 600,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {

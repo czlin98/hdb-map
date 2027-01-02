@@ -13,6 +13,18 @@
       "4room": 48,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 521,
+        "sales": 5
+      },
+      "4room": {
+        "price": 511000,
+        "psf": 459,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -59,6 +71,18 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 362500,
+        "psf": 503,
+        "sales": 8
+      },
+      "4room": {
+        "price": 455000,
+        "psf": 459,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -101,6 +125,13 @@
     "total_dwelling_units": 66,
     "sold_units_by_type": {
       "exec": 66
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 820000,
+        "psf": 522,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -146,6 +177,7 @@
       "4room": 36,
       "5room": 28
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -189,6 +221,18 @@
     "sold_units_by_type": {
       "4room": 52,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 449,
+        "sales": 2
+      },
+      "5room": {
+        "price": 588000,
+        "psf": 451,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -234,6 +278,7 @@
       "4room": 52,
       "5room": 28
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -281,6 +326,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 545,
+        "sales": 3
+      },
+      "4room": {
+        "price": 465000,
+        "psf": 419,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -325,6 +382,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 432500,
+        "psf": 550,
+        "sales": 4
+      },
+      "4room": {
+        "price": 537500,
+        "psf": 485,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -367,6 +436,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "exec": 54
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 850000,
+        "psf": 541,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -411,6 +487,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 865900,
+        "psf": 551,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -454,6 +537,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 830000,
+        "psf": 528,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -496,6 +586,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 440000,
+        "psf": 413,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -541,6 +638,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 535,
+        "sales": 5
+      },
+      "4room": {
+        "price": 497500,
+        "psf": 449,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -584,6 +693,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 535,
+        "sales": 3
+      },
+      "4room": {
+        "price": 500000,
+        "psf": 451,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -629,6 +750,18 @@
       "4room": 64,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 505000,
+        "psf": 447,
+        "sales": 2
+      },
+      "5room": {
+        "price": 610000,
+        "psf": 468,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -673,6 +806,13 @@
       "4room": 71,
       "5room": 46
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 481944,
+        "psf": 427,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -715,6 +855,13 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 486944,
+        "psf": 439,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -759,6 +906,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 416500,
+        "psf": 530,
+        "sales": 2
+      },
+      "4room": {
+        "price": 500000,
+        "psf": 451,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -805,6 +964,18 @@
       "4room": 49,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 447,
+        "sales": 1
+      },
+      "5room": {
+        "price": 614000,
+        "psf": 471,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -848,6 +1019,18 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 465,
+        "sales": 1
+      },
+      "5room": {
+        "price": 628888,
+        "psf": 483,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -894,6 +1077,18 @@
       "4room": 78,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 451,
+        "sales": 3
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 476,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -939,6 +1134,13 @@
       "4room": 59,
       "5room": 40
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 590000,
+        "psf": 453,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -982,6 +1184,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 498000,
+        "psf": 389,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -1024,6 +1233,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 852888,
+        "psf": 543,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1069,6 +1285,7 @@
       "4room": 44,
       "5room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1112,6 +1329,18 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 465,
+        "sales": 2
+      },
+      "5room": {
+        "price": 585000,
+        "psf": 449,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1157,6 +1386,18 @@
       "4room": 64,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 487500,
+        "psf": 433,
+        "sales": 2
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 476,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1201,6 +1442,13 @@
       "4room": 44,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 497000,
+        "psf": 436,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1243,6 +1491,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 561000,
+        "psf": 438,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1288,6 +1543,18 @@
       "4room": 40,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 532794,
+        "psf": 471,
+        "sales": 2
+      },
+      "5room": {
+        "price": 678000,
+        "psf": 488,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1331,6 +1598,13 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 42
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 690550,
+        "psf": 495,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1377,6 +1651,18 @@
       "4room": 36,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 482,
+        "sales": 3
+      },
+      "5room": {
+        "price": 685000,
+        "psf": 517,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1421,6 +1707,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 830000,
+        "psf": 534,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1464,6 +1757,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "exec": 56
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 849000,
+        "psf": 542,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1510,6 +1810,7 @@
       "4room": 10,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1555,6 +1856,7 @@
       "4room": 30,
       "5room": 9
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1600,6 +1902,13 @@
       "4room": 18,
       "5room": 21
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 610000,
+        "psf": 472,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1642,6 +1951,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 555000,
+        "psf": 433,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1687,6 +2003,18 @@
       "4room": 33,
       "5room": 33
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 437,
+        "sales": 3
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 472,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1730,6 +2058,18 @@
     "sold_units_by_type": {
       "4room": 29,
       "5room": 27
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 497500,
+        "psf": 440,
+        "sales": 2
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 472,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1776,6 +2116,13 @@
       "4room": 15,
       "5room": 30
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 577944,
+        "psf": 419,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -1820,6 +2167,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 437500,
+        "psf": 442,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -1862,6 +2216,13 @@
     "total_dwelling_units": 105,
     "sold_units_by_type": {
       "4room": 105
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 577500,
+        "psf": 536,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1906,6 +2267,13 @@
     "sold_units_by_type": {
       "4room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 544000,
+        "psf": 505,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -1949,6 +2317,13 @@
     "sold_units_by_type": {
       "4room": 104
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 514,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -1991,6 +2366,13 @@
     "total_dwelling_units": 126,
     "sold_units_by_type": {
       "2room": 126
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 425000,
+        "psf": 850,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2036,6 +2418,18 @@
       "4room": 62,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 525,
+        "sales": 4
+      },
+      "5room": {
+        "price": 715000,
+        "psf": 549,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -2080,6 +2474,13 @@
       "4room": 47,
       "5room": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 725000,
+        "psf": 557,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -2123,6 +2524,13 @@
     "sold_units_by_type": {
       "5room": 80
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 686500,
+        "psf": 523,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -2165,6 +2573,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 549,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2210,6 +2625,18 @@
       "4room": 47,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 566888,
+        "psf": 527,
+        "sales": 1
+      },
+      "5room": {
+        "price": 714832,
+        "psf": 547,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -2253,6 +2680,13 @@
     "sold_units_by_type": {
       "4room": 47,
       "5room": 60
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 691500,
+        "psf": 527,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2299,6 +2733,18 @@
       "4room": 20,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 397000,
+        "psf": 520,
+        "sales": 3
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 485,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -2342,6 +2788,13 @@
     "sold_units_by_type": {
       "4room": 102,
       "5room": 34
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 541,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2387,6 +2840,7 @@
       "2room": 126,
       "3room": 42
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -2430,6 +2884,7 @@
     "sold_units_by_type": {
       "4room": 119
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -2475,6 +2930,7 @@
       "3room": 42,
       "4room": 119
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -2519,6 +2975,18 @@
       "4room": 63,
       "5room": 61
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 534,
+        "sales": 3
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 545,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -2562,6 +3030,13 @@
     "sold_units_by_type": {
       "exec": 88
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 860000,
+        "psf": 569,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "phoenix",
@@ -2604,6 +3079,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "exec": 90
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 820000,
+        "psf": 540,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2650,6 +3132,7 @@
       "1room": 173,
       "2room": 117
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -2693,6 +3176,18 @@
     "sold_units_by_type": {
       "2room": 84,
       "3room": 65
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 367944,
+        "psf": 727,
+        "sales": 4
+      },
+      "3room": {
+        "price": 458000,
+        "psf": 626,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2739,6 +3234,18 @@
       "2room": 76,
       "3room": 57
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 348000,
+        "psf": 688,
+        "sales": 7
+      },
+      "3room": {
+        "price": 480000,
+        "psf": 656,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -2783,6 +3290,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 450000,
+        "psf": 459,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -2826,6 +3340,7 @@
     "sold_units_by_type": {
       "5room": 77
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -2872,6 +3387,18 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 391137,
+        "psf": 534,
+        "sales": 5
+      },
+      "4room": {
+        "price": 450000,
+        "psf": 450,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -2915,6 +3442,18 @@
     "sold_units_by_type": {
       "3room": 96,
       "4room": 72
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 515,
+        "sales": 3
+      },
+      "4room": {
+        "price": 522500,
+        "psf": 450,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2960,6 +3499,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 440000,
+        "psf": 449,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -3003,6 +3549,7 @@
     "sold_units_by_type": {
       "4room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -3045,6 +3592,13 @@
     "total_dwelling_units": 118,
     "sold_units_by_type": {
       "4room": 118
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570001,
+        "psf": 489,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3089,6 +3643,13 @@
     "sold_units_by_type": {
       "exec": 50
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 880000,
+        "psf": 560,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -3131,6 +3692,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 790000,
+        "psf": 510,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3176,6 +3744,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 556000,
+        "psf": 497,
+        "sales": 3
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 487,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -3220,6 +3800,13 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 498000,
+        "psf": 445,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -3262,6 +3849,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "exec": 54
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 868444,
+        "psf": 553,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3306,6 +3900,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 800000,
+        "psf": 499,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -3349,6 +3950,7 @@
     "sold_units_by_type": {
       "4room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "south-view",
@@ -3392,6 +3994,13 @@
     "sold_units_by_type": {
       "4room": 118
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 500,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -3434,6 +4043,13 @@
     "total_dwelling_units": 66,
     "sold_units_by_type": {
       "4room": 66
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600500,
+        "psf": 512,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3479,6 +4095,18 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 528888,
+        "psf": 472,
+        "sales": 2
+      },
+      "5room": {
+        "price": 635000,
+        "psf": 484,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -3523,6 +4151,18 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 500,
+        "sales": 3
+      },
+      "5room": {
+        "price": 655000,
+        "psf": 499,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -3565,6 +4205,13 @@
     "total_dwelling_units": 62,
     "sold_units_by_type": {
       "exec": 62
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 840000,
+        "psf": 535,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3609,6 +4256,13 @@
     "sold_units_by_type": {
       "4room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 514,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -3652,6 +4306,7 @@
     "sold_units_by_type": {
       "4room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -3694,6 +4349,13 @@
     "total_dwelling_units": 99,
     "sold_units_by_type": {
       "4room": 99
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 505,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3738,6 +4400,13 @@
     "sold_units_by_type": {
       "4room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 579000,
+        "psf": 495,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -3780,6 +4449,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "4room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 602500,
+        "psf": 512,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3825,6 +4501,18 @@
       "4room": 60,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 554000,
+        "psf": 493,
+        "sales": 2
+      },
+      "5room": {
+        "price": 691944,
+        "psf": 527,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -3869,6 +4557,7 @@
       "4room": 3,
       "5room": 9
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "south-view",
@@ -3912,6 +4601,18 @@
     "sold_units_by_type": {
       "4room": 64,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 5
+      },
+      "5room": {
+        "price": 645000,
+        "psf": 491,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3957,6 +4658,18 @@
       "4room": 52,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 514,
+        "sales": 1
+      },
+      "5room": {
+        "price": 652888,
+        "psf": 497,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -4000,6 +4713,13 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 36
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 651000,
+        "psf": 488,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4045,6 +4765,18 @@
       "4room": 66,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 503,
+        "sales": 3
+      },
+      "5room": {
+        "price": 672500,
+        "psf": 508,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -4088,6 +4820,18 @@
     "sold_units_by_type": {
       "4room": 64,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 473,
+        "sales": 3
+      },
+      "5room": {
+        "price": 661888,
+        "psf": 504,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4133,6 +4877,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 487,
+        "sales": 2
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 472,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -4177,6 +4933,13 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 656888,
+        "psf": 500,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -4219,6 +4982,13 @@
     "total_dwelling_units": 118,
     "sold_units_by_type": {
       "4room": 118
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 561500,
+        "psf": 492,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -4263,6 +5033,7 @@
     "sold_units_by_type": {
       "4room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "south-view",
@@ -4306,6 +5077,13 @@
     "sold_units_by_type": {
       "4room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 465,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -4348,6 +5126,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "4room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 582500,
+        "psf": 523,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4393,6 +5178,18 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 506000,
+        "psf": 452,
+        "sales": 1
+      },
+      "5room": {
+        "price": 625000,
+        "psf": 476,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -4435,6 +5232,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "exec": 64
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 880000,
+        "psf": 569,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4480,6 +5284,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 447,
+        "sales": 1
+      },
+      "5room": {
+        "price": 595000,
+        "psf": 453,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -4522,6 +5338,13 @@
     "total_dwelling_units": 118,
     "sold_units_by_type": {
       "4room": 118
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 534000,
+        "psf": 464,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4566,6 +5389,7 @@
     "sold_units_by_type": {
       "4room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -4610,6 +5434,7 @@
       "4room": 21,
       "5room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -4653,6 +5478,13 @@
     "sold_units_by_type": {
       "4room": 38,
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 630000,
+        "psf": 476,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4698,6 +5530,18 @@
       "4room": 48,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 476,
+        "sales": 2
+      },
+      "5room": {
+        "price": 640444,
+        "psf": 480,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -4740,6 +5584,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 461500,
+        "psf": 466,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4785,6 +5636,18 @@
       "4room": 39,
       "5room": 57
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 506000,
+        "psf": 452,
+        "sales": 2
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 533,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -4828,6 +5691,13 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 45
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 688000,
+        "psf": 511,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4873,6 +5743,18 @@
       "4room": 75,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 548000,
+        "psf": 490,
+        "sales": 3
+      },
+      "5room": {
+        "price": 638000,
+        "psf": 486,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -4916,6 +5798,13 @@
     "sold_units_by_type": {
       "4room": 13,
       "5room": 45
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 625000,
+        "psf": 468,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4962,6 +5851,18 @@
       "4room": 20,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 496,
+        "sales": 7
+      },
+      "4room": {
+        "price": 480000,
+        "psf": 450,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "teck-whye",
@@ -5004,6 +5905,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "exec": 64
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 831500,
+        "psf": 524,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5048,6 +5956,13 @@
     "sold_units_by_type": {
       "exec": 51
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 828000,
+        "psf": 520,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5090,6 +6005,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "exec": 52
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 858000,
+        "psf": 542,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5134,6 +6056,13 @@
     "sold_units_by_type": {
       "exec": 63
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 811444,
+        "psf": 524,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5176,6 +6105,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 819000,
+        "psf": 521,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5221,6 +6157,13 @@
       "4room": 21,
       "5room": 63
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 660000,
+        "psf": 503,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5264,6 +6207,13 @@
     "sold_units_by_type": {
       "4room": 14,
       "5room": 56
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 708000,
+        "psf": 535,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5309,6 +6259,13 @@
       "4room": 21,
       "5room": 3
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 487,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5353,6 +6310,7 @@
       "4room": 17,
       "5room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5395,6 +6353,13 @@
     "total_dwelling_units": 114,
     "sold_units_by_type": {
       "4room": 114
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 542500,
+        "psf": 485,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5439,6 +6404,13 @@
     "sold_units_by_type": {
       "4room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 505,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5481,6 +6453,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 855000,
+        "psf": 529,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -5525,6 +6504,13 @@
     "sold_units_by_type": {
       "4room": 141
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5567,6 +6553,13 @@
     "total_dwelling_units": 115,
     "sold_units_by_type": {
       "4room": 115
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 574000,
+        "psf": 513,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5611,6 +6604,13 @@
     "sold_units_by_type": {
       "4room": 99
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 566000,
+        "psf": 500,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5653,6 +6653,13 @@
     "total_dwelling_units": 78,
     "sold_units_by_type": {
       "4room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 482,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5697,6 +6704,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 868000,
+        "psf": 552,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5739,6 +6753,13 @@
     "total_dwelling_units": 119,
     "sold_units_by_type": {
       "4room": 119
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 509,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5783,6 +6804,13 @@
     "sold_units_by_type": {
       "4room": 99
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 546500,
+        "psf": 481,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5825,6 +6853,13 @@
     "total_dwelling_units": 78,
     "sold_units_by_type": {
       "4room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 531500,
+        "psf": 473,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5869,6 +6904,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 539800,
+        "psf": 482,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5903,6 +6945,13 @@
     "sold_units_by_type": {
       "exec": 10
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 850000,
+        "psf": 541,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -5936,6 +6985,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 495,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -5980,6 +7036,13 @@
     "sold_units_by_type": {
       "4room": 112
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 487,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -6022,6 +7085,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 465,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6068,6 +7138,18 @@
       "5room": 16,
       "exec": 11
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 552500,
+        "psf": 506,
+        "sales": 2
+      },
+      "5room": {
+        "price": 621000,
+        "psf": 473,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -6112,6 +7194,18 @@
       "4room": 56,
       "5room": 16,
       "exec": 11
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 516,
+        "sales": 1
+      },
+      "exec": {
+        "price": 830000,
+        "psf": 543,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6158,6 +7252,18 @@
       "5room": 22,
       "exec": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 511,
+        "sales": 1
+      },
+      "exec": {
+        "price": 785000,
+        "psf": 517,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -6203,6 +7309,7 @@
       "5room": 22,
       "exec": 22
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "south-view",
@@ -6246,6 +7353,13 @@
     "sold_units_by_type": {
       "4room": 35,
       "5room": 34
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 495,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6291,6 +7405,18 @@
       "4room": 44,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 517500,
+        "psf": 474,
+        "sales": 2
+      },
+      "5room": {
+        "price": 630000,
+        "psf": 480,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -6334,6 +7460,13 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 26
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 685000,
+        "psf": 522,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6379,6 +7512,13 @@
       "4room": 42,
       "exec": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 557500,
+        "psf": 508,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -6422,6 +7562,13 @@
     "sold_units_by_type": {
       "4room": 46,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 496,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6467,6 +7614,18 @@
       "4room": 46,
       "5room": 46
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 484000,
+        "psf": 443,
+        "sales": 2
+      },
+      "5room": {
+        "price": 629000,
+        "psf": 477,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -6510,6 +7669,18 @@
     "sold_units_by_type": {
       "4room": 46,
       "5room": 46
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 469,
+        "sales": 1
+      },
+      "5room": {
+        "price": 629444,
+        "psf": 475,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6555,6 +7726,13 @@
       "3room": 72,
       "4room": 48
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 502,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -6598,6 +7776,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "5room": 52
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 715000,
+        "psf": 515,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6643,6 +7828,13 @@
       "4room": 40,
       "5room": 37
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 612500,
+        "psf": 529,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -6677,6 +7869,18 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 46
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 618000,
+        "psf": 527,
+        "sales": 1
+      },
+      "5room": {
+        "price": 752944,
+        "psf": 511,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6713,6 +7917,7 @@
       "4room": 2,
       "5room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -6747,6 +7952,18 @@
     "sold_units_by_type": {
       "4room": 71,
       "5room": 23
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 584,
+        "sales": 1
+      },
+      "5room": {
+        "price": 760000,
+        "psf": 574,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6791,6 +8008,13 @@
     "sold_units_by_type": {
       "exec": 65
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 900500,
+        "psf": 587,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -6834,6 +8058,7 @@
     "sold_units_by_type": {
       "exec": 65
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -6876,6 +8101,13 @@
     "total_dwelling_units": 65,
     "sold_units_by_type": {
       "5room": 65
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 800000,
+        "psf": 590,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6920,6 +8152,7 @@
     "sold_units_by_type": {
       "5room": 65
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -6962,6 +8195,13 @@
     "total_dwelling_units": 65,
     "sold_units_by_type": {
       "5room": 65
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 745000,
+        "psf": 524,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7007,6 +8247,18 @@
       "4room": 46,
       "5room": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 531,
+        "sales": 1
+      },
+      "5room": {
+        "price": 727444,
+        "psf": 549,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -7050,6 +8302,13 @@
     "sold_units_by_type": {
       "exec": 14
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 910500,
+        "psf": 573,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -7092,6 +8351,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "exec": 52
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 855000,
+        "psf": 559,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7137,6 +8403,13 @@
       "4room": 55,
       "5room": 33
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 527,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -7180,6 +8453,18 @@
     "sold_units_by_type": {
       "4room": 65,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 529,
+        "sales": 5
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 529,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7225,6 +8510,13 @@
       "4room": 67,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 579000,
+        "psf": 517,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -7268,6 +8560,18 @@
     "sold_units_by_type": {
       "4room": 52,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 552500,
+        "psf": 494,
+        "sales": 2
+      },
+      "5room": {
+        "price": 685000,
+        "psf": 505,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7313,6 +8617,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 412000,
+        "psf": 517,
+        "sales": 3
+      },
+      "4room": {
+        "price": 500000,
+        "psf": 451,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -7357,6 +8673,7 @@
     "sold_units_by_type": {
       "4room": 80
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "south-view",
@@ -7390,6 +8707,13 @@
     "total_dwelling_units": 85,
     "sold_units_by_type": {
       "4room": 85
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 482,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7425,6 +8749,13 @@
     "sold_units_by_type": {
       "4room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 478,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -7458,6 +8789,13 @@
     "total_dwelling_units": 83,
     "sold_units_by_type": {
       "4room": 83
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7493,6 +8831,13 @@
     "sold_units_by_type": {
       "4room": 79
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 447,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -7527,6 +8872,13 @@
     "sold_units_by_type": {
       "4room": 118
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 497,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -7560,6 +8912,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "4room": 80
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 469,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7604,6 +8963,13 @@
     "sold_units_by_type": {
       "4room": 94
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 512,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -7646,6 +9012,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "4room": 80
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 517000,
+        "psf": 453,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7690,6 +9063,13 @@
     "sold_units_by_type": {
       "4room": 94
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 425,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -7732,6 +9112,13 @@
     "total_dwelling_units": 115,
     "sold_units_by_type": {
       "4room": 115
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 500,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7776,6 +9163,13 @@
     "sold_units_by_type": {
       "4room": 129
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 473,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -7818,6 +9212,13 @@
     "total_dwelling_units": 116,
     "sold_units_by_type": {
       "4room": 116
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 541500,
+        "psf": 475,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7863,6 +9264,18 @@
       "4room": 69,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 542500,
+        "psf": 485,
+        "sales": 4
+      },
+      "5room": {
+        "price": 648000,
+        "psf": 498,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -7907,6 +9320,7 @@
       "4room": 26,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -7950,6 +9364,18 @@
     "sold_units_by_type": {
       "4room": 38,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 576500,
+        "psf": 515,
+        "sales": 2
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 522,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7995,6 +9421,18 @@
       "4room": 64,
       "5room": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 549,
+        "sales": 1
+      },
+      "5room": {
+        "price": 638888,
+        "psf": 479,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8039,6 +9477,13 @@
       "4room": 66,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 486,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8082,6 +9527,13 @@
     "sold_units_by_type": {
       "exec": 65
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 864000,
+        "psf": 552,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -8124,6 +9576,13 @@
     "total_dwelling_units": 75,
     "sold_units_by_type": {
       "exec": 75
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 865000,
+        "psf": 543,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8169,6 +9628,13 @@
       "4room": 66,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 496,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -8203,6 +9669,13 @@
     "sold_units_by_type": {
       "4room": 66,
       "5room": 12
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 539000,
+        "psf": 481,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8239,6 +9712,18 @@
       "4room": 93,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 552500,
+        "psf": 494,
+        "sales": 6
+      },
+      "5room": {
+        "price": 632500,
+        "psf": 482,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8274,6 +9759,7 @@
       "4room": 14,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "south-view",
@@ -8309,6 +9795,18 @@
       "4room": 93,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 500,
+        "sales": 6
+      },
+      "5room": {
+        "price": 705000,
+        "psf": 537,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -8342,6 +9840,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538000,
+        "psf": 481,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8378,6 +9883,18 @@
       "4room": 66,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 478,
+        "sales": 3
+      },
+      "5room": {
+        "price": 662500,
+        "psf": 466,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -8411,6 +9928,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "4room": 16
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 478,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8447,6 +9971,13 @@
       "4room": 36,
       "5room": 48
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 663944,
+        "psf": 483,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8481,6 +10012,18 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 565444,
+        "psf": 505,
+        "sales": 2
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 504,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8517,6 +10060,18 @@
       "4room": 59,
       "5room": 35
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 559000,
+        "psf": 483,
+        "sales": 2
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 545,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8551,6 +10106,13 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 31
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 625000,
+        "psf": 480,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8587,6 +10149,18 @@
       "4room": 49,
       "5room": 31
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 548000,
+        "psf": 483,
+        "sales": 2
+      },
+      "5room": {
+        "price": 680888,
+        "psf": 506,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8621,6 +10195,18 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 50
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 568500,
+        "psf": 470,
+        "sales": 2
+      },
+      "5room": {
+        "price": 692000,
+        "psf": 514,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8657,6 +10243,18 @@
       "4room": 61,
       "5room": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 469,
+        "sales": 7
+      },
+      "5room": {
+        "price": 647750,
+        "psf": 472,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8691,6 +10289,13 @@
     "sold_units_by_type": {
       "exec": 66
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 808444,
+        "psf": 515,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8724,6 +10329,13 @@
     "total_dwelling_units": 70,
     "sold_units_by_type": {
       "exec": 70
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 878340,
+        "psf": 559,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8760,6 +10372,13 @@
       "4room": 47,
       "5room": 33
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 698000,
+        "psf": 488,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8794,6 +10413,18 @@
     "sold_units_by_type": {
       "4room": 55,
       "5room": 49
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 571500,
+        "psf": 506,
+        "sales": 2
+      },
+      "5room": {
+        "price": 672000,
+        "psf": 499,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8830,6 +10461,18 @@
       "4room": 61,
       "5room": 31
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 482,
+        "sales": 2
+      },
+      "5room": {
+        "price": 670000,
+        "psf": 498,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8865,6 +10508,18 @@
       "4room": 49,
       "5room": 31
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550888,
+        "psf": 483,
+        "sales": 1
+      },
+      "5room": {
+        "price": 644000,
+        "psf": 477,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -8899,6 +10554,13 @@
     "sold_units_by_type": {
       "4room": 115
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 516,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -8932,6 +10594,13 @@
     "total_dwelling_units": 115,
     "sold_units_by_type": {
       "4room": 115
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 505000,
+        "psf": 516,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8968,6 +10637,18 @@
       "4room": 70,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 497,
+        "sales": 3
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 480,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -9002,6 +10683,13 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 14
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 511144,
+        "psf": 474,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -9038,6 +10726,13 @@
       "4room": 28,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 474,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9073,6 +10768,13 @@
       "4room": 56,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 515,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9106,6 +10808,13 @@
     "total_dwelling_units": 77,
     "sold_units_by_type": {
       "exec": 77
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 815000,
+        "psf": 538,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9142,6 +10851,13 @@
       "4room": 45,
       "5room": 15
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 513000,
+        "psf": 463,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9166,6 +10882,13 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 14
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 429,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9192,6 +10915,7 @@
       "4room": 73,
       "5room": 14
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9216,6 +10940,18 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 15
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 497000,
+        "psf": 444,
+        "sales": 5
+      },
+      "5room": {
+        "price": 600888,
+        "psf": 454,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9242,6 +10978,18 @@
       "5room": 60,
       "exec": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 582500,
+        "psf": 440,
+        "sales": 4
+      },
+      "exec": {
+        "price": 716500,
+        "psf": 469,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9266,6 +11014,13 @@
     "sold_units_by_type": {
       "5room": 60,
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 750000,
+        "psf": 491,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9292,6 +11047,18 @@
       "4room": 45,
       "5room": 15
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 557500,
+        "psf": 500,
+        "sales": 2
+      },
+      "5room": {
+        "price": 625000,
+        "psf": 472,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9316,6 +11083,13 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 11
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 507694,
+        "psf": 453,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9342,6 +11116,18 @@
       "5room": 62,
       "exec": 61
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 648000,
+        "psf": 489,
+        "sales": 3
+      },
+      "exec": {
+        "price": 770000,
+        "psf": 504,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9366,6 +11152,18 @@
     "sold_units_by_type": {
       "5room": 62,
       "exec": 61
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 614000,
+        "psf": 464,
+        "sales": 4
+      },
+      "exec": {
+        "price": 727500,
+        "psf": 476,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9392,6 +11190,13 @@
       "4room": 44,
       "5room": 11
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 496,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9416,6 +11221,18 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 15
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 474,
+        "sales": 5
+      },
+      "5room": {
+        "price": 615000,
+        "psf": 465,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9442,6 +11259,18 @@
       "5room": 60,
       "exec": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 625000,
+        "psf": 472,
+        "sales": 1
+      },
+      "exec": {
+        "price": 732000,
+        "psf": 479,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9466,6 +11295,13 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 15
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 527500,
+        "psf": 476,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9492,6 +11328,13 @@
       "4room": 65,
       "5room": 13
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 476,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9516,6 +11359,18 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 505000,
+        "psf": 451,
+        "sales": 1
+      },
+      "5room": {
+        "price": 560000,
+        "psf": 423,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9542,6 +11397,13 @@
       "4room": 87,
       "5room": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 456,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9566,6 +11428,18 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 75
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 549000,
+        "psf": 510,
+        "sales": 2
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 495,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9592,6 +11466,13 @@
       "4room": 48,
       "5room": 75
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 688888,
+        "psf": 529,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9617,6 +11498,18 @@
       "4room": 48,
       "5room": 75
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 542500,
+        "psf": 501,
+        "sales": 2
+      },
+      "5room": {
+        "price": 653888,
+        "psf": 502,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9641,6 +11534,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 70
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 488,
+        "sales": 1
+      },
+      "5room": {
+        "price": 655444,
+        "psf": 503,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9677,6 +11582,13 @@
       "4room": 98,
       "5room": 70
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 476,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9711,6 +11623,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 70
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 488,
+        "sales": 2
+      },
+      "5room": {
+        "price": 626000,
+        "psf": 485,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9749,6 +11673,18 @@
       "4room": 43,
       "studio_apartment": 28
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 483444,
+        "psf": 670,
+        "sales": 2
+      },
+      "4room": {
+        "price": 572500,
+        "psf": 578,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9775,6 +11711,13 @@
       "3room": 30,
       "4room": 42,
       "studio_apartment": 31
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 586,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9803,6 +11746,13 @@
       "4room": 43,
       "studio_apartment": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 571,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9830,6 +11780,18 @@
       "4room": 43,
       "studio_apartment": 32
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 483944,
+        "psf": 671,
+        "sales": 2
+      },
+      "4room": {
+        "price": 585000,
+        "psf": 591,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9854,6 +11816,18 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 518500,
+        "psf": 479,
+        "sales": 4
+      },
+      "5room": {
+        "price": 635000,
+        "psf": 504,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9880,6 +11854,18 @@
       "4room": 75,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 496,
+        "sales": 3
+      },
+      "5room": {
+        "price": 597500,
+        "psf": 479,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9903,6 +11889,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 519000,
+        "psf": 529,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -9929,6 +11922,18 @@
       "4room": 78,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 485,
+        "sales": 4
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 497,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -9953,6 +11958,18 @@
     "sold_units_by_type": {
       "4room": 78,
       "5room": 44
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 501500,
+        "psf": 464,
+        "sales": 2
+      },
+      "5room": {
+        "price": 617500,
+        "psf": 492,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9979,6 +11996,13 @@
       "4room": 78,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 526500,
+        "psf": 484,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10004,6 +12028,7 @@
       "4room": 78,
       "5room": 44
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10029,6 +12054,18 @@
       "4room": 77,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 488,
+        "sales": 1
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 561,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10053,6 +12090,13 @@
     "sold_units_by_type": {
       "5room": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 645000,
+        "psf": 491,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10076,6 +12120,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "5room": 60
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 595000,
+        "psf": 457,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10102,6 +12153,18 @@
       "4room": 75,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 478,
+        "sales": 3
+      },
+      "5room": {
+        "price": 646000,
+        "psf": 513,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10126,6 +12189,18 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 501,
+        "sales": 3
+      },
+      "5room": {
+        "price": 528888,
+        "psf": 424,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10152,6 +12227,18 @@
       "4room": 28,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 609444,
+        "psf": 609,
+        "sales": 4
+      },
+      "5room": {
+        "price": 709694,
+        "psf": 583,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10177,6 +12264,18 @@
       "4room": 84,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610888,
+        "psf": 610,
+        "sales": 7
+      },
+      "5room": {
+        "price": 719000,
+        "psf": 591,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10201,6 +12300,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 56
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590888,
+        "psf": 590,
+        "sales": 3
+      },
+      "5room": {
+        "price": 695000,
+        "psf": 571,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -10228,6 +12339,13 @@
       "4room": 52,
       "studio_apartment": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 589,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10254,6 +12372,13 @@
       "4room": 65,
       "studio_apartment": 37
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 576944,
+        "psf": 576,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10279,6 +12404,18 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 579500,
+        "psf": 579,
+        "sales": 8
+      },
+      "5room": {
+        "price": 714888,
+        "psf": 588,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10303,6 +12440,18 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 587500,
+        "psf": 587,
+        "sales": 4
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 584,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -10338,6 +12487,18 @@
       "4room": 52,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 587,
+        "sales": 3
+      },
+      "5room": {
+        "price": 713694,
+        "psf": 587,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10362,6 +12523,18 @@
     "sold_units_by_type": {
       "4room": 52,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 594,
+        "sales": 2
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 576,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -10388,6 +12561,18 @@
       "4room": 65,
       "5room": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 587,
+        "sales": 5
+      },
+      "5room": {
+        "price": 701500,
+        "psf": 577,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10413,6 +12598,18 @@
       "4room": 52,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 587,
+        "sales": 6
+      },
+      "5room": {
+        "price": 707500,
+        "psf": 582,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10437,6 +12634,13 @@
     "sold_units_by_type": {
       "3room": 24,
       "4room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 608000,
+        "psf": 607,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -10472,6 +12676,18 @@
       "3room": 72,
       "4room": 24
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 656,
+        "sales": 5
+      },
+      "4room": {
+        "price": 589500,
+        "psf": 589,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10505,6 +12721,18 @@
     "sold_units_by_type": {
       "3room": 22,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 501888,
+        "psf": 686,
+        "sales": 4
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 579,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -10540,6 +12768,18 @@
       "4room": 24,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 567,
+        "sales": 1
+      },
+      "5room": {
+        "price": 686000,
+        "psf": 564,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -10573,6 +12813,18 @@
     "sold_units_by_type": {
       "3room": 72,
       "4room": 48
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 411944,
+        "psf": 517,
+        "sales": 2
+      },
+      "4room": {
+        "price": 470000,
+        "psf": 428,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10618,6 +12870,13 @@
       "4room": 13,
       "5room": 65
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 640000,
+        "psf": 468,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -10651,6 +12910,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "5room": 54
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 635000,
+        "psf": 450,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10695,6 +12961,13 @@
     "sold_units_by_type": {
       "5room": 91
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 606500,
+        "psf": 451,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -10730,6 +13003,18 @@
       "4room": 61,
       "5room": 37
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 548000,
+        "psf": 471,
+        "sales": 3
+      },
+      "5room": {
+        "price": 658000,
+        "psf": 493,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -10755,6 +13040,18 @@
     "sold_units_by_type": {
       "4room": 46,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 469,
+        "sales": 3
+      },
+      "5room": {
+        "price": 600000,
+        "psf": 442,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10782,6 +13079,18 @@
       "4room": 22,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 465,
+        "sales": 3
+      },
+      "5room": {
+        "price": 718000,
+        "psf": 480,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -10807,6 +13116,13 @@
     "sold_units_by_type": {
       "5room": 64
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 703444,
+        "psf": 484,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -10831,6 +13147,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "5room": 54
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 685000,
+        "psf": 471,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10866,6 +13189,13 @@
     "sold_units_by_type": {
       "5room": 54
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 481,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -10899,6 +13229,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "5room": 52
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 745000,
+        "psf": 528,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10934,6 +13271,13 @@
     "sold_units_by_type": {
       "5room": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 675000,
+        "psf": 490,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -10959,6 +13303,13 @@
     "sold_units_by_type": {
       "5room": 52
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 678000,
+        "psf": 470,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -10983,6 +13334,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "5room": 52
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 675000,
+        "psf": 472,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11019,6 +13377,18 @@
       "4room": 61,
       "5room": 51
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 482,
+        "sales": 2
+      },
+      "5room": {
+        "price": 654500,
+        "psf": 468,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -11052,6 +13422,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "5room": 52
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 655000,
+        "psf": 458,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11088,6 +13465,18 @@
       "4room": 62,
       "5room": 35
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 465,
+        "sales": 1
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 494,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -11122,6 +13511,18 @@
     "sold_units_by_type": {
       "4room": 53,
       "5room": 35
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 3
+      },
+      "5room": {
+        "price": 633888,
+        "psf": 487,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11158,6 +13559,18 @@
       "4room": 36,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 552888,
+        "psf": 485,
+        "sales": 3
+      },
+      "5room": {
+        "price": 618000,
+        "psf": 463,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -11191,6 +13604,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "exec": 52
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 776500,
+        "psf": 482,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11226,6 +13646,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 773000,
+        "psf": 506,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -11259,6 +13686,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "exec": 44
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 719444,
+        "psf": 466,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11294,6 +13728,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 762500,
+        "psf": 490,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -11327,6 +13768,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "exec": 52
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 780000,
+        "psf": 505,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11362,6 +13810,13 @@
     "sold_units_by_type": {
       "exec": 52
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 780000,
+        "psf": 486,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -11395,6 +13850,13 @@
     "total_dwelling_units": 50,
     "sold_units_by_type": {
       "exec": 50
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 810000,
+        "psf": 512,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11430,6 +13892,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 775888,
+        "psf": 504,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -11463,6 +13932,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "exec": 52
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 780000,
+        "psf": 487,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11498,6 +13974,18 @@
     "sold_units_by_type": {
       "2room": 78,
       "3room": 52
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 340000,
+        "psf": 687,
+        "sales": 4
+      },
+      "3room": {
+        "price": 480000,
+        "psf": 646,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11535,6 +14023,7 @@
       "1room": 91,
       "2room": 78
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -11571,6 +14060,7 @@
       "1room": 91,
       "2room": 78
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -11605,6 +14095,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 494,
+        "sales": 1
+      },
+      "5room": {
+        "price": 680888,
+        "psf": 500,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11641,6 +14143,18 @@
       "4room": 57,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 478,
+        "sales": 1
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 472,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -11675,6 +14189,13 @@
     "sold_units_by_type": {
       "4room": 47,
       "5room": 33
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 465,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11711,6 +14232,13 @@
       "4room": 47,
       "5room": 33
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 682000,
+        "psf": 491,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -11745,6 +14273,18 @@
     "sold_units_by_type": {
       "4room": 47,
       "5room": 33
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 434,
+        "sales": 1
+      },
+      "5room": {
+        "price": 677500,
+        "psf": 506,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11781,6 +14321,7 @@
       "4room": 24,
       "5room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -11815,6 +14356,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 509,
+        "sales": 1
+      },
+      "5room": {
+        "price": 652500,
+        "psf": 483,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11851,6 +14404,18 @@
       "4room": 24,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 508,
+        "sales": 1
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 476,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -11886,6 +14451,7 @@
       "4room": 12,
       "5room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -11920,6 +14486,13 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 60
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 618000,
+        "psf": 463,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11956,6 +14529,18 @@
       "4room": 24,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 1
+      },
+      "5room": {
+        "price": 690000,
+        "psf": 521,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -11990,6 +14575,13 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 48
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 640000,
+        "psf": 491,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12026,6 +14618,18 @@
       "4room": 12,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 487,
+        "sales": 1
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 500,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12049,6 +14653,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "exec": 44
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 840000,
+        "psf": 535,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12074,6 +14685,7 @@
     "sold_units_by_type": {
       "exec": 55
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12097,6 +14709,13 @@
     "total_dwelling_units": 68,
     "sold_units_by_type": {
       "exec": 68
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 870000,
+        "psf": 554,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12122,6 +14741,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 848000,
+        "psf": 529,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12145,6 +14771,13 @@
     "total_dwelling_units": 55,
     "sold_units_by_type": {
       "exec": 55
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 838888,
+        "psf": 534,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12170,6 +14803,7 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12193,6 +14827,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "exec": 44
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 880000,
+        "psf": 560,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12218,6 +14859,7 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12241,6 +14883,13 @@
     "total_dwelling_units": 63,
     "sold_units_by_type": {
       "exec": 63
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 830000,
+        "psf": 528,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12267,6 +14916,18 @@
       "4room": 24,
       "5room": 67
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 506,
+        "sales": 1
+      },
+      "5room": {
+        "price": 704000,
+        "psf": 507,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12291,6 +14952,18 @@
     "sold_units_by_type": {
       "4room": 22,
       "5room": 33
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 602900,
+        "psf": 519,
+        "sales": 2
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 457,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12317,6 +14990,13 @@
       "4room": 11,
       "5room": 33
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 492,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12342,6 +15022,18 @@
       "4room": 59,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 592444,
+        "psf": 524,
+        "sales": 2
+      },
+      "5room": {
+        "price": 668000,
+        "psf": 496,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12366,6 +15058,13 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 46
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 666000,
+        "psf": 487,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12402,6 +15101,13 @@
       "4room": 22,
       "5room": 44
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 658000,
+        "psf": 474,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12427,6 +15133,13 @@
       "4room": 22,
       "5room": 44
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 610000,
+        "psf": 443,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12451,6 +15164,13 @@
     "sold_units_by_type": {
       "4room": 47,
       "5room": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 583500,
+        "psf": 514,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12478,6 +15198,13 @@
       "3room": 24,
       "4room": 24,
       "studio_apartment": 40
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 659,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12514,6 +15241,13 @@
       "2room": 17,
       "3room": 60,
       "studio_apartment": 31
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 508888,
+        "psf": 706,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -12552,6 +15286,13 @@
       "4room": 48,
       "studio_apartment": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 618000,
+        "psf": 624,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12588,6 +15329,13 @@
       "3room": 8,
       "4room": 44,
       "studio_apartment": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 621,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12626,6 +15374,18 @@
       "4room": 72,
       "studio_apartment": 57
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 488000,
+        "psf": 677,
+        "sales": 3
+      },
+      "4room": {
+        "price": 611500,
+        "psf": 618,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12660,6 +15420,13 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425500,
+        "psf": 534,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12704,6 +15471,13 @@
     "sold_units_by_type": {
       "exec": 40
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 900888,
+        "psf": 573,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12728,6 +15502,7 @@
     "sold_units_by_type": {
       "exec": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12751,6 +15526,13 @@
     "total_dwelling_units": 68,
     "sold_units_by_type": {
       "exec": 68
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 765000,
+        "psf": 486,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12776,6 +15558,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 855000,
+        "psf": 544,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12800,6 +15589,13 @@
     "sold_units_by_type": {
       "exec": 52
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 700000,
+        "psf": 442,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12823,6 +15619,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 786500,
+        "psf": 504,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -12849,6 +15652,18 @@
       "4room": 44,
       "5room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570444,
+        "psf": 493,
+        "sales": 2
+      },
+      "5room": {
+        "price": 761500,
+        "psf": 532,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12873,6 +15688,13 @@
     "sold_units_by_type": {
       "4room": 63,
       "5room": 11
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 592000,
+        "psf": 509,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12899,6 +15721,13 @@
       "4room": 59,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 575388,
+        "psf": 495,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12923,6 +15752,18 @@
     "sold_units_by_type": {
       "4room": 32,
       "5room": 44
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 499,
+        "sales": 1
+      },
+      "5room": {
+        "price": 751500,
+        "psf": 519,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12949,6 +15790,13 @@
       "4room": 35,
       "5room": 44
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 681500,
+        "psf": 485,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -12973,6 +15821,13 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 66
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 749888,
+        "psf": 516,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12999,6 +15854,18 @@
       "4room": 44,
       "5room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 465,
+        "sales": 1
+      },
+      "5room": {
+        "price": 736000,
+        "psf": 510,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13023,6 +15890,18 @@
     "sold_units_by_type": {
       "4room": 34,
       "5room": 44
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 517,
+        "sales": 1
+      },
+      "5room": {
+        "price": 703000,
+        "psf": 493,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13049,6 +15928,13 @@
       "4room": 61,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 528000,
+        "psf": 454,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13074,6 +15960,7 @@
       "4room": 59,
       "5room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13098,6 +15985,18 @@
     "sold_units_by_type": {
       "4room": 34,
       "5room": 56
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 567500,
+        "psf": 493,
+        "sales": 4
+      },
+      "5room": {
+        "price": 686944,
+        "psf": 478,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13124,6 +16023,18 @@
       "4room": 34,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 572500,
+        "psf": 497,
+        "sales": 2
+      },
+      "5room": {
+        "price": 705000,
+        "psf": 491,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13148,6 +16059,18 @@
     "sold_units_by_type": {
       "4room": 18,
       "5room": 55
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 563000,
+        "psf": 489,
+        "sales": 1
+      },
+      "5room": {
+        "price": 739000,
+        "psf": 509,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13174,6 +16097,13 @@
       "4room": 66,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 589888,
+        "psf": 507,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13198,6 +16128,13 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 29
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 717500,
+        "psf": 525,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13224,6 +16161,18 @@
       "4room": 77,
       "5room": 55
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 584500,
+        "psf": 540,
+        "sales": 4
+      },
+      "5room": {
+        "price": 715000,
+        "psf": 551,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13248,6 +16197,18 @@
     "sold_units_by_type": {
       "4room": 77,
       "5room": 55
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 587444,
+        "psf": 546,
+        "sales": 4
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 537,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -13274,6 +16235,18 @@
       "4room": 55,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 543,
+        "sales": 1
+      },
+      "5room": {
+        "price": 688888,
+        "psf": 529,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13298,6 +16271,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "exec": 13
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 551,
+        "sales": 3
+      },
+      "exec": {
+        "price": 890000,
+        "psf": 582,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13324,6 +16309,13 @@
       "5room": 104,
       "exec": 2
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 752000,
+        "psf": 550,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13348,6 +16340,13 @@
     "sold_units_by_type": {
       "5room": 108,
       "exec": 4
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 771444,
+        "psf": 564,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13374,6 +16373,13 @@
       "4room": 64,
       "exec": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 497,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13399,6 +16405,18 @@
       "4room": 68,
       "exec": 13
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 595444,
+        "psf": 490,
+        "sales": 4
+      },
+      "exec": {
+        "price": 933000,
+        "psf": 606,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13423,6 +16441,7 @@
     "sold_units_by_type": {
       "4room": 72
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13447,6 +16466,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "exec": 13
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 642500,
+        "psf": 528,
+        "sales": 2
+      },
+      "exec": {
+        "price": 858000,
+        "psf": 557,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13474,6 +16505,18 @@
       "5room": 44,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 637500,
+        "psf": 592,
+        "sales": 2
+      },
+      "5room": {
+        "price": 745000,
+        "psf": 563,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13500,6 +16543,18 @@
       "5room": 43,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 667500,
+        "psf": 620,
+        "sales": 2
+      },
+      "5room": {
+        "price": 698000,
+        "psf": 527,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13524,6 +16579,18 @@
     "sold_units_by_type": {
       "4room": 64,
       "exec": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 604,
+        "sales": 3
+      },
+      "exec": {
+        "price": 950000,
+        "psf": 609,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -13551,6 +16618,18 @@
       "5room": 64,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 645000,
+        "psf": 599,
+        "sales": 1
+      },
+      "5room": {
+        "price": 785000,
+        "psf": 593,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13576,6 +16655,18 @@
       "4room": 44,
       "5room": 52,
       "exec": 8
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 628000,
+        "psf": 583,
+        "sales": 3
+      },
+      "5room": {
+        "price": 749000,
+        "psf": 566,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13603,6 +16694,18 @@
       "5room": 40,
       "exec": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 619500,
+        "psf": 576,
+        "sales": 2
+      },
+      "5room": {
+        "price": 791000,
+        "psf": 597,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13628,6 +16731,23 @@
       "4room": 56,
       "5room": 50,
       "exec": 14
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600888,
+        "psf": 558,
+        "sales": 1
+      },
+      "5room": {
+        "price": 628500,
+        "psf": 481,
+        "sales": 2
+      },
+      "exec": {
+        "price": 816944,
+        "psf": 538,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13655,6 +16775,23 @@
       "5room": 46,
       "exec": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 482,
+        "sales": 1
+      },
+      "5room": {
+        "price": 615000,
+        "psf": 472,
+        "sales": 2
+      },
+      "exec": {
+        "price": 900444,
+        "psf": 593,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13680,6 +16817,23 @@
       "4room": 80,
       "5room": 22,
       "exec": 6
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538000,
+        "psf": 500,
+        "sales": 3
+      },
+      "5room": {
+        "price": 610000,
+        "psf": 453,
+        "sales": 1
+      },
+      "exec": {
+        "price": 820000,
+        "psf": 544,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13707,6 +16861,18 @@
       "5room": 18,
       "exec": 6
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 522750,
+        "psf": 473,
+        "sales": 8
+      },
+      "5room": {
+        "price": 600000,
+        "psf": 446,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13732,6 +16898,13 @@
       "4room": 86,
       "5room": 20,
       "exec": 10
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 522000,
+        "psf": 471,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -13759,6 +16932,23 @@
       "5room": 52,
       "exec": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 512888,
+        "psf": 476,
+        "sales": 3
+      },
+      "5room": {
+        "price": 605000,
+        "psf": 465,
+        "sales": 2
+      },
+      "exec": {
+        "price": 808888,
+        "psf": 533,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13782,6 +16972,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 722000,
+        "psf": 476,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13807,6 +17004,13 @@
     "sold_units_by_type": {
       "exec": 76
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 737500,
+        "psf": 486,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13830,6 +17034,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 665000,
+        "psf": 498,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -13855,6 +17066,13 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 644000,
+        "psf": 482,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13878,6 +17096,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 643000,
+        "psf": 482,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -13903,6 +17128,13 @@
     "sold_units_by_type": {
       "4room": 122
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 549000,
+        "psf": 500,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13926,6 +17158,13 @@
     "total_dwelling_units": 123,
     "sold_units_by_type": {
       "4room": 123
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 487,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -13952,6 +17191,13 @@
       "4room": 62,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 517500,
+        "psf": 462,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -13976,6 +17222,18 @@
     "sold_units_by_type": {
       "4room": 80,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 542000,
+        "psf": 484,
+        "sales": 3
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 506,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -14002,6 +17260,13 @@
       "4room": 64,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 478,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14026,6 +17291,18 @@
     "sold_units_by_type": {
       "5room": 31,
       "exec": 31
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 530000,
+        "psf": 397,
+        "sales": 1
+      },
+      "exec": {
+        "price": 778000,
+        "psf": 513,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -14052,6 +17329,18 @@
       "5room": 30,
       "exec": 30
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 524,
+        "sales": 1
+      },
+      "exec": {
+        "price": 765000,
+        "psf": 504,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14076,6 +17365,13 @@
     "sold_units_by_type": {
       "4room": 15,
       "5room": 45
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 665000,
+        "psf": 498,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -14102,6 +17398,18 @@
       "4room": 30,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 547500,
+        "psf": 484,
+        "sales": 4
+      },
+      "5room": {
+        "price": 631444,
+        "psf": 477,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14126,6 +17434,13 @@
     "sold_units_by_type": {
       "4room": 11,
       "5room": 33
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 638000,
+        "psf": 478,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14152,6 +17467,13 @@
       "4room": 84,
       "5room": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 524000,
+        "psf": 478,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14176,6 +17498,18 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 29
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 548000,
+        "psf": 490,
+        "sales": 1
+      },
+      "5room": {
+        "price": 676500,
+        "psf": 507,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -14202,6 +17536,13 @@
       "5room": 21,
       "exec": 21
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 688000,
+        "psf": 515,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14226,6 +17567,13 @@
     "sold_units_by_type": {
       "5room": 19,
       "exec": 19
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 612000,
+        "psf": 459,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14252,6 +17600,18 @@
       "4room": 40,
       "5room": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 557500,
+        "psf": 498,
+        "sales": 2
+      },
+      "5room": {
+        "price": 655000,
+        "psf": 491,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14277,6 +17637,13 @@
       "4room": 50,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 534000,
+        "psf": 479,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14301,6 +17668,13 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14328,6 +17702,23 @@
       "5room": 60,
       "exec": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 447,
+        "sales": 3
+      },
+      "5room": {
+        "price": 587500,
+        "psf": 447,
+        "sales": 2
+      },
+      "exec": {
+        "price": 771000,
+        "psf": 497,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14353,6 +17744,18 @@
       "4room": 66,
       "5room": 60,
       "exec": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 469,
+        "sales": 3
+      },
+      "5room": {
+        "price": 585000,
+        "psf": 435,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -14380,6 +17783,18 @@
       "5room": 60,
       "exec": 20
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 597500,
+        "psf": 453,
+        "sales": 4
+      },
+      "exec": {
+        "price": 760000,
+        "psf": 490,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14405,6 +17820,23 @@
       "4room": 84,
       "5room": 44,
       "exec": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 548000,
+        "psf": 476,
+        "sales": 3
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 461,
+        "sales": 1
+      },
+      "exec": {
+        "price": 762500,
+        "psf": 492,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -14432,6 +17864,18 @@
       "5room": 44,
       "exec": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 471,
+        "sales": 4
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 478,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14458,6 +17902,23 @@
       "5room": 60,
       "exec": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 469,
+        "sales": 5
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 468,
+        "sales": 3
+      },
+      "exec": {
+        "price": 760000,
+        "psf": 494,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14482,6 +17943,18 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 516,
+        "sales": 1
+      },
+      "5room": {
+        "price": 568000,
+        "psf": 480,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -14508,6 +17981,18 @@
       "4room": 24,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 516,
+        "sales": 1
+      },
+      "5room": {
+        "price": 550000,
+        "psf": 465,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14532,6 +18017,18 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 502500,
+        "psf": 516,
+        "sales": 2
+      },
+      "5room": {
+        "price": 573000,
+        "psf": 484,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14558,6 +18055,18 @@
       "4room": 24,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500888,
+        "psf": 517,
+        "sales": 1
+      },
+      "5room": {
+        "price": 588900,
+        "psf": 497,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14582,6 +18091,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 50
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 505000,
+        "psf": 521,
+        "sales": 1
+      },
+      "5room": {
+        "price": 570000,
+        "psf": 481,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -14608,6 +18129,18 @@
       "4room": 45,
       "5room": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 521,
+        "sales": 3
+      },
+      "5room": {
+        "price": 537888,
+        "psf": 454,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14632,6 +18165,18 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 535,
+        "sales": 1
+      },
+      "5room": {
+        "price": 565000,
+        "psf": 475,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -14658,6 +18203,18 @@
       "4room": 30,
       "5room": 97
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 510,
+        "sales": 1
+      },
+      "5room": {
+        "price": 570000,
+        "psf": 481,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14683,6 +18240,18 @@
       "4room": 30,
       "5room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 516,
+        "sales": 1
+      },
+      "5room": {
+        "price": 560000,
+        "psf": 473,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14706,6 +18275,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 556,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -14732,6 +18308,18 @@
       "4room": 32,
       "5room": 104
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 535,
+        "sales": 1
+      },
+      "5room": {
+        "price": 589000,
+        "psf": 497,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14757,6 +18345,18 @@
       "4room": 32,
       "5room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 522500,
+        "psf": 536,
+        "sales": 2
+      },
+      "5room": {
+        "price": 588000,
+        "psf": 497,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14780,6 +18380,13 @@
     "total_dwelling_units": 102,
     "sold_units_by_type": {
       "4room": 102
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 489000,
+        "psf": 533,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -14806,6 +18413,18 @@
       "4room": 30,
       "5room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 532,
+        "sales": 1
+      },
+      "5room": {
+        "price": 547500,
+        "psf": 462,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14830,6 +18449,18 @@
     "sold_units_by_type": {
       "4room": 59,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 537,
+        "sales": 3
+      },
+      "5room": {
+        "price": 612888,
+        "psf": 518,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14856,6 +18487,18 @@
       "4room": 59,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 498000,
+        "psf": 514,
+        "sales": 1
+      },
+      "5room": {
+        "price": 576500,
+        "psf": 487,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14881,6 +18524,18 @@
       "4room": 38,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 512500,
+        "psf": 529,
+        "sales": 2
+      },
+      "5room": {
+        "price": 580000,
+        "psf": 490,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14904,6 +18559,13 @@
     "total_dwelling_units": 115,
     "sold_units_by_type": {
       "5room": 115
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 600000,
+        "psf": 507,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -14930,6 +18592,18 @@
       "4room": 79,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 500,
+        "sales": 5
+      },
+      "5room": {
+        "price": 560000,
+        "psf": 473,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -14954,6 +18628,18 @@
     "sold_units_by_type": {
       "4room": 79,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 500444,
+        "psf": 514,
+        "sales": 6
+      },
+      "5room": {
+        "price": 570000,
+        "psf": 481,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -14980,6 +18666,18 @@
       "4room": 57,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 537,
+        "sales": 1
+      },
+      "5room": {
+        "price": 553888,
+        "psf": 468,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15005,6 +18703,7 @@
       "4room": 38,
       "5room": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15029,6 +18728,18 @@
     "sold_units_by_type": {
       "4room": 38,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525500,
+        "psf": 542,
+        "sales": 2
+      },
+      "5room": {
+        "price": 576500,
+        "psf": 487,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -15055,6 +18766,18 @@
       "4room": 46,
       "5room": 92
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 514444,
+        "psf": 531,
+        "sales": 2
+      },
+      "5room": {
+        "price": 580000,
+        "psf": 490,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15080,6 +18803,18 @@
       "5room": 23,
       "exec": 92
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 560888,
+        "psf": 474,
+        "sales": 1
+      },
+      "exec": {
+        "price": 710833,
+        "psf": 528,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15103,6 +18838,13 @@
     "total_dwelling_units": 115,
     "sold_units_by_type": {
       "5room": 115
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 595000,
+        "psf": 503,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -15129,6 +18871,18 @@
       "4room": 92,
       "5room": 92
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 512500,
+        "psf": 529,
+        "sales": 6
+      },
+      "5room": {
+        "price": 562500,
+        "psf": 475,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15153,6 +18907,18 @@
     "sold_units_by_type": {
       "4room": 96,
       "5room": 92
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 531,
+        "sales": 7
+      },
+      "5room": {
+        "price": 582000,
+        "psf": 492,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -15179,6 +18945,18 @@
       "4room": 96,
       "5room": 92
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 534,
+        "sales": 4
+      },
+      "5room": {
+        "price": 591944,
+        "psf": 500,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15203,6 +18981,18 @@
     "sold_units_by_type": {
       "4room": 94,
       "5room": 92
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 531888,
+        "psf": 549,
+        "sales": 7
+      },
+      "5room": {
+        "price": 577500,
+        "psf": 488,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -15229,6 +19019,18 @@
       "4room": 96,
       "5room": 92
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 544,
+        "sales": 6
+      },
+      "5room": {
+        "price": 580000,
+        "psf": 490,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15252,6 +19054,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 457,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -15297,6 +19106,13 @@
       "4room": 60,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 469,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15331,6 +19147,13 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 544000,
+        "psf": 447,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -15367,6 +19190,13 @@
       "4room": 36,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 439,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -15401,6 +19231,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 547500,
+        "psf": 475,
+        "sales": 2
+      },
+      "5room": {
+        "price": 651944,
+        "psf": 501,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15437,6 +19279,18 @@
       "4room": 48,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 456,
+        "sales": 1
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 476,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -15471,6 +19325,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 460,
+        "sales": 2
+      },
+      "5room": {
+        "price": 608000,
+        "psf": 441,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -15507,6 +19373,13 @@
       "4room": 60,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 579000,
+        "psf": 460,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "choa-chu-kang",
@@ -15541,6 +19414,13 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538500,
+        "psf": 439,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15577,6 +19457,13 @@
       "4room": 12,
       "5room": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 508,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15612,6 +19499,13 @@
       "4room": 12,
       "5room": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 687500,
+        "psf": 503,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15646,6 +19540,7 @@
     "sold_units_by_type": {
       "exec": 40
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15679,6 +19574,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 816944,
+        "psf": 506,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15714,6 +19616,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 818000,
+        "psf": 500,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15748,6 +19657,7 @@
     "sold_units_by_type": {
       "exec": 40
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15781,6 +19691,13 @@
     "total_dwelling_units": 46,
     "sold_units_by_type": {
       "exec": 46
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 803444,
+        "psf": 510,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15816,6 +19733,13 @@
     "sold_units_by_type": {
       "exec": 51
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 852500,
+        "psf": 531,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15849,6 +19773,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "exec": 54
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 858888,
+        "psf": 547,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -15885,6 +19816,13 @@
       "4room": 12,
       "5room": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 670000,
+        "psf": 494,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15920,6 +19858,7 @@
       "4room": 12,
       "5room": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -15954,6 +19893,13 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 30
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 680000,
+        "psf": 526,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15990,6 +19936,13 @@
       "4room": 60,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 480,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16023,6 +19976,13 @@
     "total_dwelling_units": 50,
     "sold_units_by_type": {
       "exec": 50
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 840000,
+        "psf": 542,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -16059,6 +20019,13 @@
       "4room": 51,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 465,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16094,6 +20061,18 @@
       "4room": 54,
       "5room": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 557500,
+        "psf": 493,
+        "sales": 2
+      },
+      "5room": {
+        "price": 645000,
+        "psf": 479,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16119,6 +20098,18 @@
       "4room": 61,
       "5room": 31
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 558888,
+        "psf": 490,
+        "sales": 3
+      },
+      "5room": {
+        "price": 665000,
+        "psf": 511,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16142,6 +20133,13 @@
     "total_dwelling_units": 50,
     "sold_units_by_type": {
       "exec": 50
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 874000,
+        "psf": 564,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -16168,6 +20166,13 @@
       "4room": 73,
       "5room": 37
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 682500,
+        "psf": 524,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16192,6 +20197,13 @@
     "sold_units_by_type": {
       "4room": 73,
       "5room": 37
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 478,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -16218,6 +20230,18 @@
       "4room": 61,
       "5room": 31
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 537500,
+        "psf": 485,
+        "sales": 2
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 518,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16242,6 +20266,13 @@
     "sold_units_by_type": {
       "4room": 43,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 597888,
+        "psf": 510,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -16268,6 +20299,18 @@
       "4room": 60,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 602444,
+        "psf": 514,
+        "sales": 2
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 515,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16292,6 +20335,18 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 44
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 592500,
+        "psf": 496,
+        "sales": 2
+      },
+      "5room": {
+        "price": 745559,
+        "psf": 529,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -16318,6 +20373,13 @@
       "4room": 40,
       "5room": 39
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 750000,
+        "psf": 540,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16342,6 +20404,18 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 44
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 614000,
+        "psf": 521,
+        "sales": 2
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 537,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -16368,6 +20442,18 @@
       "4room": 42,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 494,
+        "sales": 1
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 515,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16392,6 +20478,13 @@
     "sold_units_by_type": {
       "4room": 68,
       "5room": 50
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 618000,
+        "psf": 527,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -16418,6 +20511,18 @@
       "4room": 34,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 538888,
+        "psf": 464,
+        "sales": 1
+      },
+      "5room": {
+        "price": 673500,
+        "psf": 489,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16443,6 +20548,13 @@
       "4room": 44,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 526,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yew-tee",
@@ -16466,6 +20578,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 445000,
+        "psf": 449,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -16512,6 +20631,23 @@
       "4room": 24,
       "5room": 36
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 487000,
+        "psf": 675,
+        "sales": 5
+      },
+      "4room": {
+        "price": 535000,
+        "psf": 540,
+        "sales": 1
+      },
+      "5room": {
+        "price": 688000,
+        "psf": 566,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -16557,6 +20693,23 @@
       "4room": 24,
       "5room": 36
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 491000,
+        "psf": 681,
+        "sales": 4
+      },
+      "4room": {
+        "price": 605000,
+        "psf": 611,
+        "sales": 1
+      },
+      "5room": {
+        "price": 655000,
+        "psf": 539,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -16601,6 +20754,18 @@
       "3room": 24,
       "4room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 491000,
+        "psf": 681,
+        "sales": 2
+      },
+      "4room": {
+        "price": 575000,
+        "psf": 581,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -16634,6 +20799,18 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 599000,
+        "psf": 605,
+        "sales": 2
+      },
+      "5room": {
+        "price": 722500,
+        "psf": 594,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -16670,6 +20847,18 @@
       "4room": 52,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 606,
+        "sales": 3
+      },
+      "5room": {
+        "price": 712000,
+        "psf": 585,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -16703,6 +20892,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 591,
+        "sales": 5
+      },
+      "5room": {
+        "price": 690000,
+        "psf": 567,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -16738,6 +20939,18 @@
       "3room": 24,
       "4room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 490000,
+        "psf": 679,
+        "sales": 1
+      },
+      "4room": {
+        "price": 556500,
+        "psf": 562,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -16771,6 +20984,18 @@
     "sold_units_by_type": {
       "3room": 26,
       "4room": 87
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 499999,
+        "psf": 683,
+        "sales": 3
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 579,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -16806,6 +21031,18 @@
       "3room": 28,
       "4room": 96
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 505000,
+        "psf": 690,
+        "sales": 1
+      },
+      "4room": {
+        "price": 601500,
+        "psf": 601,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -16839,6 +21076,18 @@
     "sold_units_by_type": {
       "4room": 58,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 584,
+        "sales": 5
+      },
+      "5room": {
+        "price": 632000,
+        "psf": 520,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -16874,6 +21123,18 @@
       "4room": 62,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 589000,
+        "psf": 588,
+        "sales": 4
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 559,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -16907,6 +21168,18 @@
     "sold_units_by_type": {
       "3room": 26,
       "4room": 89
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 507500,
+        "psf": 693,
+        "sales": 2
+      },
+      "4room": {
+        "price": 593500,
+        "psf": 593,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -16942,6 +21215,18 @@
       "4room": 42,
       "5room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 584,
+        "sales": 1
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 576,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -16966,6 +21251,13 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 27
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 579000,
+        "psf": 578,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -17001,6 +21293,13 @@
       "4room": 60,
       "5room": 27
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 559000,
+        "psf": 558,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -17034,6 +21333,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 93
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 557,
+        "sales": 1
+      },
+      "5room": {
+        "price": 686944,
+        "psf": 565,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -17069,6 +21380,18 @@
       "4room": 54,
       "5room": 108
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 624,
+        "sales": 3
+      },
+      "5room": {
+        "price": 698000,
+        "psf": 574,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -17102,6 +21425,18 @@
     "sold_units_by_type": {
       "2room": 70,
       "3room": 84
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 357500,
+        "psf": 707,
+        "sales": 4
+      },
+      "3room": {
+        "price": 490000,
+        "psf": 679,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -17147,6 +21482,18 @@
       "4room": 90,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 602000,
+        "psf": 608,
+        "sales": 7
+      },
+      "5room": {
+        "price": 700800,
+        "psf": 581,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -17190,6 +21537,18 @@
     "sold_units_by_type": {
       "4room": 64,
       "5room": 64
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 584000,
+        "psf": 590,
+        "sales": 4
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 597,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -17235,6 +21594,18 @@
       "4room": 90,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 603888,
+        "psf": 610,
+        "sales": 5
+      },
+      "5room": {
+        "price": 689000,
+        "psf": 572,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -17277,6 +21648,18 @@
     "sold_units_by_type": {
       "4room": 64,
       "5room": 64
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 631,
+        "sales": 4
+      },
+      "5room": {
+        "price": 718888,
+        "psf": 596,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -17321,6 +21704,18 @@
       "4room": 64,
       "5room": 64
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 565,
+        "sales": 4
+      },
+      "5room": {
+        "price": 707500,
+        "psf": 587,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -17364,6 +21759,18 @@
       "4room": 90,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 604444,
+        "psf": 610,
+        "sales": 4
+      },
+      "5room": {
+        "price": 699000,
+        "psf": 580,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -17406,6 +21813,18 @@
     "sold_units_by_type": {
       "4room": 30,
       "5room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610888,
+        "psf": 617,
+        "sales": 2
+      },
+      "5room": {
+        "price": 713500,
+        "psf": 592,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -17451,6 +21870,23 @@
       "3room": 56,
       "4room": 28
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 355000,
+        "psf": 702,
+        "sales": 5
+      },
+      "3room": {
+        "price": 508000,
+        "psf": 704,
+        "sales": 5
+      },
+      "4room": {
+        "price": 585000,
+        "psf": 591,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "south-view",
@@ -17484,6 +21920,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 577500,
+        "psf": 577,
+        "sales": 4
+      },
+      "5room": {
+        "price": 696500,
+        "psf": 573,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -17528,6 +21976,18 @@
       "4room": 68,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 589,
+        "sales": 1
+      },
+      "5room": {
+        "price": 721500,
+        "psf": 593,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -17570,6 +22030,18 @@
     "sold_units_by_type": {
       "3room": 68,
       "4room": 68
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 649,
+        "sales": 2
+      },
+      "4room": {
+        "price": 618000,
+        "psf": 617,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -17614,6 +22086,18 @@
       "3room": 68,
       "4room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 476944,
+        "psf": 652,
+        "sales": 8
+      },
+      "4room": {
+        "price": 589000,
+        "psf": 588,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -17647,6 +22131,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 634,
+        "sales": 4
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 584,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -17691,6 +22187,18 @@
       "4room": 68,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 635444,
+        "psf": 635,
+        "sales": 4
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 576,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -17733,6 +22241,18 @@
     "sold_units_by_type": {
       "4room": 68,
       "5room": 68
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 618888,
+        "psf": 618,
+        "sales": 5
+      },
+      "5room": {
+        "price": 738888,
+        "psf": 607,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -17778,6 +22298,7 @@
       "1room": 210,
       "2room": 300
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -17810,6 +22331,13 @@
     "total_dwelling_units": 144,
     "sold_units_by_type": {
       "4room": 144
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 638000,
+        "psf": 637,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -17855,6 +22383,18 @@
       "4room": 95,
       "5room": 95
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 638000,
+        "psf": 637,
+        "sales": 7
+      },
+      "5room": {
+        "price": 760000,
+        "psf": 625,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -17898,6 +22438,18 @@
     "sold_units_by_type": {
       "4room": 95,
       "5room": 95
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 602500,
+        "psf": 602,
+        "sales": 4
+      },
+      "5room": {
+        "price": 711000,
+        "psf": 585,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -17943,6 +22495,18 @@
       "4room": 42,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 654000,
+        "psf": 660,
+        "sales": 2
+      },
+      "5room": {
+        "price": 730000,
+        "psf": 606,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -17986,6 +22550,18 @@
       "4room": 57,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 625944,
+        "psf": 632,
+        "sales": 4
+      },
+      "5room": {
+        "price": 768000,
+        "psf": 637,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -18028,6 +22604,18 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 84
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 641,
+        "sales": 5
+      },
+      "5room": {
+        "price": 741500,
+        "psf": 615,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -18073,6 +22661,18 @@
       "4room": 84,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 656,
+        "sales": 7
+      },
+      "5room": {
+        "price": 755000,
+        "psf": 626,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -18116,6 +22716,18 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 82
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 637500,
+        "psf": 644,
+        "sales": 6
+      },
+      "5room": {
+        "price": 780000,
+        "psf": 647,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -18161,6 +22773,18 @@
       "3room": 76,
       "4room": 56
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 511958,
+        "psf": 710,
+        "sales": 4
+      },
+      "4room": {
+        "price": 655000,
+        "psf": 661,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -18205,6 +22829,13 @@
       "3room": 38,
       "4room": 114
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 656,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -18248,6 +22879,18 @@
     "sold_units_by_type": {
       "4room": 38,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 639500,
+        "psf": 646,
+        "sales": 2
+      },
+      "5room": {
+        "price": 755444,
+        "psf": 627,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -18294,6 +22937,7 @@
       "3room": 38,
       "4room": 84
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -18337,6 +22981,7 @@
       "3room": 42,
       "4room": 122
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -18381,6 +23026,7 @@
       "3room": 38,
       "4room": 84
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "keat-hong",
@@ -18424,6 +23070,7 @@
     "rental_units_by_type": {
       "2room": 240
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "teck-whye",

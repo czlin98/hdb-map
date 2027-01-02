@@ -11,6 +11,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 998000,
+        "psf": 779,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "great-world",
@@ -53,6 +60,18 @@
     "sold_units_by_type": {
       "3room": 62,
       "5room": 33
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 590000,
+        "psf": 761,
+        "sales": 2
+      },
+      "5room": {
+        "price": 980000,
+        "psf": 665,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -101,6 +120,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 594,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -125,6 +151,13 @@
     "sold_units_by_type": {
       "3room": 146,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 404000,
+        "psf": 543,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -152,6 +185,13 @@
     },
     "rental_units_by_type": {
       "2room": 70
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 265000,
+        "psf": 716,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -196,6 +236,7 @@
       "3room": 20,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -230,6 +271,13 @@
       "3room": 65,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 548,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -257,6 +305,18 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 613,
+        "sales": 3
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 536,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -292,6 +352,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 452500,
+        "psf": 568,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -325,6 +392,7 @@
     "sold_units_by_type": {
       "4room": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -370,6 +438,18 @@
       "3room": 93,
       "4room": 54
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 579,
+        "sales": 6
+      },
+      "4room": {
+        "price": 598888,
+        "psf": 530,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "keppel",
@@ -404,6 +484,13 @@
     "sold_units_by_type": {
       "4room": 140
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 499000,
+        "psf": 579,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -437,6 +524,7 @@
     "sold_units_by_type": {
       "4room": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -482,6 +570,7 @@
       "2room": 45,
       "studio_apartment": 69
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -507,6 +596,18 @@
       "3room": 68,
       "4room": 50,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 462500,
+        "psf": 641,
+        "sales": 2
+      },
+      "4room": {
+        "price": 568000,
+        "psf": 567,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -542,6 +643,13 @@
     "sold_units_by_type": {
       "4room": 140
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 503000,
+        "psf": 631,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -575,6 +683,13 @@
     "sold_units_by_type": {
       "5room": 92,
       "exec": 2
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 965000,
+        "psf": 735,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -620,6 +735,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 742000,
+        "psf": 741,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -645,6 +767,18 @@
       "4room": 38,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 790000,
+        "psf": 734,
+        "sales": 1
+      },
+      "5room": {
+        "price": 850000,
+        "psf": 687,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -669,6 +803,18 @@
     "sold_units_by_type": {
       "3room": 88,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 451444,
+        "psf": 552,
+        "sales": 4
+      },
+      "4room": {
+        "price": 630000,
+        "psf": 557,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -704,6 +850,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 507900,
+        "psf": 638,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -738,6 +891,7 @@
     "rental_units_by_type": {
       "2room": 216
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -762,6 +916,13 @@
     "sold_units_by_type": {
       "5room": 92,
       "exec": 2
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 850000,
+        "psf": 669,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -808,6 +969,18 @@
       "4room": 48,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 740000,
+        "psf": 687,
+        "sales": 5
+      },
+      "5room": {
+        "price": 826500,
+        "psf": 662,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -833,6 +1006,18 @@
       "4room": 38,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 715,
+        "sales": 1
+      },
+      "5room": {
+        "price": 840000,
+        "psf": 679,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -857,6 +1042,13 @@
     "sold_units_by_type": {
       "3room": 96,
       "4room": 48
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 502500,
+        "psf": 697,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -893,6 +1085,13 @@
       "3room": 264,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 366000,
+        "psf": 523,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -928,6 +1127,7 @@
       "1room": 306,
       "2room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -953,6 +1153,7 @@
       "5room": 92,
       "exec": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -998,6 +1199,18 @@
       "3room": 80,
       "4room": 80
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 688500,
+        "psf": 955,
+        "sales": 10
+      },
+      "4room": {
+        "price": 836000,
+        "psf": 844,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -1022,6 +1235,13 @@
     "sold_units_by_type": {
       "3room": 51,
       "4room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 665000,
+        "psf": 594,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1056,6 +1276,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 594,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1092,6 +1319,7 @@
       "1room": 312,
       "2room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -1116,6 +1344,13 @@
     "sold_units_by_type": {
       "5room": 92,
       "exec": 2
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 900000,
+        "psf": 674,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1162,6 +1397,18 @@
       "4room": 48,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 776500,
+        "psf": 721,
+        "sales": 2
+      },
+      "5room": {
+        "price": 852500,
+        "psf": 689,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -1187,6 +1434,13 @@
       "4room": 38,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 755000,
+        "psf": 701,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -1211,6 +1465,18 @@
     "sold_units_by_type": {
       "3room": 84,
       "4room": 60
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 624,
+        "sales": 5
+      },
+      "4room": {
+        "price": 600008,
+        "psf": 599,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1247,6 +1513,13 @@
       "3room": 218,
       "4room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 354000,
+        "psf": 522,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -1272,6 +1545,7 @@
       "5room": 92,
       "exec": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -1317,6 +1591,18 @@
       "3room": 55,
       "4room": 121
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 490000,
+        "psf": 607,
+        "sales": 1
+      },
+      "4room": {
+        "price": 688000,
+        "psf": 615,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "keppel",
@@ -1353,6 +1639,18 @@
       "4room": 74,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 510000,
+        "psf": 640,
+        "sales": 3
+      },
+      "4room": {
+        "price": 705000,
+        "psf": 595,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -1378,6 +1676,18 @@
       "3room": 99,
       "4room": 61,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 539000,
+        "psf": 677,
+        "sales": 2
+      },
+      "4room": {
+        "price": 652500,
+        "psf": 583,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1413,6 +1723,13 @@
     "sold_units_by_type": {
       "4room": 118
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 725000,
+        "psf": 648,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -1437,6 +1754,13 @@
     "sold_units_by_type": {
       "5room": 88,
       "exec": 4
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 938000,
+        "psf": 708,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1483,6 +1807,18 @@
       "4room": 48,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 795,
+        "sales": 1
+      },
+      "5room": {
+        "price": 840000,
+        "psf": 679,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -1508,6 +1844,13 @@
       "4room": 48,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 718444,
+        "psf": 667,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -1532,6 +1875,18 @@
     "sold_units_by_type": {
       "3room": 76,
       "4room": 152
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 850000,
+        "psf": 1274,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1256388,
+        "psf": 1269,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -1578,6 +1933,18 @@
       "4room": 84,
       "studio_apartment": 32
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 885000,
+        "psf": 1326,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1195000,
+        "psf": 1276,
+        "sales": 14
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -1621,6 +1988,23 @@
       "3room": 29,
       "4room": 87,
       "5room": 29
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 706500,
+        "psf": 1094,
+        "sales": 2
+      },
+      "4room": {
+        "price": 948000,
+        "psf": 1123,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1227500,
+        "psf": 1037,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1666,6 +2050,7 @@
     "sold_units_by_type": {
       "3room": 21
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -1700,6 +2085,18 @@
       "3room": 53,
       "4room": 121,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 518000,
+        "psf": 642,
+        "sales": 5
+      },
+      "4room": {
+        "price": 688888,
+        "psf": 615,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1736,6 +2133,7 @@
       "2room": 147,
       "3room": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -1760,6 +2158,13 @@
     "sold_units_by_type": {
       "5room": 88,
       "exec": 4
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 865000,
+        "psf": 666,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1806,6 +2211,18 @@
       "3room": 48,
       "4room": 96
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 659000,
+        "psf": 914,
+        "sales": 4
+      },
+      "4room": {
+        "price": 869444,
+        "psf": 878,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -1830,6 +2247,13 @@
     "sold_units_by_type": {
       "4room": 114,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 720000,
+        "psf": 643,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1867,6 +2291,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -1891,6 +2316,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 791944,
+        "psf": 736,
+        "sales": 4
+      },
+      "5room": {
+        "price": 905000,
+        "psf": 731,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1917,6 +2354,13 @@
       "4room": 48,
       "5room": 48
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 820000,
+        "psf": 657,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -1941,6 +2385,18 @@
     "sold_units_by_type": {
       "3room": 99,
       "4room": 73
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 548000,
+        "psf": 679,
+        "sales": 2
+      },
+      "4room": {
+        "price": 659444,
+        "psf": 595,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1967,6 +2423,18 @@
       "4room": 48,
       "5room": 41
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 772500,
+        "psf": 718,
+        "sales": 4
+      },
+      "5room": {
+        "price": 957000,
+        "psf": 773,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -1992,6 +2460,18 @@
       "4room": 48,
       "5room": 41
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 773388,
+        "psf": 742,
+        "sales": 4
+      },
+      "5room": {
+        "price": 825888,
+        "psf": 667,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "labrador-park",
@@ -2016,6 +2496,13 @@
     "sold_units_by_type": {
       "4room": 160
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 665000,
+        "psf": 600,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "keppel",
@@ -2039,6 +2526,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 744000,
+        "psf": 585,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -2065,6 +2559,7 @@
       "2room": 1,
       "3room": 119
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2090,6 +2585,18 @@
       "4room": 132,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 604,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1022944,
+        "psf": 704,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "keppel",
@@ -2113,6 +2620,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 730000,
+        "psf": 595,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2138,6 +2652,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 689694,
+        "psf": 548,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -2162,6 +2683,18 @@
     "sold_units_by_type": {
       "4room": 136,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 675000,
+        "psf": 609,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1112500,
+        "psf": 658,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2189,6 +2722,7 @@
       "2room": 136,
       "3room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2212,6 +2746,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 688000,
+        "psf": 546,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2237,6 +2778,13 @@
     "sold_units_by_type": {
       "3room": 72,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 383000,
+        "psf": 575,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2273,6 +2821,7 @@
       "2room": 136,
       "3room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2306,6 +2855,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 670000,
+        "psf": 532,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -2331,6 +2887,7 @@
     "rental_units_by_type": {
       "1room": 280
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2366,6 +2923,7 @@
       "2room": 136,
       "3room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2400,6 +2958,7 @@
       "2room": 50,
       "studio_apartment": 80
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2433,6 +2992,13 @@
     "sold_units_by_type": {
       "4room": 172
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 980888,
+        "psf": 1000,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2458,6 +3024,7 @@
       "4room": 58,
       "5room": 85
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2482,6 +3049,18 @@
     "sold_units_by_type": {
       "4room": 58,
       "5room": 85
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 915000,
+        "psf": 992,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1111944,
+        "psf": 939,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -2515,6 +3094,13 @@
     "total_dwelling_units": 172,
     "sold_units_by_type": {
       "4room": 172
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 912000,
+        "psf": 941,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2550,6 +3136,7 @@
     "rental_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2574,6 +3161,13 @@
     "sold_units_by_type": {
       "3room": 292,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 418888,
+        "psf": 599,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -2609,6 +3203,18 @@
       "4room": 128,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 894000,
+        "psf": 903,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1080000,
+        "psf": 912,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2642,6 +3248,18 @@
     "sold_units_by_type": {
       "4room": 128,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 901500,
+        "psf": 910,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1140000,
+        "psf": 963,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -2677,6 +3295,18 @@
       "4room": 128,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 885000,
+        "psf": 919,
+        "sales": 9
+      },
+      "5room": {
+        "price": 1105000,
+        "psf": 933,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2711,6 +3341,18 @@
       "3room": 29,
       "4room": 87,
       "5room": 29
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 707500,
+        "psf": 1095,
+        "sales": 2
+      },
+      "4room": {
+        "price": 990000,
+        "psf": 1063,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2757,6 +3399,18 @@
       "4room": 32,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 888000,
+        "psf": 764,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1028000,
+        "psf": 776,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2785,6 +3439,18 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 261500,
+        "psf": 528,
+        "sales": 2
+      },
+      "3room": {
+        "price": 367000,
+        "psf": 609,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2832,6 +3498,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 544,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -2856,6 +3529,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 586,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2891,6 +3571,18 @@
       "4room": 56,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 850000,
+        "psf": 877,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1118888,
+        "psf": 904,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -2924,6 +3616,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 51
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 950000,
+        "psf": 883,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1104000,
+        "psf": 892,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2959,6 +3663,7 @@
     "rental_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -2984,6 +3689,7 @@
     "rental_units_by_type": {
       "1room": 224
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3017,6 +3723,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 50
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 963168,
+        "psf": 895,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1115000,
+        "psf": 901,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3052,6 +3770,18 @@
       "4room": 56,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1025000,
+        "psf": 947,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1100000,
+        "psf": 889,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3085,6 +3815,7 @@
     "sold_units_by_type": {
       "3room": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3108,6 +3839,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1249000,
+        "psf": 917,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3143,6 +3881,7 @@
     "rental_units_by_type": {
       "1room": 320
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3177,6 +3916,7 @@
       "4room": 50,
       "5room": 30
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3211,6 +3951,7 @@
       "3room": 15,
       "4room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3236,6 +3977,7 @@
     "rental_units_by_type": {
       "1room": 288
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3269,6 +4011,13 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 38
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 818000,
+        "psf": 697,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3304,6 +4053,18 @@
       "4room": 58,
       "5room": 34
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 903000,
+        "psf": 784,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1250000,
+        "psf": 880,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3338,6 +4099,7 @@
     "rental_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3362,6 +4124,13 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 34
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 810000,
+        "psf": 690,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3397,6 +4166,18 @@
       "4room": 40,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 923000,
+        "psf": 801,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1265000,
+        "psf": 895,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3429,6 +4210,13 @@
     "total_dwelling_units": 116,
     "sold_units_by_type": {
       "5room": 116
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1221944,
+        "psf": 887,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3463,6 +4251,18 @@
     "sold_units_by_type": {
       "4room": 136,
       "5room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1033000,
+        "psf": 1032,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1205000,
+        "psf": 991,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3509,6 +4309,18 @@
       "3room": 78,
       "4room": 136
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 771000,
+        "psf": 1155,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1017500,
+        "psf": 1066,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3553,6 +4365,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3578,6 +4391,23 @@
       "2room": 69,
       "3room": 72,
       "4room": 78
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 544000,
+        "psf": 1075,
+        "sales": 4
+      },
+      "3room": {
+        "price": 732500,
+        "psf": 1098,
+        "sales": 4
+      },
+      "4room": {
+        "price": 1033000,
+        "psf": 1032,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3626,6 +4456,23 @@
       "4room": 72,
       "exec": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 520000,
+        "psf": 1028,
+        "sales": 1
+      },
+      "3room": {
+        "price": 742500,
+        "psf": 1113,
+        "sales": 8
+      },
+      "4room": {
+        "price": 999444,
+        "psf": 998,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3670,6 +4517,18 @@
     "sold_units_by_type": {
       "4room": 192,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1050888,
+        "psf": 1054,
+        "sales": 9
+      },
+      "5room": {
+        "price": 1350000,
+        "psf": 1110,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3719,6 +4578,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 385000,
+        "psf": 543,
+        "sales": 14
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3742,6 +4608,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 602,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3777,6 +4650,13 @@
       "3room": 290,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 417500,
+        "psf": 586,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3809,6 +4689,13 @@
     "total_dwelling_units": 113,
     "sold_units_by_type": {
       "4room": 113
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 577944,
+        "psf": 610,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3844,6 +4731,18 @@
       "3room": 29,
       "4room": 87,
       "5room": 29
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 746500,
+        "psf": 1156,
+        "sales": 2
+      },
+      "4room": {
+        "price": 965000,
+        "psf": 1063,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -3890,6 +4789,13 @@
       "4room": 36,
       "5room": 42
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1045000,
+        "psf": 762,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -3915,6 +4821,18 @@
       "3room": 168,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 360444,
+        "psf": 496,
+        "sales": 8
+      },
+      "5room": {
+        "price": 800000,
+        "psf": 486,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -3939,6 +4857,13 @@
     "sold_units_by_type": {
       "3room": 282,
       "5room": 11
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435900,
+        "psf": 607,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -3974,6 +4899,13 @@
       "3room": 106,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 572,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4007,6 +4939,13 @@
     "sold_units_by_type": {
       "3room": 137,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 513,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4042,6 +4981,18 @@
       "4room": 58,
       "5room": 83
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 945000,
+        "psf": 965,
+        "sales": 1
+      },
+      "5room": {
+        "price": 990000,
+        "psf": 836,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4075,6 +5026,18 @@
     "sold_units_by_type": {
       "4room": 78,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 863000,
+        "psf": 932,
+        "sales": 1
+      },
+      "5room": {
+        "price": 969000,
+        "psf": 818,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4113,6 +5076,13 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 322500,
+        "psf": 508,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4146,6 +5116,13 @@
     "sold_units_by_type": {
       "3room": 112
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 376500,
+        "psf": 593,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4170,6 +5147,13 @@
     "sold_units_by_type": {
       "4room": 80,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 850000,
+        "psf": 738,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4205,6 +5189,18 @@
       "4room": 58,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 781000,
+        "psf": 678,
+        "sales": 1
+      },
+      "5room": {
+        "price": 999444,
+        "psf": 774,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4238,6 +5234,13 @@
     "sold_units_by_type": {
       "3room": 86,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 335500,
+        "psf": 485,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4276,6 +5279,13 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 360000,
+        "psf": 548,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4313,6 +5323,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 399000,
+        "psf": 628,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4346,6 +5363,18 @@
     "sold_units_by_type": {
       "4room": 74,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 786500,
+        "psf": 681,
+        "sales": 2
+      },
+      "5room": {
+        "price": 986888,
+        "psf": 711,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4381,6 +5410,13 @@
       "4room": 48,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 866000,
+        "psf": 805,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -4405,6 +5441,13 @@
     "sold_units_by_type": {
       "2room": 9,
       "3room": 72
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 602,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4449,6 +5492,18 @@
       "4room": 25,
       "5room": 49
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 721500,
+        "psf": 664,
+        "sales": 2
+      },
+      "5room": {
+        "price": 800000,
+        "psf": 614,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4472,6 +5527,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 755000,
+        "psf": 589,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4518,6 +5580,13 @@
       "5room": 2,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 388000,
+        "psf": 530,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "keppel",
@@ -4561,6 +5630,13 @@
       "3room": 120,
       "4room": 24
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425444,
+        "psf": 590,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "keppel",
@@ -4602,6 +5678,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 780000,
+        "psf": 619,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4645,6 +5728,18 @@
     "sold_units_by_type": {
       "3room": 80,
       "4room": 20
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 603,
+        "sales": 1
+      },
+      "4room": {
+        "price": 608000,
+        "psf": 621,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4691,6 +5786,13 @@
       "3room": 62,
       "4room": 16,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 582,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4739,6 +5841,18 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 659,
+        "sales": 1
+      },
+      "4room": {
+        "price": 665000,
+        "psf": 606,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -4784,6 +5898,7 @@
       "3room": 8,
       "4room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -4830,6 +5945,13 @@
       "4room": 24,
       "5room": 1,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 447500,
+        "psf": 621,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4878,6 +6000,18 @@
       "5room": 3,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 610,
+        "sales": 3
+      },
+      "4room": {
+        "price": 641500,
+        "psf": 631,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -4923,6 +6057,18 @@
       "4room": 51,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 787500,
+        "psf": 735,
+        "sales": 4
+      },
+      "5room": {
+        "price": 810000,
+        "psf": 627,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4948,6 +6094,13 @@
       "3room": 168,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 394944,
+        "psf": 519,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -4972,6 +6125,13 @@
     "sold_units_by_type": {
       "3room": 8,
       "4room": 4
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 619,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5019,6 +6179,18 @@
       "4room": 87,
       "5room": 29
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 630000,
+        "psf": 975,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1180000,
+        "psf": 997,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -5065,6 +6237,18 @@
       "3room": 66,
       "4room": 3
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 270000,
+        "psf": 512,
+        "sales": 1
+      },
+      "3room": {
+        "price": 375000,
+        "psf": 593,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "havelock",
@@ -5108,6 +6292,13 @@
       "3room": 174,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 363000,
+        "psf": 483,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -5137,6 +6328,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 560,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -5161,6 +6359,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -5186,6 +6385,7 @@
       "3room": 3,
       "4room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -5210,6 +6410,18 @@
     "sold_units_by_type": {
       "4room": 58,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1060000,
+        "psf": 1094,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1040000,
+        "psf": 878,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5256,6 +6468,7 @@
       "3room": 12,
       "4room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -5301,6 +6514,13 @@
       "4room": 87,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 820000,
+        "psf": 762,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -5325,6 +6545,18 @@
     "sold_units_by_type": {
       "3room": 20,
       "4room": 12
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 800000,
+        "psf": 845,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1010000,
+        "psf": 853,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5371,6 +6603,18 @@
       "4room": 116,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 780000,
+        "psf": 725,
+        "sales": 7
+      },
+      "5room": {
+        "price": 948000,
+        "psf": 740,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -5396,6 +6640,18 @@
       "3room": 29,
       "4room": 87,
       "5room": 29
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 977500,
+        "psf": 1061,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1122500,
+        "psf": 948,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5446,6 +6702,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 338000,
+        "psf": 582,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "havelock",
@@ -5489,6 +6752,13 @@
       "3room": 166,
       "5room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 523,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -5512,6 +6782,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "3room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 830000,
+        "psf": 876,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5558,6 +6835,18 @@
       "4room": 58,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1080000,
+        "psf": 1115,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1180000,
+        "psf": 997,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -5603,6 +6892,18 @@
       "4room": 69,
       "5room": 87
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 934444,
+        "psf": 965,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1250000,
+        "psf": 1056,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -5636,6 +6937,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -5681,6 +6983,7 @@
     "rental_units_by_type": {
       "1room": 364
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -5704,6 +7007,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1103800,
+        "psf": 841,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5747,6 +7057,18 @@
     "sold_units_by_type": {
       "3room": 60,
       "5room": 34
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 570000,
+        "psf": 735,
+        "sales": 1
+      },
+      "5room": {
+        "price": 968000,
+        "psf": 652,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5795,6 +7117,13 @@
     "rental_units_by_type": {
       "2room": 45
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 268000,
+        "psf": 732,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "havelock",
@@ -5841,6 +7170,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 376000,
+        "psf": 554,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -5866,6 +7202,18 @@
       "2room": 29,
       "3room": 83,
       "4room": 4
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 291000,
+        "psf": 563,
+        "sales": 2
+      },
+      "3room": {
+        "price": 410000,
+        "psf": 630,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5910,6 +7258,18 @@
       "4room": 69,
       "5room": 87
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 970000,
+        "psf": 1001,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1175000,
+        "psf": 992,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -5944,6 +7304,13 @@
       "3room": 170,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 374000,
+        "psf": 521,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "keppel",
@@ -5968,6 +7335,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -6012,6 +7380,13 @@
     "sold_units_by_type": {
       "4room": 196
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 933500,
+        "psf": 992,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -6045,6 +7420,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -6090,6 +7466,13 @@
       "3room": 148,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 404444,
+        "psf": 528,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -6117,6 +7500,13 @@
     },
     "rental_units_by_type": {
       "3room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 388000,
+        "psf": 563,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -6161,6 +7551,18 @@
       "4room": 69,
       "5room": 87
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 986500,
+        "psf": 1018,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1275000,
+        "psf": 1077,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -6195,6 +7597,13 @@
       "3room": 142,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 392500,
+        "psf": 570,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -6219,6 +7628,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "3room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 700000,
+        "psf": 739,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6263,6 +7679,18 @@
       "4room": 69,
       "5room": 87
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 961500,
+        "psf": 993,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1190000,
+        "psf": 1005,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -6296,6 +7724,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -6340,6 +7769,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 533000,
+        "psf": 604,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -6366,6 +7802,13 @@
       "2room": 30,
       "3room": 88,
       "4room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 358000,
+        "psf": 564,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6409,6 +7852,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 507500,
+        "psf": 575,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -6433,6 +7883,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "3room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 820000,
+        "psf": 866,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6475,6 +7932,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "3room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 799000,
+        "psf": 844,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6520,6 +7984,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 750000,
+        "psf": 611,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -6545,6 +8016,18 @@
     "sold_units_by_type": {
       "4room": 46,
       "5room": 46
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 988000,
+        "psf": 1020,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1200000,
+        "psf": 1013,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6579,6 +8062,18 @@
     "sold_units_by_type": {
       "4room": 196,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1020000,
+        "psf": 1053,
+        "sales": 9
+      },
+      "5room": {
+        "price": 1197500,
+        "psf": 1011,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6616,6 +8111,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 379500,
+        "psf": 588,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6659,6 +8161,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 783000,
+        "psf": 622,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -6682,6 +8191,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "3room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 721500,
+        "psf": 894,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6727,6 +8243,13 @@
       "3room": 110,
       "studio_apartment": 31
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 720000,
+        "psf": 1115,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -6763,6 +8286,13 @@
       "4room": 116,
       "studio_apartment": 33
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 950000,
+        "psf": 1038,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -6797,6 +8327,18 @@
       "3room": 80,
       "4room": 104
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 742500,
+        "psf": 1150,
+        "sales": 3
+      },
+      "4room": {
+        "price": 979000,
+        "psf": 1022,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -6822,6 +8364,18 @@
       "3room": 86,
       "4room": 116
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 748000,
+        "psf": 1158,
+        "sales": 3
+      },
+      "4room": {
+        "price": 948888,
+        "psf": 979,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -6846,6 +8400,13 @@
     "sold_units_by_type": {
       "3room": 14,
       "4room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 760000,
+        "psf": 941,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6889,6 +8450,13 @@
     "sold_units_by_type": {
       "4room": 156
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 483500,
+        "psf": 548,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -6914,6 +8482,13 @@
     "sold_units_by_type": {
       "4room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 957500,
+        "psf": 1002,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -6938,6 +8513,18 @@
     "sold_units_by_type": {
       "4room": 46,
       "5room": 46
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 968500,
+        "psf": 1000,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1138000,
+        "psf": 961,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6967,6 +8554,18 @@
     },
     "rental_units_by_type": {
       "2room": 1
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 281500,
+        "psf": 556,
+        "sales": 4
+      },
+      "3room": {
+        "price": 356000,
+        "psf": 551,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7007,6 +8606,18 @@
       "2room": 1,
       "3room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 280000,
+        "psf": 553,
+        "sales": 3
+      },
+      "3room": {
+        "price": 330000,
+        "psf": 511,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -7044,6 +8655,18 @@
     },
     "rental_units_by_type": {
       "2room": 1
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 285000,
+        "psf": 540,
+        "sales": 1
+      },
+      "3room": {
+        "price": 369000,
+        "psf": 567,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -7088,6 +8711,13 @@
       "3room": 140,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 374444,
+        "psf": 497,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -7113,6 +8743,7 @@
     "sold_units_by_type": {
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -7154,6 +8785,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "3room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 755000,
+        "psf": 797,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7198,6 +8836,7 @@
     "rental_units_by_type": {
       "2room": 154
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -7222,6 +8861,13 @@
     "total_dwelling_units": 106,
     "sold_units_by_type": {
       "4room": 106
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1075000,
+        "psf": 999,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7265,6 +8911,13 @@
     "sold_units_by_type": {
       "5room": 116
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1357500,
+        "psf": 1097,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "havelock",
@@ -7306,6 +8959,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 768000,
+        "psf": 784,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7349,6 +9009,18 @@
     "sold_units_by_type": {
       "3room": 62,
       "5room": 33
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 593000,
+        "psf": 702,
+        "sales": 4
+      },
+      "5room": {
+        "price": 925000,
+        "psf": 627,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7395,6 +9067,7 @@
     "rental_units_by_type": {
       "1room": 520
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7420,6 +9093,7 @@
     "rental_units_by_type": {
       "1room": 231
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -7448,6 +9122,18 @@
     },
     "rental_units_by_type": {
       "2room": 1
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 290000,
+        "psf": 550,
+        "sales": 3
+      },
+      "3room": {
+        "price": 384000,
+        "psf": 603,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7492,6 +9178,13 @@
       "3room": 108,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 325000,
+        "psf": 472,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -7520,6 +9213,13 @@
     },
     "rental_units_by_type": {
       "3room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 419000,
+        "psf": 556,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7559,6 +9259,18 @@
     },
     "rental_units_by_type": {
       "2room": 1
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 356000,
+        "psf": 689,
+        "sales": 1
+      },
+      "3room": {
+        "price": 445000,
+        "psf": 701,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7603,6 +9315,13 @@
       "3room": 132,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 373000,
+        "psf": 555,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -7638,6 +9357,7 @@
       "3room": 22,
       "4room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -7683,6 +9403,13 @@
       "3room": 162,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 330000,
+        "psf": 520,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "keppel",
@@ -7718,6 +9445,18 @@
       "2room": 18,
       "3room": 78,
       "4room": 1
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 302500,
+        "psf": 551,
+        "sales": 2
+      },
+      "3room": {
+        "price": 425000,
+        "psf": 669,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7760,6 +9499,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "3room": 24
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 815000,
+        "psf": 860,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7805,6 +9551,13 @@
     "sold_units_by_type": {
       "4room": 156
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 485000,
+        "psf": 549,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -7840,6 +9593,7 @@
       "4room": 11,
       "5room": 105
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -7873,6 +9627,13 @@
     "sold_units_by_type": {
       "3room": 14,
       "4room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 816000,
+        "psf": 861,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7918,6 +9679,13 @@
     "sold_units_by_type": {
       "3room": 28
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 378800,
+        "psf": 587,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -7953,6 +9721,18 @@
       "2room": 17,
       "3room": 73,
       "4room": 4
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 278000,
+        "psf": 478,
+        "sales": 1
+      },
+      "3room": {
+        "price": 373000,
+        "psf": 587,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7997,6 +9777,18 @@
       "4room": 11,
       "5room": 105
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 778000,
+        "psf": 709,
+        "sales": 1
+      },
+      "5room": {
+        "price": 880000,
+        "psf": 687,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8030,6 +9822,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -8075,6 +9868,13 @@
       "3room": 194,
       "4room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 316500,
+        "psf": 555,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8107,6 +9907,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "3room": 24
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 780000,
+        "psf": 834,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -8150,6 +9957,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 815000,
+        "psf": 647,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -8185,6 +9999,13 @@
       "2room": 17,
       "3room": 79,
       "4room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 598,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8228,6 +10049,13 @@
     "sold_units_by_type": {
       "4room": 105
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 818000,
+        "psf": 760,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8260,6 +10088,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "3room": 24
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 800000,
+        "psf": 845,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8305,6 +10140,7 @@
     "sold_units_by_type": {
       "3room": 28
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -8339,6 +10175,13 @@
     "sold_units_by_type": {
       "4room": 105
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 730000,
+        "psf": 678,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -8371,6 +10214,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 778000,
+        "psf": 618,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8405,6 +10255,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 739000,
+        "psf": 751,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8448,6 +10305,18 @@
     "sold_units_by_type": {
       "3room": 58,
       "5room": 35
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 530000,
+        "psf": 684,
+        "sales": 1
+      },
+      "5room": {
+        "price": 943000,
+        "psf": 650,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8497,6 +10366,7 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -8540,6 +10410,7 @@
     "rental_units_by_type": {
       "1room": 231
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -8565,6 +10436,18 @@
       "2room": 18,
       "3room": 76,
       "4room": 2
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 330000,
+        "psf": 568,
+        "sales": 1
+      },
+      "3room": {
+        "price": 400000,
+        "psf": 630,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -8608,6 +10491,13 @@
     "sold_units_by_type": {
       "4room": 105
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 795000,
+        "psf": 742,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -8640,6 +10530,13 @@
     "total_dwelling_units": 168,
     "sold_units_by_type": {
       "4room": 168
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 600,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8674,6 +10571,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "3room": 24
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 680888,
+        "psf": 719,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8720,6 +10624,7 @@
     "rental_units_by_type": {
       "2room": 182
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -8755,6 +10660,7 @@
     "rental_units_by_type": {
       "2room": 126
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -8797,6 +10703,7 @@
     "sold_units_by_type": {
       "3room": 24
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -8842,6 +10749,13 @@
       "3room": 148,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 388000,
+        "psf": 531,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -8877,6 +10791,13 @@
       "4room": 22,
       "5room": 6
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 719,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -8911,6 +10832,13 @@
       "2room": 6,
       "3room": 8,
       "4room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 695000,
+        "psf": 839,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8960,6 +10888,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 395944,
+        "psf": 525,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "harbourfront",
@@ -8995,6 +10930,7 @@
     "rental_units_by_type": {
       "2room": 126
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -9037,6 +10973,13 @@
     "sold_units_by_type": {
       "5room": 16
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1395000,
+        "psf": 919,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -9062,6 +11005,7 @@
       "2room": 8,
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -9107,6 +11051,13 @@
       "3room": 234,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 565,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -9139,6 +11090,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "3room": 24
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 770000,
+        "psf": 813,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9184,6 +11142,7 @@
     "sold_units_by_type": {
       "5room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -9211,6 +11170,13 @@
     },
     "rental_units_by_type": {
       "2room": 93
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 317000,
+        "psf": 654,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -9245,6 +11211,13 @@
     "sold_units_by_type": {
       "3room": 102,
       "4room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 629,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9289,6 +11262,13 @@
       "4room": 66,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 708000,
+        "psf": 600,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -9312,6 +11292,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "3room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 850000,
+        "psf": 897,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9357,6 +11344,13 @@
     "sold_units_by_type": {
       "3room": 19
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 501,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -9391,6 +11385,13 @@
       "4room": 66,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 680000,
+        "psf": 603,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -9415,6 +11416,13 @@
     "sold_units_by_type": {
       "2room": 8,
       "3room": 8
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 449888,
+        "psf": 909,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9464,6 +11472,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 565,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -9497,6 +11512,13 @@
     "sold_units_by_type": {
       "4room": 81,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 675000,
+        "psf": 733,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9533,6 +11555,13 @@
     },
     "rental_units_by_type": {
       "2room": 271
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 280444,
+        "psf": 614,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -9576,6 +11605,13 @@
     "sold_units_by_type": {
       "2room": 8,
       "3room": 7
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 578000,
+        "psf": 801,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9621,6 +11657,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 848000,
+        "psf": 641,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -9655,6 +11698,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 585025,
+        "psf": 647,
+        "sales": 2
+      },
+      "5room": {
+        "price": 832500,
+        "psf": 634,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -9688,6 +11743,7 @@
     "sold_units_by_type": {
       "3room": 24
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -9732,6 +11788,7 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -9764,6 +11821,13 @@
     "total_dwelling_units": 116,
     "sold_units_by_type": {
       "5room": 116
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1285500,
+        "psf": 1038,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9808,6 +11872,18 @@
       "4room": 83,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 988000,
+        "psf": 918,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1300000,
+        "psf": 1050,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "havelock",
@@ -9849,6 +11925,13 @@
     "total_dwelling_units": 168,
     "sold_units_by_type": {
       "4room": 168
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 778000,
+        "psf": 788,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -9892,6 +11975,18 @@
     "sold_units_by_type": {
       "3room": 60,
       "5room": 34
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 600000,
+        "psf": 774,
+        "sales": 1
+      },
+      "5room": {
+        "price": 935000,
+        "psf": 684,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9938,6 +12033,13 @@
       "3room": 136,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 576,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -9964,6 +12066,13 @@
     },
     "rental_units_by_type": {
       "2room": 68
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 295000,
+        "psf": 614,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10008,6 +12117,18 @@
       "4room": 74,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 622500,
+        "psf": 688,
+        "sales": 2
+      },
+      "5room": {
+        "price": 885000,
+        "psf": 674,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -10041,6 +12162,18 @@
     "sold_units_by_type": {
       "3room": 18,
       "4room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 777000,
+        "psf": 962,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1530000,
+        "psf": 948,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10086,6 +12219,13 @@
     "sold_units_by_type": {
       "4room": 168
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 633500,
+        "psf": 601,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -10120,6 +12260,13 @@
       "4room": 74,
       "5room": 58
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 849000,
+        "psf": 647,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -10152,6 +12299,13 @@
     "total_dwelling_units": 168,
     "sold_units_by_type": {
       "4room": 168
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 618000,
+        "psf": 624,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -10188,6 +12342,18 @@
       "3room": 68,
       "4room": 68,
       "studio_apartment": 41
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 838000,
+        "psf": 1128,
+        "sales": 3
+      },
+      "4room": {
+        "price": 1060000,
+        "psf": 1080,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -10232,6 +12398,13 @@
       "4room": 74,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 632500,
+        "psf": 700,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -10255,6 +12428,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 760000,
+        "psf": 598,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10280,6 +12460,18 @@
     "sold_units_by_type": {
       "4room": 117,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1154000,
+        "psf": 1135,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1408888,
+        "psf": 1148,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10324,6 +12516,18 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 685000,
+        "psf": 758,
+        "sales": 1
+      },
+      "5room": {
+        "price": 850000,
+        "psf": 647,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -10347,6 +12551,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 779000,
+        "psf": 621,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10372,6 +12583,18 @@
     "sold_units_by_type": {
       "3room": 70,
       "4room": 105
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 790000,
+        "psf": 1064,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1088000,
+        "psf": 1097,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -10416,6 +12639,18 @@
       "4room": 20,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 680000,
+        "psf": 752,
+        "sales": 1
+      },
+      "5room": {
+        "price": 850000,
+        "psf": 647,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -10442,6 +12677,13 @@
       "4room": 24,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 549,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -10466,6 +12708,18 @@
     "sold_units_by_type": {
       "3room": 70,
       "4room": 105
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 813600,
+        "psf": 1095,
+        "sales": 5
+      },
+      "4room": {
+        "price": 1080000,
+        "psf": 1068,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -10511,6 +12765,7 @@
       "2room": 360,
       "3room": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -10536,6 +12791,18 @@
       "3room": 128,
       "4room": 22,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 472000,
+        "psf": 561,
+        "sales": 5
+      },
+      "4room": {
+        "price": 610000,
+        "psf": 578,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10563,6 +12830,7 @@
       "4room": 22,
       "5room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -10608,6 +12876,7 @@
       "3room": 17,
       "4room": 22
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -10653,6 +12922,18 @@
       "4room": 78,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1070000,
+        "psf": 1058,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1340888,
+        "psf": 1093,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -10696,6 +12977,7 @@
     "rental_units_by_type": {
       "2room": 176
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -10719,6 +13001,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "4room": 140
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 572,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -10745,6 +13034,7 @@
       "3room": 13,
       "4room": 14
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -10792,6 +13082,18 @@
       "4room": 68,
       "studio_apartment": 37
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 831500,
+        "psf": 1120,
+        "sales": 8
+      },
+      "4room": {
+        "price": 1110000,
+        "psf": 1159,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -10835,6 +13137,7 @@
     "rental_units_by_type": {
       "2room": 176
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -10858,6 +13161,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "4room": 140
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 578888,
+        "psf": 591,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10885,6 +13195,18 @@
       "3room": 74,
       "4room": 70,
       "studio_apartment": 30
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 800000,
+        "psf": 1077,
+        "sales": 9
+      },
+      "4room": {
+        "price": 1104500,
+        "psf": 1092,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -10929,6 +13251,7 @@
     "rental_units_by_type": {
       "2room": 176
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -10955,6 +13278,7 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -10999,6 +13323,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530888,
+        "psf": 542,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -11024,6 +13355,7 @@
       "3room": 8,
       "4room": 34
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -11069,6 +13401,7 @@
     "rental_units_by_type": {
       "2room": 176
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -11092,6 +13425,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 600,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11117,6 +13457,18 @@
     "sold_units_by_type": {
       "3room": 62,
       "5room": 33
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 565000,
+        "psf": 729,
+        "sales": 4
+      },
+      "5room": {
+        "price": 937500,
+        "psf": 636,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11166,6 +13518,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 321500,
+        "psf": 533,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "havelock",
@@ -11209,6 +13568,18 @@
       "4room": 40,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 955000,
+        "psf": 829,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1150000,
+        "psf": 848,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -11243,6 +13614,18 @@
       "3room": 132,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 504,
+        "sales": 8
+      },
+      "5room": {
+        "price": 725000,
+        "psf": 518,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -11270,6 +13653,18 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 439000,
+        "psf": 602,
+        "sales": 6
+      },
+      "5room": {
+        "price": 870000,
+        "psf": 603,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -11295,6 +13690,7 @@
     "rental_units_by_type": {
       "2room": 144
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -11331,6 +13727,18 @@
       "5room": 3,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 580,
+        "sales": 3
+      },
+      "4room": {
+        "price": 468000,
+        "psf": 537,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -11357,6 +13765,13 @@
       "4room": 22,
       "5room": 1,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 547,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11385,6 +13800,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 444000,
+        "psf": 565,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -11410,6 +13832,18 @@
       "4room": 34,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 820000,
+        "psf": 762,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1130000,
+        "psf": 875,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -11434,6 +13868,13 @@
     "sold_units_by_type": {
       "4room": 112,
       "5room": 29
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 906500,
+        "psf": 873,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -11461,6 +13902,18 @@
       "4room": 22,
       "5room": 2,
       "exec": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 473000,
+        "psf": 589,
+        "sales": 9
+      },
+      "4room": {
+        "price": 630000,
+        "psf": 636,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11497,6 +13950,7 @@
       "3room": 15,
       "4room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -11542,6 +13996,13 @@
       "3room": 124,
       "4room": 20
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 432444,
+        "psf": 600,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -11577,6 +14038,7 @@
       "3room": 14,
       "4room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -11622,6 +14084,7 @@
       "3room": 8,
       "4room": 30
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -11666,6 +14129,13 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 810000,
+        "psf": 632,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -11698,6 +14168,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 823888,
+        "psf": 649,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11733,6 +14210,18 @@
       "4room": 77,
       "5room": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 914000,
+        "psf": 922,
+        "sales": 4
+      },
+      "5room": {
+        "price": 905000,
+        "psf": 731,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -11756,6 +14245,13 @@
     "total_dwelling_units": 112,
     "sold_units_by_type": {
       "4room": 112
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 629000,
+        "psf": 642,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11791,6 +14287,18 @@
       "4room": 77,
       "5room": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 810000,
+        "psf": 885,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1092500,
+        "psf": 883,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -11814,6 +14322,13 @@
     "total_dwelling_units": 112,
     "sold_units_by_type": {
       "4room": 112
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 577,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11848,6 +14363,18 @@
     "sold_units_by_type": {
       "4room": 83,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1030000,
+        "psf": 957,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1380000,
+        "psf": 1115,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11892,6 +14419,18 @@
       "4room": 83,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1088000,
+        "psf": 1011,
+        "sales": 8
+      },
+      "5room": {
+        "price": 1380000,
+        "psf": 1115,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "havelock",
@@ -11933,6 +14472,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "3room": 120
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 620000,
+        "psf": 690,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -11978,6 +14524,7 @@
     "sold_units_by_type": {
       "3room": 35
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -12002,6 +14549,7 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -12039,6 +14587,13 @@
     "rental_units_by_type": {
       "1room": 7
     },
+    "resale_by_type": {
+      "1room": {
+        "price": 269444,
+        "psf": 807,
+        "sales": 14
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -12063,6 +14618,18 @@
     "sold_units_by_type": {
       "4room": 63,
       "5room": 23
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 995000,
+        "psf": 924,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1118000,
+        "psf": 903,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12089,6 +14656,18 @@
       "3room": 48,
       "4room": 122
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 769000,
+        "psf": 1051,
+        "sales": 2
+      },
+      "4room": {
+        "price": 960000,
+        "psf": 959,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -12114,6 +14693,18 @@
       "3room": 48,
       "4room": 122
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 760000,
+        "psf": 1038,
+        "sales": 4
+      },
+      "4room": {
+        "price": 975000,
+        "psf": 974,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -12137,6 +14728,13 @@
     "total_dwelling_units": 152,
     "sold_units_by_type": {
       "4room": 152
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 966500,
+        "psf": 965,
+        "sales": 16
+      }
     },
     "nearest_stations": [
       {
@@ -12164,6 +14762,7 @@
       "1room": 136,
       "2room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -12190,6 +14789,7 @@
       "3room": 6,
       "4room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -12236,6 +14836,7 @@
       "1room": 145,
       "2room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -12262,6 +14863,7 @@
       "3room": 15,
       "4room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -12306,6 +14908,13 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 829000,
+        "psf": 647,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -12340,6 +14949,7 @@
       "3room": 8,
       "4room": 34
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -12384,6 +14994,13 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 804000,
+        "psf": 638,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -12418,6 +15035,13 @@
       "4room": 46,
       "5room": 116
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1190000,
+        "psf": 961,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -12441,6 +15065,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 780000,
+        "psf": 619,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12477,6 +15108,7 @@
       "3room": 15,
       "4room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -12522,6 +15154,18 @@
       "4room": 48,
       "5room": 116
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1060000,
+        "psf": 985,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1213444,
+        "psf": 980,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -12548,6 +15192,13 @@
       "4room": 24,
       "5room": 3,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 607,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12584,6 +15235,7 @@
       "3room": 15,
       "4room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -12629,6 +15281,18 @@
       "4room": 116,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1010444,
+        "psf": 939,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1162944,
+        "psf": 939,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -12653,6 +15317,18 @@
     "sold_units_by_type": {
       "4room": 116,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1075000,
+        "psf": 999,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1122500,
+        "psf": 907,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12679,6 +15355,18 @@
       "4room": 116,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1030000,
+        "psf": 957,
+        "sales": 7
+      },
+      "5room": {
+        "price": 1220000,
+        "psf": 986,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -12704,6 +15392,7 @@
       "3room": 8,
       "4room": 34
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -12751,6 +15440,13 @@
     "rental_units_by_type": {
       "2room": 149
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 308000,
+        "psf": 650,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -12785,6 +15481,18 @@
       "4room": 116,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1013000,
+        "psf": 941,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1161500,
+        "psf": 938,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -12808,6 +15516,13 @@
     "total_dwelling_units": 160,
     "sold_units_by_type": {
       "3room": 160
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 586,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -12853,6 +15568,7 @@
       "3room": 15,
       "4room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -12900,6 +15616,18 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 436000,
+        "psf": 605,
+        "sales": 3
+      },
+      "4room": {
+        "price": 625000,
+        "psf": 631,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -12934,6 +15662,13 @@
       "4room": 116,
       "5room": 58
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1140000,
+        "psf": 921,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -12959,6 +15694,7 @@
       "3room": 8,
       "4room": 40
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -13002,6 +15738,13 @@
     "total_dwelling_units": 144,
     "sold_units_by_type": {
       "3room": 144
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 485000,
+        "psf": 675,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -13047,6 +15790,7 @@
       "3room": 29,
       "4room": 35
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -13092,6 +15836,7 @@
     "rental_units_by_type": {
       "2room": 144
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -13126,6 +15871,7 @@
       "3room": 8,
       "4room": 40
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -13172,6 +15918,7 @@
       "3room": 15,
       "4room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -13217,6 +15964,7 @@
     "rental_units_by_type": {
       "1room": 520
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "great-world",
@@ -13260,6 +16008,18 @@
       "3room": 29,
       "4room": 87,
       "5room": 29
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 688000,
+        "psf": 1065,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1055000,
+        "psf": 1089,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -13305,6 +16065,13 @@
     "sold_units_by_type": {
       "3room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 581,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "havelock",
@@ -13348,6 +16115,18 @@
       "4room": 34,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 500,
+        "sales": 1
+      },
+      "5room": {
+        "price": 900000,
+        "psf": 615,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -13371,6 +16150,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1145000,
+        "psf": 812,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13406,6 +16192,18 @@
       "3room": 65,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 394000,
+        "psf": 562,
+        "sales": 2
+      },
+      "5room": {
+        "price": 780000,
+        "psf": 514,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -13432,6 +16230,7 @@
       "3room": 15,
       "4room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -13477,6 +16276,7 @@
     "rental_units_by_type": {
       "3room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -13509,6 +16309,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "4room": 140
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1100000,
+        "psf": 1076,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -13545,6 +16352,13 @@
       "3room": 30,
       "studio_apartment": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 799000,
+        "psf": 1108,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -13580,6 +16394,18 @@
       "4room": 70,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 770000,
+        "psf": 1052,
+        "sales": 11
+      },
+      "4room": {
+        "price": 1060000,
+        "psf": 1059,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -13613,6 +16439,13 @@
     "sold_units_by_type": {
       "4room": 5,
       "5room": 100
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1190000,
+        "psf": 855,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -13649,6 +16482,7 @@
       "4room": 21,
       "5room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -13694,6 +16528,7 @@
       "4room": 5,
       "5room": 82
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -13729,6 +16564,7 @@
       "3room": 17,
       "4room": 35
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -13774,6 +16610,18 @@
       "4room": 20,
       "5room": 82
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 960000,
+        "psf": 834,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1100000,
+        "psf": 804,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -13807,6 +16655,7 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -13841,6 +16690,18 @@
       "4room": 58,
       "5room": 87
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 820000,
+        "psf": 846,
+        "sales": 1
+      },
+      "5room": {
+        "price": 990000,
+        "psf": 836,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -13873,6 +16734,13 @@
     "total_dwelling_units": 144,
     "sold_units_by_type": {
       "3room": 144
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 658,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -13908,6 +16776,18 @@
       "4room": 58,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 785000,
+        "psf": 810,
+        "sales": 7
+      },
+      "5room": {
+        "price": 810000,
+        "psf": 660,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -13940,6 +16820,13 @@
     "total_dwelling_units": 114,
     "sold_units_by_type": {
       "5room": 114
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1210000,
+        "psf": 848,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -13975,6 +16862,18 @@
       "4room": 58,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 785388,
+        "psf": 811,
+        "sales": 6
+      },
+      "5room": {
+        "price": 988000,
+        "psf": 834,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -14007,6 +16906,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 991500,
+        "psf": 793,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -14050,6 +16956,13 @@
     "sold_units_by_type": {
       "4room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 971500,
+        "psf": 785,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -14083,6 +16996,18 @@
     "sold_units_by_type": {
       "4room": 58,
       "5room": 87
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 775000,
+        "psf": 820,
+        "sales": 4
+      },
+      "5room": {
+        "price": 930000,
+        "psf": 785,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -14118,6 +17043,7 @@
     "rental_units_by_type": {
       "1room": 264
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -14151,6 +17077,18 @@
     "sold_units_by_type": {
       "4room": 83,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1018500,
+        "psf": 946,
+        "sales": 5
+      },
+      "5room": {
+        "price": 985000,
+        "psf": 796,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14195,6 +17133,18 @@
       "4room": 83,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1070000,
+        "psf": 994,
+        "sales": 7
+      },
+      "5room": {
+        "price": 1310000,
+        "psf": 1058,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -14238,6 +17188,23 @@
       "3room": 29,
       "4room": 87,
       "5room": 29
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 727500,
+        "psf": 1126,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1009000,
+        "psf": 1042,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1192000,
+        "psf": 1007,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14284,6 +17251,13 @@
       "4room": 34,
       "5room": 68
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 828000,
+        "psf": 566,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "queenstown",
@@ -14318,6 +17292,7 @@
     "rental_units_by_type": {
       "1room": 264
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "redhill",
@@ -14352,6 +17327,18 @@
       "3room": 48,
       "4room": 174
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 738000,
+        "psf": 1008,
+        "sales": 5
+      },
+      "4room": {
+        "price": 993000,
+        "psf": 992,
+        "sales": 24
+      }
+    },
     "nearest_stations": [
       {
         "id": "labrador-park",
@@ -14384,6 +17371,13 @@
     "total_dwelling_units": 116,
     "sold_units_by_type": {
       "4room": 116
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 939444,
+        "psf": 938,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -14419,6 +17413,18 @@
       "3room": 112,
       "4room": 116
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 755000,
+        "psf": 1031,
+        "sales": 9
+      },
+      "4room": {
+        "price": 956944,
+        "psf": 956,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -14453,6 +17459,13 @@
       "2room": 49,
       "3room": 58,
       "studio_apartment": 67
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 759000,
+        "psf": 1037,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -14490,6 +17503,18 @@
       "4room": 116,
       "studio_apartment": 26
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 709000,
+        "psf": 969,
+        "sales": 8
+      },
+      "4room": {
+        "price": 940000,
+        "psf": 939,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -14523,6 +17548,18 @@
     "sold_units_by_type": {
       "3room": 56,
       "4room": 172
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 735944,
+        "psf": 1005,
+        "sales": 4
+      },
+      "4room": {
+        "price": 945250,
+        "psf": 944,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -14559,6 +17596,18 @@
       "4room": 228,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 730000,
+        "psf": 997,
+        "sales": 8
+      },
+      "4room": {
+        "price": 970000,
+        "psf": 969,
+        "sales": 25
+      }
+    },
     "nearest_stations": [
       {
         "id": "telok-blangah",
@@ -14591,6 +17640,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1124000,
+        "psf": 885,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -14633,6 +17689,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1088888,
+        "psf": 857,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -14681,6 +17744,18 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 735000,
+        "psf": 1004,
+        "sales": 5
+      },
+      "4room": {
+        "price": 1030000,
+        "psf": 1097,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -14715,6 +17790,23 @@
       "2room": 78,
       "3room": 104,
       "4room": 104
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 518888,
+        "psf": 1026,
+        "sales": 1
+      },
+      "3room": {
+        "price": 755000,
+        "psf": 1031,
+        "sales": 9
+      },
+      "4room": {
+        "price": 969000,
+        "psf": 1071,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -14751,6 +17843,23 @@
       "4room": 135,
       "5room": 45
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 790500,
+        "psf": 1080,
+        "sales": 4
+      },
+      "4room": {
+        "price": 1082500,
+        "psf": 1081,
+        "sales": 12
+      },
+      "5room": {
+        "price": 1420000,
+        "psf": 1167,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tiong-bahru",
@@ -14786,6 +17895,23 @@
       "4room": 90,
       "5room": 90
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 777500,
+        "psf": 1062,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1060000,
+        "psf": 1120,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1450000,
+        "psf": 1192,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -14820,6 +17946,18 @@
       "3room": 91,
       "4room": 140
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 770000,
+        "psf": 1052,
+        "sales": 4
+      },
+      "4room": {
+        "price": 1028888,
+        "psf": 1152,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "redhill",
@@ -14853,6 +17991,18 @@
     "sold_units_by_type": {
       "4room": 78,
       "5room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1250000,
+        "psf": 1262,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1500000,
+        "psf": 1244,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -14896,6 +18046,18 @@
     "sold_units_by_type": {
       "4room": 78,
       "5room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1224000,
+        "psf": 1236,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1438000,
+        "psf": 1193,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {

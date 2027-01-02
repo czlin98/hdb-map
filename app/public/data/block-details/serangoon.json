@@ -15,6 +15,13 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 624,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -49,6 +56,13 @@
     "sold_units_by_type": {
       "4room": 144
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 522880,
+        "psf": 534,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -74,6 +88,13 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 432500,
+        "psf": 543,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -97,6 +118,13 @@
     "total_dwelling_units": 144,
     "sold_units_by_type": {
       "4room": 144
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 562,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -123,6 +151,13 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420888,
+        "psf": 584,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -146,6 +181,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "3room": 120
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 612,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -172,6 +214,13 @@
       "3room": 130,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 441750,
+        "psf": 595,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -196,6 +245,13 @@
     "sold_units_by_type": {
       "3room": 111,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 478000,
+        "psf": 644,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -222,6 +278,18 @@
       "3room": 124,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 588,
+        "sales": 9
+      },
+      "5room": {
+        "price": 828000,
+        "psf": 553,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -245,6 +313,13 @@
     "total_dwelling_units": 168,
     "sold_units_by_type": {
       "4room": 168
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 582500,
+        "psf": 595,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -271,6 +346,13 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 544,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -294,6 +376,13 @@
     "total_dwelling_units": 168,
     "sold_units_by_type": {
       "4room": 168
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 570,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -320,6 +409,18 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 580,
+        "sales": 1
+      },
+      "4room": {
+        "price": 575000,
+        "psf": 562,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -344,6 +445,13 @@
     "sold_units_by_type": {
       "3room": 32,
       "4room": 16
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 523500,
+        "psf": 494,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -370,6 +478,13 @@
       "4room": 30,
       "5room": 114
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 715000,
+        "psf": 549,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -394,6 +509,13 @@
     "sold_units_by_type": {
       "3room": 32,
       "4room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 555,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -420,6 +542,13 @@
       "4room": 30,
       "5room": 114
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 728000,
+        "psf": 559,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -445,6 +574,18 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 572,
+        "sales": 1
+      },
+      "5room": {
+        "price": 682500,
+        "psf": 524,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -468,6 +609,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 581500,
+        "psf": 588,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -493,6 +641,7 @@
     "sold_units_by_type": {
       "exec": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -516,6 +665,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 568500,
+        "psf": 574,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -542,6 +698,13 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 692500,
+        "psf": 523,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -567,6 +730,13 @@
       "3room": 15,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 544,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -590,6 +760,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "exec": 96
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1050000,
+        "psf": 650,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -616,6 +793,13 @@
       "3room": 31,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 443000,
+        "psf": 580,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -639,6 +823,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "exec": 96
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 925000,
+        "psf": 576,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -664,6 +855,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 549000,
+        "psf": 560,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -687,6 +885,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 559444,
+        "psf": 568,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -713,6 +918,13 @@
       "4room": 11,
       "5room": 69
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 770000,
+        "psf": 591,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -738,6 +950,7 @@
       "4room": 60,
       "5room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -763,6 +976,13 @@
       "4room": 5,
       "5room": 51
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 780000,
+        "psf": 571,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -786,6 +1006,13 @@
     "total_dwelling_units": 22,
     "sold_units_by_type": {
       "exec": 22
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 985000,
+        "psf": 627,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -812,6 +1039,13 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 775000,
+        "psf": 590,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -836,6 +1070,13 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 24
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 738888,
+        "psf": 563,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -862,6 +1103,18 @@
       "4room": 96,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 680000,
+        "psf": 599,
+        "sales": 3
+      },
+      "5room": {
+        "price": 800000,
+        "psf": 609,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -885,6 +1138,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1014000,
+        "psf": 634,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -911,6 +1171,18 @@
       "4room": 78,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 527000,
+        "psf": 590,
+        "sales": 3
+      },
+      "5room": {
+        "price": 736500,
+        "psf": 561,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -935,6 +1207,7 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -960,6 +1233,13 @@
       "4room": 28,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 513888,
+        "psf": 560,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -983,6 +1263,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 518800,
+        "psf": 581,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1009,6 +1296,18 @@
       "3room": 95,
       "4room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 441500,
+        "psf": 641,
+        "sales": 6
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 582,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1032,6 +1331,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 978000,
+        "psf": 631,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1058,6 +1364,7 @@
       "2room": 88,
       "studio_apartment": 62
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1084,6 +1391,18 @@
       "4room": 18,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 442500,
+        "psf": 642,
+        "sales": 2
+      },
+      "4room": {
+        "price": 516888,
+        "psf": 558,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1109,6 +1428,13 @@
       "3room": 48,
       "4room": 10
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 639,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1133,6 +1459,13 @@
     "sold_units_by_type": {
       "3room": 101,
       "4room": 11
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430400,
+        "psf": 625,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1160,6 +1493,18 @@
       "4room": 20,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 431500,
+        "psf": 631,
+        "sales": 2
+      },
+      "4room": {
+        "price": 545000,
+        "psf": 589,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1186,6 +1531,7 @@
       "1room": 90,
       "2room": 105
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1210,6 +1556,13 @@
     "sold_units_by_type": {
       "3room": 159,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 636,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -1246,6 +1599,18 @@
       "3room": 115,
       "4room": 57
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 512500,
+        "psf": 744,
+        "sales": 2
+      },
+      "4room": {
+        "price": 650000,
+        "psf": 719,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1280,6 +1645,13 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 720000,
+        "psf": 796,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1317,6 +1689,18 @@
       "4room": 57,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 578000,
+        "psf": 839,
+        "sales": 2
+      },
+      "4room": {
+        "price": 715000,
+        "psf": 746,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1352,6 +1736,18 @@
       "3room": 97,
       "4room": 54
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 515000,
+        "psf": 748,
+        "sales": 3
+      },
+      "4room": {
+        "price": 667500,
+        "psf": 697,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1386,6 +1782,18 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 715000,
+        "psf": 791,
+        "sales": 3
+      },
+      "5room": {
+        "price": 925000,
+        "psf": 704,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1423,6 +1831,18 @@
       "4room": 57,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 532000,
+        "psf": 772,
+        "sales": 5
+      },
+      "4room": {
+        "price": 700000,
+        "psf": 774,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1457,6 +1877,18 @@
     "sold_units_by_type": {
       "3room": 103,
       "4room": 57
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 500000,
+        "psf": 726,
+        "sales": 3
+      },
+      "4room": {
+        "price": 668944,
+        "psf": 749,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1493,6 +1925,18 @@
       "4room": 50,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 686500,
+        "psf": 768,
+        "sales": 2
+      },
+      "5room": {
+        "price": 938000,
+        "psf": 714,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1518,6 +1962,13 @@
     "sold_units_by_type": {
       "3room": 83,
       "4room": 41
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 547500,
+        "psf": 795,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1545,6 +1996,18 @@
       "3room": 81,
       "4room": 57
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 523000,
+        "psf": 739,
+        "sales": 4
+      },
+      "4room": {
+        "price": 700000,
+        "psf": 784,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1570,6 +2033,13 @@
     "sold_units_by_type": {
       "3room": 19,
       "4room": 131
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 639,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1597,6 +2067,13 @@
       "4room": 12,
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 912500,
+        "psf": 701,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1622,6 +2099,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 679188,
+        "psf": 637,
+        "sales": 1
+      },
+      "5room": {
+        "price": 844000,
+        "psf": 627,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1649,6 +2138,13 @@
       "3room": 22,
       "4room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 570000,
+        "psf": 646,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1674,6 +2170,18 @@
     "sold_units_by_type": {
       "3room": 76,
       "4room": 58
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 497500,
+        "psf": 690,
+        "sales": 6
+      },
+      "4room": {
+        "price": 615000,
+        "psf": 621,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1701,6 +2209,13 @@
       "4room": 12,
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 786888,
+        "psf": 604,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1726,6 +2241,13 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 500000,
+        "psf": 693,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1753,6 +2275,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 666,
+        "sales": 5
+      },
+      "4room": {
+        "price": 625888,
+        "psf": 639,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1779,6 +2313,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 485000,
+        "psf": 673,
+        "sales": 1
+      },
+      "4room": {
+        "price": 640000,
+        "psf": 653,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1804,6 +2350,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 433000,
+        "psf": 600,
+        "sales": 1
+      },
+      "4room": {
+        "price": 620000,
+        "psf": 633,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1832,6 +2390,18 @@
       "4room": 57,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 495000,
+        "psf": 683,
+        "sales": 6
+      },
+      "4room": {
+        "price": 593888,
+        "psf": 600,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1859,6 +2429,18 @@
       "4room": 57,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 659,
+        "sales": 3
+      },
+      "4room": {
+        "price": 620000,
+        "psf": 604,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1884,6 +2466,18 @@
     "sold_units_by_type": {
       "3room": 101,
       "4room": 57
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 604,
+        "sales": 5
+      },
+      "4room": {
+        "price": 680000,
+        "psf": 672,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1921,6 +2515,7 @@
       "1room": 182,
       "2room": 65
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1954,6 +2549,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 574,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1991,6 +2593,18 @@
       "4room": 57,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 666,
+        "sales": 1
+      },
+      "4room": {
+        "price": 595000,
+        "psf": 582,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2024,6 +2638,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 643,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2060,6 +2681,18 @@
       "3room": 77,
       "4room": 57
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 527500,
+        "psf": 731,
+        "sales": 2
+      },
+      "4room": {
+        "price": 646000,
+        "psf": 625,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2094,6 +2727,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 664,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2127,6 +2767,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 607500,
+        "psf": 620,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2164,6 +2811,18 @@
       "4room": 57,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 461944,
+        "psf": 624,
+        "sales": 4
+      },
+      "4room": {
+        "price": 678000,
+        "psf": 636,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2197,6 +2856,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 763888,
+        "psf": 681,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2232,6 +2898,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 658,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2265,6 +2938,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "exec": 90
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1155000,
+        "psf": 761,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2300,6 +2980,13 @@
     "sold_units_by_type": {
       "4room": 100
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 786000,
+        "psf": 730,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2333,6 +3020,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 629000,
+        "psf": 668,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -2368,6 +3062,13 @@
     "sold_units_by_type": {
       "exec": 90
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1176944,
+        "psf": 778,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2401,6 +3102,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 729000,
+        "psf": 706,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -2436,6 +3144,13 @@
     "sold_units_by_type": {
       "4room": 100
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 709,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2470,6 +3185,7 @@
     "sold_units_by_type": {
       "exec": 90
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2506,6 +3222,13 @@
       "4room": 41,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 484000,
+        "psf": 703,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2539,6 +3262,13 @@
     "total_dwelling_units": 100,
     "sold_units_by_type": {
       "4room": 100
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660444,
+        "psf": 730,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2574,6 +3304,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 652500,
+        "psf": 722,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2607,6 +3344,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 845000,
+        "psf": 752,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2643,6 +3387,18 @@
       "3room": 76,
       "4room": 48
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 530000,
+        "psf": 769,
+        "sales": 1
+      },
+      "4room": {
+        "price": 590000,
+        "psf": 653,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2677,6 +3433,18 @@
     "sold_units_by_type": {
       "4room": 58,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 774,
+        "sales": 4
+      },
+      "5room": {
+        "price": 929888,
+        "psf": 714,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2713,6 +3481,13 @@
       "3room": 48,
       "4room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 745000,
+        "psf": 778,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2748,6 +3523,7 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2782,6 +3558,18 @@
     "sold_units_by_type": {
       "3room": 48,
       "4room": 48
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 525000,
+        "psf": 762,
+        "sales": 1
+      },
+      "4room": {
+        "price": 753888,
+        "psf": 787,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2818,6 +3606,18 @@
       "4room": 66,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 738000,
+        "psf": 816,
+        "sales": 1
+      },
+      "5room": {
+        "price": 935000,
+        "psf": 718,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2852,6 +3652,13 @@
     "sold_units_by_type": {
       "3room": 38
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 505000,
+        "psf": 733,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2885,6 +3692,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "3room": 56
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 492000,
+        "psf": 714,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2921,6 +3735,18 @@
       "4room": 56,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 853000,
+        "psf": 800,
+        "sales": 3
+      },
+      "5room": {
+        "price": 985000,
+        "psf": 796,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -2955,6 +3781,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 56
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 723,
+        "sales": 1
+      },
+      "5room": {
+        "price": 990000,
+        "psf": 800,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2991,6 +3829,18 @@
       "4room": 50,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 787500,
+        "psf": 735,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1000000,
+        "psf": 808,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -3025,6 +3875,18 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 827778,
+        "psf": 777,
+        "sales": 4
+      },
+      "5room": {
+        "price": 984444,
+        "psf": 795,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3063,6 +3925,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 503000,
+        "psf": 719,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -3097,6 +3966,13 @@
     "sold_units_by_type": {
       "3room": 46,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 538000,
+        "psf": 781,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3133,6 +4009,18 @@
       "3room": 67,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 525000,
+        "psf": 750,
+        "sales": 3
+      },
+      "4room": {
+        "price": 705000,
+        "psf": 780,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -3167,6 +4055,13 @@
     "sold_units_by_type": {
       "3room": 113,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475444,
+        "psf": 638,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3203,6 +4098,18 @@
       "3room": 8,
       "4room": 12
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 638,
+        "sales": 2
+      },
+      "4room": {
+        "price": 660000,
+        "psf": 649,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3238,6 +4145,13 @@
       "3room": 130,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 705,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3272,6 +4186,13 @@
     "sold_units_by_type": {
       "3room": 126,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 490944,
+        "psf": 669,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3309,6 +4230,7 @@
       "4room": 9,
       "5room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3343,6 +4265,13 @@
     "sold_units_by_type": {
       "3room": 128,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 469888,
+        "psf": 680,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3379,6 +4308,13 @@
       "3room": 128,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 735,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3412,6 +4348,13 @@
     "total_dwelling_units": 180,
     "sold_units_by_type": {
       "4room": 180
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 645000,
+        "psf": 656,
+        "sales": 13
+      }
     },
     "nearest_stations": [
       {
@@ -3447,6 +4390,13 @@
     "sold_units_by_type": {
       "4room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 669,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3480,6 +4430,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "4room": 80
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 656500,
+        "psf": 644,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3516,6 +4473,13 @@
       "4room": 12,
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 800000,
+        "psf": 614,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3550,6 +4514,13 @@
     "sold_units_by_type": {
       "3room": 16,
       "4room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 490000,
+        "psf": 679,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3586,6 +4557,13 @@
       "4room": 12,
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 790000,
+        "psf": 607,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3620,6 +4598,18 @@
     "sold_units_by_type": {
       "3room": 8,
       "4room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 659,
+        "sales": 1
+      },
+      "4room": {
+        "price": 680000,
+        "psf": 679,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3656,6 +4646,13 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 520000,
+        "psf": 721,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3689,6 +4686,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 689444,
+        "psf": 696,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3724,6 +4728,13 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1236000,
+        "psf": 736,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3757,6 +4768,13 @@
     "total_dwelling_units": 81,
     "sold_units_by_type": {
       "exec": 81
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1170000,
+        "psf": 720,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3792,6 +4810,13 @@
     "sold_units_by_type": {
       "exec": 81
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1200000,
+        "psf": 748,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3825,6 +4850,13 @@
     "total_dwelling_units": 70,
     "sold_units_by_type": {
       "exec": 70
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1198000,
+        "psf": 756,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3860,6 +4892,13 @@
     "sold_units_by_type": {
       "exec": 90
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1190000,
+        "psf": 757,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -3893,6 +4932,13 @@
     "total_dwelling_units": 70,
     "sold_units_by_type": {
       "exec": 70
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1231000,
+        "psf": 783,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3929,6 +4975,13 @@
       "3room": 68,
       "4room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 708000,
+        "psf": 739,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -3963,6 +5016,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 760500,
+        "psf": 715,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -3996,6 +5056,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 836000,
+        "psf": 747,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4032,6 +5099,13 @@
       "3room": 13,
       "4room": 10
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 447500,
+        "psf": 650,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4066,6 +5140,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 732500,
+        "psf": 701,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4099,6 +5180,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 727,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4135,6 +5223,18 @@
       "4room": 94,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 646500,
+        "psf": 715,
+        "sales": 2
+      },
+      "5room": {
+        "price": 810000,
+        "psf": 617,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "lorong-chuan",
@@ -4168,6 +5268,13 @@
     "total_dwelling_units": 134,
     "sold_units_by_type": {
       "4room": 134
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 675,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4204,6 +5311,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 686400,
+        "psf": 759,
+        "sales": 2
+      },
+      "5room": {
+        "price": 950000,
+        "psf": 723,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4237,6 +5356,13 @@
     "total_dwelling_units": 138,
     "sold_units_by_type": {
       "4room": 138
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 689000,
+        "psf": 717,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -4273,6 +5399,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 691444,
+        "psf": 765,
+        "sales": 4
+      },
+      "5room": {
+        "price": 936000,
+        "psf": 713,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4308,6 +5446,13 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 719000,
+        "psf": 795,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4341,6 +5486,13 @@
     "total_dwelling_units": 138,
     "sold_units_by_type": {
       "4room": 138
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 664000,
+        "psf": 734,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4377,6 +5529,13 @@
       "3room": 128,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 611,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4411,6 +5570,13 @@
     "sold_units_by_type": {
       "4room": 96,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 845694,
+        "psf": 735,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -4456,6 +5622,18 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 775000,
+        "psf": 686,
+        "sales": 1
+      },
+      "5room": {
+        "price": 952000,
+        "psf": 719,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4499,6 +5677,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 855000,
+        "psf": 728,
+        "sales": 2
+      },
+      "5room": {
+        "price": 980000,
+        "psf": 752,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4544,6 +5734,7 @@
       "4room": 40,
       "5room": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4588,6 +5779,13 @@
       "4room": 40,
       "5room": 20
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 990000,
+        "psf": 748,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4631,6 +5829,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4674,6 +5873,13 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 12
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 895000,
+        "psf": 771,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -4719,6 +5925,18 @@
       "4room": 48,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 805000,
+        "psf": 712,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1090000,
+        "psf": 837,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4762,6 +5980,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 950000,
+        "psf": 781,
+        "sales": 1
+      },
+      "5room": {
+        "price": 989444,
+        "psf": 760,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4807,6 +6037,13 @@
       "4room": 48,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 868000,
+        "psf": 867,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4851,6 +6088,18 @@
       "4room": 84,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 845000,
+        "psf": 741,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1018000,
+        "psf": 782,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4885,6 +6134,13 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 20
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 915000,
+        "psf": 703,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4930,6 +6186,7 @@
       "4room": 60,
       "5room": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -4964,6 +6221,13 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 957500,
+        "psf": 805,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5000,6 +6264,13 @@
       "4room": 40,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 835000,
+        "psf": 825,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5035,6 +6306,13 @@
       "4room": 40,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 868000,
+        "psf": 768,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5069,6 +6347,13 @@
     "sold_units_by_type": {
       "exec": 54
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1330000,
+        "psf": 829,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5102,6 +6387,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "exec": 54
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1099000,
+        "psf": 699,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5138,6 +6430,13 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 822000,
+        "psf": 727,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5172,6 +6471,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 856388,
+        "psf": 758,
+        "sales": 4
+      },
+      "5room": {
+        "price": 980000,
+        "psf": 752,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5208,6 +6519,18 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 827500,
+        "psf": 732,
+        "sales": 2
+      },
+      "5room": {
+        "price": 818000,
+        "psf": 628,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5243,6 +6566,18 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 950000,
+        "psf": 781,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1015000,
+        "psf": 779,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5277,6 +6612,7 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5310,6 +6646,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1185000,
+        "psf": 750,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5346,6 +6689,18 @@
       "4room": 84,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 847500,
+        "psf": 744,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1039000,
+        "psf": 748,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5381,6 +6736,18 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 937500,
+        "psf": 837,
+        "sales": 2
+      },
+      "5room": {
+        "price": 990000,
+        "psf": 760,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5415,6 +6782,13 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 850444,
+        "psf": 731,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5460,6 +6834,13 @@
       "3room": 124,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 412000,
+        "psf": 598,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -5494,6 +6875,13 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 760000,
+        "psf": 567,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5518,6 +6906,13 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 779444,
+        "psf": 584,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5541,6 +6936,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 795500,
+        "psf": 594,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5567,6 +6969,7 @@
       "4room": 4,
       "5room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5590,6 +6993,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 740000,
+        "psf": 554,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5615,6 +7025,13 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 819000,
+        "psf": 614,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5638,6 +7055,13 @@
     "total_dwelling_units": 70,
     "sold_units_by_type": {
       "exec": 70
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1130000,
+        "psf": 705,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5663,6 +7087,13 @@
     "sold_units_by_type": {
       "exec": 70
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1130000,
+        "psf": 719,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5686,6 +7117,13 @@
     "total_dwelling_units": 70,
     "sold_units_by_type": {
       "exec": 70
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 970000,
+        "psf": 617,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5712,6 +7150,13 @@
       "4room": 40,
       "5room": 40
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 846944,
+        "psf": 653,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5736,6 +7181,18 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 567,
+        "sales": 1
+      },
+      "5room": {
+        "price": 809000,
+        "psf": 621,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5762,6 +7219,13 @@
       "4room": 66,
       "5room": 21
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 623000,
+        "psf": 573,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5786,6 +7250,13 @@
     "sold_units_by_type": {
       "4room": 58,
       "5room": 36
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 811500,
+        "psf": 624,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5812,6 +7283,18 @@
       "4room": 40,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 656500,
+        "psf": 610,
+        "sales": 2
+      },
+      "5room": {
+        "price": 820000,
+        "psf": 630,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5836,6 +7319,13 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 40
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 853000,
+        "psf": 655,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5862,6 +7352,13 @@
       "4room": 64,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 669000,
+        "psf": 603,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5887,6 +7384,7 @@
       "4room": 14,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5911,6 +7409,7 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5935,6 +7434,13 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 663000,
+        "psf": 592,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5961,6 +7467,18 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 590,
+        "sales": 1
+      },
+      "5room": {
+        "price": 788000,
+        "psf": 600,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5985,6 +7503,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1168168,
+        "psf": 738,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6008,6 +7533,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1060000,
+        "psf": 669,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6034,6 +7566,7 @@
       "4room": 55,
       "5room": 22
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6058,6 +7591,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 715000,
+        "psf": 645,
+        "sales": 1
+      },
+      "5room": {
+        "price": 790000,
+        "psf": 602,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6084,6 +7629,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 661500,
+        "psf": 591,
+        "sales": 2
+      },
+      "5room": {
+        "price": 830000,
+        "psf": 632,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6109,6 +7666,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 590,
+        "sales": 2
+      },
+      "5room": {
+        "price": 818000,
+        "psf": 623,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6132,6 +7701,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1044444,
+        "psf": 653,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6157,6 +7733,13 @@
     "sold_units_by_type": {
       "exec": 84
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1101500,
+        "psf": 694,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6180,6 +7763,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1135000,
+        "psf": 722,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6206,6 +7796,13 @@
       "4room": 36,
       "5room": 5
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 659000,
+        "psf": 572,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6230,6 +7827,13 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 663000,
+        "psf": 560,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6256,6 +7860,13 @@
       "4room": 55,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 621000,
+        "psf": 560,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6280,6 +7891,13 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 16
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 642888,
+        "psf": 580,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6306,6 +7924,18 @@
       "4room": 64,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 550,
+        "sales": 5
+      },
+      "5room": {
+        "price": 750000,
+        "psf": 571,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fernvale",
@@ -6330,6 +7960,13 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 554,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6356,6 +7993,13 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 572,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6379,6 +8023,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "exec": 80
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1016944,
+        "psf": 632,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6405,6 +8056,18 @@
       "4room": 48,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 599444,
+        "psf": 535,
+        "sales": 2
+      },
+      "5room": {
+        "price": 725000,
+        "psf": 543,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6430,6 +8093,13 @@
       "4room": 63,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 584500,
+        "psf": 527,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6453,6 +8123,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "exec": 88
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1059000,
+        "psf": 669,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6479,6 +8156,18 @@
       "4room": 64,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 624000,
+        "psf": 563,
+        "sales": 2
+      },
+      "5room": {
+        "price": 788000,
+        "psf": 600,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fernvale",
@@ -6502,6 +8191,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "exec": 88
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 992888,
+        "psf": 627,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6528,6 +8224,18 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 628888,
+        "psf": 562,
+        "sales": 3
+      },
+      "5room": {
+        "price": 834000,
+        "psf": 635,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "fernvale",
@@ -6553,6 +8261,18 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 595500,
+        "psf": 532,
+        "sales": 2
+      },
+      "5room": {
+        "price": 808500,
+        "psf": 616,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "fernvale",
@@ -6576,6 +8296,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "exec": 110
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1040000,
+        "psf": 648,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6601,6 +8328,13 @@
     "sold_units_by_type": {
       "exec": 70
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1037500,
+        "psf": 691,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "fernvale",
@@ -6624,6 +8358,13 @@
     "total_dwelling_units": 63,
     "sold_units_by_type": {
       "exec": 63
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000000,
+        "psf": 664,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6650,6 +8391,13 @@
       "4room": 87,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 616000,
+        "psf": 572,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "fernvale",
@@ -6674,6 +8422,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 626500,
+        "psf": 582,
+        "sales": 4
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 596,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6700,6 +8460,18 @@
       "4room": 60,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 658000,
+        "psf": 611,
+        "sales": 3
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 546,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fernvale",
@@ -6724,6 +8496,18 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 638000,
+        "psf": 593,
+        "sales": 5
+      },
+      "5room": {
+        "price": 800000,
+        "psf": 619,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6750,6 +8534,18 @@
       "4room": 30,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 638000,
+        "psf": 593,
+        "sales": 1
+      },
+      "5room": {
+        "price": 838000,
+        "psf": 654,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6774,6 +8570,18 @@
     "sold_units_by_type": {
       "4room": 33,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 638888,
+        "psf": 594,
+        "sales": 1
+      },
+      "5room": {
+        "price": 825000,
+        "psf": 644,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6800,6 +8608,13 @@
       "4room": 48,
       "5room": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 770000,
+        "psf": 591,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6824,6 +8639,13 @@
     "sold_units_by_type": {
       "4room": 30,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 652944,
+        "psf": 607,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6850,6 +8672,13 @@
       "4room": 40,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 623000,
+        "psf": 573,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6875,6 +8704,13 @@
       "4room": 40,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 643000,
+        "psf": 597,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -6898,6 +8734,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 621500,
+        "psf": 589,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6932,6 +8775,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 653888,
+        "psf": 620,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6969,6 +8819,13 @@
     },
     "rental_units_by_type": {
       "2room": 77
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 290000,
+        "psf": 612,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {

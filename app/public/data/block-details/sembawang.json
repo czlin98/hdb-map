@@ -12,6 +12,18 @@
       "4room": 84,
       "5room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 619,
+        "sales": 25
+      },
+      "5room": {
+        "price": 795000,
+        "psf": 637,
+        "sales": 19
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -38,6 +50,23 @@
       "3room": 30,
       "4room": 60
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 370000,
+        "psf": 741,
+        "sales": 14
+      },
+      "3room": {
+        "price": 521000,
+        "psf": 701,
+        "sales": 7
+      },
+      "4room": {
+        "price": 640000,
+        "psf": 639,
+        "sales": 23
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -63,6 +92,18 @@
       "4room": 94,
       "5room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 647944,
+        "psf": 647,
+        "sales": 38
+      },
+      "5room": {
+        "price": 791000,
+        "psf": 637,
+        "sales": 31
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -87,6 +128,18 @@
     "sold_units_by_type": {
       "2room": 180,
       "3room": 30
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 370000,
+        "psf": 791,
+        "sales": 21
+      },
+      "3room": {
+        "price": 515000,
+        "psf": 693,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -114,6 +167,23 @@
       "3room": 28,
       "4room": 56
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 359000,
+        "psf": 791,
+        "sales": 19
+      },
+      "3room": {
+        "price": 518000,
+        "psf": 697,
+        "sales": 5
+      },
+      "4room": {
+        "price": 625000,
+        "psf": 624,
+        "sales": 21
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -140,6 +210,23 @@
       "3room": 28,
       "4room": 56
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 365000,
+        "psf": 807,
+        "sales": 14
+      },
+      "3room": {
+        "price": 513000,
+        "psf": 691,
+        "sales": 8
+      },
+      "4room": {
+        "price": 640000,
+        "psf": 639,
+        "sales": 21
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -164,6 +251,18 @@
     "sold_units_by_type": {
       "3room": 42,
       "4room": 98
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 511500,
+        "psf": 709,
+        "sales": 6
+      },
+      "4room": {
+        "price": 625000,
+        "psf": 624,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -191,6 +290,23 @@
       "3room": 28,
       "4room": 70
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 385000,
+        "psf": 761,
+        "sales": 1
+      },
+      "3room": {
+        "price": 507000,
+        "psf": 693,
+        "sales": 1
+      },
+      "4room": {
+        "price": 640000,
+        "psf": 639,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -215,6 +331,18 @@
     "sold_units_by_type": {
       "3room": 42,
       "4room": 95
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 504000,
+        "psf": 699,
+        "sales": 4
+      },
+      "4room": {
+        "price": 610000,
+        "psf": 609,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -242,6 +370,18 @@
       "3room": 27,
       "4room": 70
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 380000,
+        "psf": 751,
+        "sales": 5
+      },
+      "4room": {
+        "price": 645000,
+        "psf": 644,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -268,6 +408,7 @@
       "1room": 140,
       "2room": 112
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -294,6 +435,7 @@
       "1room": 140,
       "2room": 112
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -318,6 +460,18 @@
     "sold_units_by_type": {
       "3room": 41,
       "4room": 98
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 520000,
+        "psf": 721,
+        "sales": 9
+      },
+      "4room": {
+        "price": 625888,
+        "psf": 625,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -344,6 +498,18 @@
       "3room": 42,
       "4room": 98
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 548000,
+        "psf": 760,
+        "sales": 3
+      },
+      "4room": {
+        "price": 655000,
+        "psf": 654,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -368,6 +534,18 @@
     "sold_units_by_type": {
       "3room": 41,
       "4room": 98
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 515000,
+        "psf": 714,
+        "sales": 7
+      },
+      "4room": {
+        "price": 615000,
+        "psf": 614,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -394,6 +572,18 @@
       "4room": 38,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 655000,
+        "psf": 654,
+        "sales": 7
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 633,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -418,6 +608,18 @@
     "sold_units_by_type": {
       "4room": 65,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 642500,
+        "psf": 642,
+        "sales": 6
+      },
+      "5room": {
+        "price": 785000,
+        "psf": 645,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -444,6 +646,18 @@
       "4room": 60,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 662000,
+        "psf": 661,
+        "sales": 9
+      },
+      "5room": {
+        "price": 755444,
+        "psf": 621,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -468,6 +682,18 @@
     "sold_units_by_type": {
       "3room": 24,
       "4room": 48
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 540000,
+        "psf": 727,
+        "sales": 4
+      },
+      "4room": {
+        "price": 644000,
+        "psf": 636,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -495,6 +721,23 @@
       "4room": 24,
       "5room": 36
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 520000,
+        "psf": 700,
+        "sales": 1
+      },
+      "4room": {
+        "price": 667500,
+        "psf": 660,
+        "sales": 4
+      },
+      "5room": {
+        "price": 850000,
+        "psf": 693,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -520,6 +763,18 @@
       "3room": 24,
       "4room": 23,
       "5room": 36
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 570000,
+        "psf": 767,
+        "sales": 3
+      },
+      "5room": {
+        "price": 836000,
+        "psf": 681,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -556,6 +811,23 @@
       "4room": 36,
       "5room": 24
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 538000,
+        "psf": 724,
+        "sales": 1
+      },
+      "4room": {
+        "price": 654000,
+        "psf": 646,
+        "sales": 2
+      },
+      "5room": {
+        "price": 812500,
+        "psf": 662,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -581,6 +853,23 @@
       "2room": 70,
       "3room": 30,
       "4room": 40
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 385000,
+        "psf": 781,
+        "sales": 4
+      },
+      "3room": {
+        "price": 560000,
+        "psf": 765,
+        "sales": 5
+      },
+      "4room": {
+        "price": 673000,
+        "psf": 672,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -608,6 +897,18 @@
       "3room": 30,
       "4room": 40
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 372500,
+        "psf": 822,
+        "sales": 2
+      },
+      "4room": {
+        "price": 720000,
+        "psf": 719,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -633,6 +934,18 @@
       "3room": 40,
       "4room": 60
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 545000,
+        "psf": 745,
+        "sales": 4
+      },
+      "4room": {
+        "price": 713500,
+        "psf": 713,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -657,6 +970,18 @@
     "sold_units_by_type": {
       "3room": 40,
       "4room": 60
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 537500,
+        "psf": 734,
+        "sales": 6
+      },
+      "4room": {
+        "price": 692500,
+        "psf": 692,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -684,6 +1009,23 @@
       "3room": 20,
       "4room": 36
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 432000,
+        "psf": 854,
+        "sales": 3
+      },
+      "3room": {
+        "price": 592000,
+        "psf": 809,
+        "sales": 1
+      },
+      "4room": {
+        "price": 782944,
+        "psf": 774,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -709,6 +1051,23 @@
       "2room": 50,
       "3room": 40,
       "4room": 20
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 385000,
+        "psf": 891,
+        "sales": 6
+      },
+      "3room": {
+        "price": 560000,
+        "psf": 765,
+        "sales": 6
+      },
+      "4room": {
+        "price": 778500,
+        "psf": 786,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -736,6 +1095,23 @@
       "3room": 20,
       "4room": 28
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 423000,
+        "psf": 836,
+        "sales": 6
+      },
+      "3room": {
+        "price": 554444,
+        "psf": 757,
+        "sales": 6
+      },
+      "4room": {
+        "price": 730000,
+        "psf": 737,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -761,6 +1137,18 @@
       "2room": 43,
       "3room": 16,
       "4room": 17
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 387500,
+        "psf": 766,
+        "sales": 2
+      },
+      "4room": {
+        "price": 758000,
+        "psf": 765,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -788,6 +1176,18 @@
       "3room": 20,
       "4room": 50
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 540000,
+        "psf": 738,
+        "sales": 3
+      },
+      "4room": {
+        "price": 782500,
+        "psf": 790,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -812,6 +1212,18 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 690000,
+        "psf": 689,
+        "sales": 11
+      },
+      "5room": {
+        "price": 813000,
+        "psf": 668,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -838,6 +1250,18 @@
       "4room": 72,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 702888,
+        "psf": 702,
+        "sales": 5
+      },
+      "5room": {
+        "price": 820000,
+        "psf": 674,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -862,6 +1286,18 @@
     "sold_units_by_type": {
       "4room": 78,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 706000,
+        "psf": 705,
+        "sales": 9
+      },
+      "5room": {
+        "price": 800000,
+        "psf": 658,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -888,6 +1324,18 @@
       "4room": 78,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 688000,
+        "psf": 687,
+        "sales": 5
+      },
+      "5room": {
+        "price": 790000,
+        "psf": 649,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -912,6 +1360,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 70
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 634,
+        "sales": 5
+      },
+      "5room": {
+        "price": 805000,
+        "psf": 662,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -938,6 +1398,18 @@
       "4room": 39,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 659,
+        "sales": 3
+      },
+      "5room": {
+        "price": 795000,
+        "psf": 654,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -962,6 +1434,18 @@
     "sold_units_by_type": {
       "4room": 65,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 629,
+        "sales": 8
+      },
+      "5room": {
+        "price": 775694,
+        "psf": 638,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -988,6 +1472,18 @@
       "4room": 38,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 664888,
+        "psf": 664,
+        "sales": 2
+      },
+      "5room": {
+        "price": 775000,
+        "psf": 637,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1012,6 +1508,18 @@
     "sold_units_by_type": {
       "4room": 25,
       "5room": 49
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 668000,
+        "psf": 667,
+        "sales": 1
+      },
+      "5room": {
+        "price": 750000,
+        "psf": 617,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1038,6 +1546,13 @@
       "4room": 65,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 679000,
+        "psf": 678,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1062,6 +1577,18 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 70
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 695000,
+        "psf": 679,
+        "sales": 25
+      },
+      "5room": {
+        "price": 815000,
+        "psf": 658,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -1088,6 +1615,18 @@
       "4room": 70,
       "5room": 70
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 684444,
+        "psf": 677,
+        "sales": 16
+      },
+      "5room": {
+        "price": 838800,
+        "psf": 685,
+        "sales": 15
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1112,6 +1651,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 98
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 688,
+        "sales": 9
+      },
+      "5room": {
+        "price": 825000,
+        "psf": 671,
+        "sales": 25
+      }
     },
     "nearest_stations": [
       {
@@ -1138,6 +1689,18 @@
       "4room": 122,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 683000,
+        "psf": 679,
+        "sales": 29
+      },
+      "5room": {
+        "price": 826500,
+        "psf": 662,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1162,6 +1725,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 684250,
+        "psf": 684,
+        "sales": 2
+      },
+      "5room": {
+        "price": 790000,
+        "psf": 649,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1189,6 +1764,23 @@
       "3room": 96,
       "4room": 48
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 385000,
+        "psf": 789,
+        "sales": 3
+      },
+      "3room": {
+        "price": 515000,
+        "psf": 704,
+        "sales": 13
+      },
+      "4room": {
+        "price": 658000,
+        "psf": 657,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1214,6 +1806,18 @@
       "4room": 48,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 604,
+        "sales": 3
+      },
+      "5room": {
+        "price": 800444,
+        "psf": 658,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1238,6 +1842,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 693000,
+        "psf": 692,
+        "sales": 6
+      },
+      "5room": {
+        "price": 785000,
+        "psf": 645,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1265,6 +1881,23 @@
       "3room": 96,
       "4room": 48
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 350000,
+        "psf": 831,
+        "sales": 3
+      },
+      "3room": {
+        "price": 525000,
+        "psf": 717,
+        "sales": 8
+      },
+      "4room": {
+        "price": 665000,
+        "psf": 664,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1289,6 +1922,18 @@
     "sold_units_by_type": {
       "4room": 34,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 690000,
+        "psf": 689,
+        "sales": 1
+      },
+      "5room": {
+        "price": 825000,
+        "psf": 678,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1316,6 +1961,23 @@
       "3room": 36,
       "4room": 48
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 392500,
+        "psf": 821,
+        "sales": 8
+      },
+      "3room": {
+        "price": 542500,
+        "psf": 741,
+        "sales": 4
+      },
+      "4room": {
+        "price": 741444,
+        "psf": 741,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1341,6 +2003,23 @@
       "2room": 96,
       "3room": 36,
       "4room": 48
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 406500,
+        "psf": 820,
+        "sales": 6
+      },
+      "3room": {
+        "price": 578088,
+        "psf": 790,
+        "sales": 1
+      },
+      "4room": {
+        "price": 680000,
+        "psf": 679,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1368,6 +2047,23 @@
       "3room": 22,
       "4room": 40
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 395000,
+        "psf": 966,
+        "sales": 4
+      },
+      "3room": {
+        "price": 597500,
+        "psf": 816,
+        "sales": 4
+      },
+      "4room": {
+        "price": 783500,
+        "psf": 791,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1393,6 +2089,23 @@
       "2room": 40,
       "3room": 10,
       "4room": 30
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 423788,
+        "psf": 838,
+        "sales": 2
+      },
+      "3room": {
+        "price": 550000,
+        "psf": 751,
+        "sales": 1
+      },
+      "4room": {
+        "price": 788000,
+        "psf": 796,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1420,6 +2133,23 @@
       "3room": 39,
       "4room": 30
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 411500,
+        "psf": 813,
+        "sales": 2
+      },
+      "3room": {
+        "price": 590000,
+        "psf": 806,
+        "sales": 7
+      },
+      "4room": {
+        "price": 820000,
+        "psf": 828,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1445,6 +2175,23 @@
       "2room": 44,
       "3room": 36,
       "4room": 44
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 410000,
+        "psf": 812,
+        "sales": 3
+      },
+      "3room": {
+        "price": 590000,
+        "psf": 806,
+        "sales": 5
+      },
+      "4room": {
+        "price": 805000,
+        "psf": 813,
+        "sales": 16
+      }
     },
     "nearest_stations": [
       {
@@ -1472,6 +2219,23 @@
       "3room": 22,
       "4room": 44
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 415000,
+        "psf": 820,
+        "sales": 9
+      },
+      "3room": {
+        "price": 583000,
+        "psf": 797,
+        "sales": 4
+      },
+      "4room": {
+        "price": 815000,
+        "psf": 810,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1498,6 +2262,23 @@
       "3room": 10,
       "4room": 44
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 380000,
+        "psf": 830,
+        "sales": 5
+      },
+      "3room": {
+        "price": 604000,
+        "psf": 825,
+        "sales": 4
+      },
+      "4room": {
+        "price": 812000,
+        "psf": 807,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -1522,6 +2303,18 @@
     "sold_units_by_type": {
       "4room": 47,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 577500,
+        "psf": 531,
+        "sales": 2
+      },
+      "5room": {
+        "price": 650000,
+        "psf": 503,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1555,6 +2348,13 @@
     "total_dwelling_units": 85,
     "sold_units_by_type": {
       "4room": 85
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 536,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1591,6 +2391,18 @@
       "5room": 27,
       "exec": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 557500,
+        "psf": 518,
+        "sales": 2
+      },
+      "exec": {
+        "price": 856000,
+        "psf": 566,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -1626,6 +2438,23 @@
       "5room": 29,
       "exec": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 530,
+        "sales": 3
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 499,
+        "sales": 1
+      },
+      "exec": {
+        "price": 849444,
+        "psf": 560,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -1659,6 +2488,18 @@
     "sold_units_by_type": {
       "5room": 30,
       "exec": 45
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 675000,
+        "psf": 518,
+        "sales": 2
+      },
+      "exec": {
+        "price": 940000,
+        "psf": 619,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1694,6 +2535,13 @@
       "4room": 69,
       "5room": 48
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 680000,
+        "psf": 526,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -1727,6 +2575,13 @@
     "sold_units_by_type": {
       "5room": 30,
       "exec": 45
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 800000,
+        "psf": 527,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1763,6 +2618,23 @@
       "5room": 29,
       "exec": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 574444,
+        "psf": 534,
+        "sales": 4
+      },
+      "5room": {
+        "price": 649000,
+        "psf": 497,
+        "sales": 2
+      },
+      "exec": {
+        "price": 940000,
+        "psf": 619,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -1798,6 +2670,7 @@
       "5room": 27,
       "exec": 45
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -1830,6 +2703,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 900000,
+        "psf": 591,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1865,6 +2745,18 @@
       "4room": 47,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 583000,
+        "psf": 539,
+        "sales": 2
+      },
+      "5room": {
+        "price": 670000,
+        "psf": 519,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -1898,6 +2790,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 75
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 578888,
+        "psf": 532,
+        "sales": 1
+      },
+      "5room": {
+        "price": 661800,
+        "psf": 512,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1933,6 +2837,18 @@
       "4room": 30,
       "5room": 75
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 506,
+        "sales": 1
+      },
+      "5room": {
+        "price": 635000,
+        "psf": 492,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -1965,6 +2881,13 @@
     "total_dwelling_units": 108,
     "sold_units_by_type": {
       "4room": 108
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 537500,
+        "psf": 537,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2000,6 +2923,18 @@
       "4room": 60,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590500,
+        "psf": 546,
+        "sales": 2
+      },
+      "5room": {
+        "price": 676000,
+        "psf": 519,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2024,6 +2959,18 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 75
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 548,
+        "sales": 1
+      },
+      "5room": {
+        "price": 681444,
+        "psf": 521,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -2059,6 +3006,18 @@
       "4room": 75,
       "5room": 75
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 534,
+        "sales": 3
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 537,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2083,6 +3042,18 @@
     "sold_units_by_type": {
       "4room": 93,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 529,
+        "sales": 1
+      },
+      "5room": {
+        "price": 670000,
+        "psf": 510,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2109,6 +3080,18 @@
       "4room": 58,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 519,
+        "sales": 1
+      },
+      "5room": {
+        "price": 715000,
+        "psf": 558,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2133,6 +3116,18 @@
     "sold_units_by_type": {
       "4room": 58,
       "5room": 21
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 569400,
+        "psf": 526,
+        "sales": 2
+      },
+      "5room": {
+        "price": 698000,
+        "psf": 545,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2159,6 +3154,13 @@
       "4room": 28,
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 676000,
+        "psf": 511,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2183,6 +3185,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 69
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 551900,
+        "psf": 510,
+        "sales": 4
+      },
+      "5room": {
+        "price": 690000,
+        "psf": 530,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2209,6 +3223,18 @@
       "4room": 28,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 578000,
+        "psf": 537,
+        "sales": 1
+      },
+      "5room": {
+        "price": 674000,
+        "psf": 518,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2233,6 +3259,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 69
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 566500,
+        "psf": 521,
+        "sales": 2
+      },
+      "5room": {
+        "price": 654000,
+        "psf": 500,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2259,6 +3297,18 @@
       "4room": 42,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 483,
+        "sales": 1
+      },
+      "5room": {
+        "price": 658000,
+        "psf": 505,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2283,6 +3333,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538950,
+        "psf": 496,
+        "sales": 2
+      },
+      "5room": {
+        "price": 685000,
+        "psf": 526,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2309,6 +3371,18 @@
       "4room": 59,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 520,
+        "sales": 2
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 507,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2333,6 +3407,13 @@
     "sold_units_by_type": {
       "4room": 59,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 515,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2360,6 +3441,23 @@
       "5room": 31,
       "exec": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 515,
+        "sales": 2
+      },
+      "5room": {
+        "price": 690000,
+        "psf": 557,
+        "sales": 3
+      },
+      "exec": {
+        "price": 770000,
+        "psf": 530,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2385,6 +3483,13 @@
       "4room": 75,
       "5room": 75
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 660000,
+        "psf": 515,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2409,6 +3514,18 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 75
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 557500,
+        "psf": 516,
+        "sales": 6
+      },
+      "5room": {
+        "price": 650000,
+        "psf": 499,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2436,6 +3553,23 @@
       "5room": 31,
       "exec": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 508000,
+        "psf": 472,
+        "sales": 1
+      },
+      "5room": {
+        "price": 667500,
+        "psf": 528,
+        "sales": 2
+      },
+      "exec": {
+        "price": 728000,
+        "psf": 487,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2462,6 +3596,23 @@
       "5room": 31,
       "exec": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 483,
+        "sales": 1
+      },
+      "5room": {
+        "price": 625000,
+        "psf": 494,
+        "sales": 2
+      },
+      "exec": {
+        "price": 801000,
+        "psf": 549,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2487,6 +3638,18 @@
       "4room": 114,
       "5room": 55
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 539000,
+        "psf": 501,
+        "sales": 3
+      },
+      "5room": {
+        "price": 665000,
+        "psf": 521,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2511,6 +3674,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 69
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 562000,
+        "psf": 522,
+        "sales": 1
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 526,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2538,6 +3713,18 @@
       "5room": 30,
       "exec": 45
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 630000,
+        "psf": 509,
+        "sales": 1
+      },
+      "exec": {
+        "price": 760000,
+        "psf": 515,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2563,6 +3750,18 @@
       "4room": 45,
       "5room": 30,
       "exec": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 490,
+        "sales": 2
+      },
+      "exec": {
+        "price": 780000,
+        "psf": 533,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2590,6 +3789,23 @@
       "5room": 30,
       "exec": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 492,
+        "sales": 1
+      },
+      "5room": {
+        "price": 650000,
+        "psf": 499,
+        "sales": 2
+      },
+      "exec": {
+        "price": 785000,
+        "psf": 540,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2615,6 +3831,18 @@
       "4room": 33,
       "5room": 57,
       "exec": 27
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 638000,
+        "psf": 533,
+        "sales": 4
+      },
+      "exec": {
+        "price": 706888,
+        "psf": 501,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2642,6 +3870,23 @@
       "5room": 57,
       "exec": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 548,
+        "sales": 1
+      },
+      "5room": {
+        "price": 665000,
+        "psf": 557,
+        "sales": 1
+      },
+      "exec": {
+        "price": 742500,
+        "psf": 527,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2666,6 +3911,18 @@
     "sold_units_by_type": {
       "4room": 47,
       "5room": 44
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 544000,
+        "psf": 535,
+        "sales": 2
+      },
+      "5room": {
+        "price": 615000,
+        "psf": 515,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2692,6 +3949,13 @@
       "4room": 47,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 564000,
+        "psf": 552,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2716,6 +3980,18 @@
     "sold_units_by_type": {
       "4room": 30,
       "exec": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 592500,
+        "psf": 579,
+        "sales": 2
+      },
+      "exec": {
+        "price": 767500,
+        "psf": 544,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2743,6 +4019,23 @@
       "5room": 57,
       "exec": 27
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 557,
+        "sales": 2
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 570,
+        "sales": 1
+      },
+      "exec": {
+        "price": 840000,
+        "psf": 596,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2769,6 +4062,23 @@
       "5room": 57,
       "exec": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 567,
+        "sales": 1
+      },
+      "5room": {
+        "price": 657500,
+        "psf": 553,
+        "sales": 6
+      },
+      "exec": {
+        "price": 780000,
+        "psf": 553,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2793,6 +4103,13 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 612000,
+        "psf": 611,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2819,6 +4136,18 @@
       "4room": 26,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 589,
+        "sales": 1
+      },
+      "5room": {
+        "price": 665000,
+        "psf": 547,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2843,6 +4172,18 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 604444,
+        "psf": 604,
+        "sales": 2
+      },
+      "5room": {
+        "price": 704444,
+        "psf": 587,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2869,6 +4210,18 @@
       "4room": 26,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 564,
+        "sales": 1
+      },
+      "5room": {
+        "price": 670000,
+        "psf": 566,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2893,6 +4246,13 @@
     "sold_units_by_type": {
       "4room": 27,
       "5room": 53
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 678000,
+        "psf": 573,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2919,6 +4279,13 @@
       "4room": 26,
       "5room": 52
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 692188,
+        "psf": 569,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2942,6 +4309,13 @@
     "total_dwelling_units": 78,
     "sold_units_by_type": {
       "exec": 78
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 760000,
+        "psf": 560,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2968,6 +4342,13 @@
       "4room": 27,
       "5room": 53
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 690000,
+        "psf": 567,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -2992,6 +4373,18 @@
     "sold_units_by_type": {
       "4room": 27,
       "5room": 53
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 529,
+        "sales": 1
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 559,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3018,6 +4411,18 @@
       "4room": 26,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 608000,
+        "psf": 621,
+        "sales": 1
+      },
+      "5room": {
+        "price": 641444,
+        "psf": 542,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3042,6 +4447,18 @@
     "sold_units_by_type": {
       "4room": 29,
       "5room": 57
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 519,
+        "sales": 1
+      },
+      "5room": {
+        "price": 656500,
+        "psf": 554,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3068,6 +4485,18 @@
       "4room": 29,
       "5room": 57
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 609,
+        "sales": 1
+      },
+      "5room": {
+        "price": 664000,
+        "psf": 553,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3092,6 +4521,13 @@
     "sold_units_by_type": {
       "4room": 28,
       "5room": 70
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 701500,
+        "psf": 585,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3118,6 +4554,13 @@
       "4room": 29,
       "5room": 57
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 679000,
+        "psf": 564,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3142,6 +4585,18 @@
     "sold_units_by_type": {
       "4room": 29,
       "5room": 57
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 609,
+        "sales": 1
+      },
+      "5room": {
+        "price": 634444,
+        "psf": 536,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3168,6 +4623,18 @@
       "4room": 28,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 544,
+        "sales": 2
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 570,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3191,6 +4658,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 780000,
+        "psf": 580,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3216,6 +4690,7 @@
     "sold_units_by_type": {
       "5room": 44
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3240,6 +4715,18 @@
     "sold_units_by_type": {
       "4room": 57,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 555,
+        "sales": 3
+      },
+      "5room": {
+        "price": 595000,
+        "psf": 498,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3267,6 +4754,18 @@
       "5room": 55,
       "exec": 26
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 580000,
+        "psf": 485,
+        "sales": 1
+      },
+      "exec": {
+        "price": 745000,
+        "psf": 528,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3292,6 +4791,23 @@
       "4room": 33,
       "5room": 56,
       "exec": 26
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 578000,
+        "psf": 565,
+        "sales": 3
+      },
+      "5room": {
+        "price": 669000,
+        "psf": 565,
+        "sales": 2
+      },
+      "exec": {
+        "price": 761500,
+        "psf": 540,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3319,6 +4835,18 @@
       "5room": 29,
       "exec": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 611000,
+        "psf": 604,
+        "sales": 1
+      },
+      "exec": {
+        "price": 740500,
+        "psf": 517,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3344,6 +4872,23 @@
       "4room": 32,
       "5room": 55,
       "exec": 26
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 585888,
+        "psf": 573,
+        "sales": 1
+      },
+      "5room": {
+        "price": 602888,
+        "psf": 505,
+        "sales": 3
+      },
+      "exec": {
+        "price": 770000,
+        "psf": 546,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3371,6 +4916,23 @@
       "5room": 56,
       "exec": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 548500,
+        "psf": 536,
+        "sales": 2
+      },
+      "5room": {
+        "price": 637500,
+        "psf": 536,
+        "sales": 4
+      },
+      "exec": {
+        "price": 788888,
+        "psf": 559,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3396,6 +4958,18 @@
       "4room": 32,
       "5room": 55,
       "exec": 26
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 524944,
+        "psf": 513,
+        "sales": 2
+      },
+      "5room": {
+        "price": 622500,
+        "psf": 523,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3423,6 +4997,18 @@
       "5room": 29,
       "exec": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 592000,
+        "psf": 579,
+        "sales": 3
+      },
+      "exec": {
+        "price": 760000,
+        "psf": 531,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3448,6 +5034,23 @@
       "4room": 32,
       "5room": 55,
       "exec": 26
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 533,
+        "sales": 3
+      },
+      "5room": {
+        "price": 625000,
+        "psf": 523,
+        "sales": 3
+      },
+      "exec": {
+        "price": 688000,
+        "psf": 488,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3475,6 +5078,23 @@
       "5room": 55,
       "exec": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 489,
+        "sales": 1
+      },
+      "5room": {
+        "price": 619000,
+        "psf": 522,
+        "sales": 6
+      },
+      "exec": {
+        "price": 735000,
+        "psf": 521,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3501,6 +5121,23 @@
       "5room": 56,
       "exec": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 547500,
+        "psf": 535,
+        "sales": 2
+      },
+      "5room": {
+        "price": 598500,
+        "psf": 501,
+        "sales": 4
+      },
+      "exec": {
+        "price": 758888,
+        "psf": 538,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3525,6 +5162,13 @@
     "sold_units_by_type": {
       "4room": 57,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 553,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3552,6 +5196,18 @@
       "5room": 55,
       "exec": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 539000,
+        "psf": 527,
+        "sales": 2
+      },
+      "5room": {
+        "price": 587944,
+        "psf": 494,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3578,6 +5234,23 @@
       "5room": 56,
       "exec": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 555500,
+        "psf": 543,
+        "sales": 2
+      },
+      "5room": {
+        "price": 618444,
+        "psf": 520,
+        "sales": 4
+      },
+      "exec": {
+        "price": 770000,
+        "psf": 546,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3602,6 +5275,13 @@
     "sold_units_by_type": {
       "3room": 32,
       "4room": 142
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 654000,
+        "psf": 653,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -3629,6 +5309,23 @@
       "3room": 30,
       "4room": 60
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 389000,
+        "psf": 769,
+        "sales": 2
+      },
+      "3room": {
+        "price": 500000,
+        "psf": 683,
+        "sales": 3
+      },
+      "4room": {
+        "price": 641500,
+        "psf": 641,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3653,6 +5350,13 @@
     "sold_units_by_type": {
       "3room": 30,
       "4room": 135
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650400,
+        "psf": 650,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -3680,6 +5384,23 @@
       "3room": 14,
       "4room": 30
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 378000,
+        "psf": 791,
+        "sales": 7
+      },
+      "3room": {
+        "price": 505444,
+        "psf": 691,
+        "sales": 4
+      },
+      "4room": {
+        "price": 584500,
+        "psf": 584,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3705,6 +5426,23 @@
       "2room": 135,
       "3room": 15,
       "4room": 30
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 365000,
+        "psf": 771,
+        "sales": 11
+      },
+      "3room": {
+        "price": 500000,
+        "psf": 683,
+        "sales": 5
+      },
+      "4room": {
+        "price": 645000,
+        "psf": 644,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3732,6 +5470,7 @@
       "1room": 180,
       "2room": 150
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3758,6 +5497,7 @@
       "1room": 135,
       "2room": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3784,6 +5524,7 @@
       "1room": 39,
       "2room": 78
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3810,6 +5551,18 @@
       "3room": 30,
       "4room": 30
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 376500,
+        "psf": 756,
+        "sales": 6
+      },
+      "3room": {
+        "price": 518888,
+        "psf": 709,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3833,6 +5586,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 629,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -3858,6 +5618,18 @@
     "sold_units_by_type": {
       "3room": 26,
       "4room": 126
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 508500,
+        "psf": 695,
+        "sales": 4
+      },
+      "4room": {
+        "price": 645000,
+        "psf": 644,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -3885,6 +5657,23 @@
       "3room": 30,
       "4room": 30
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 372000,
+        "psf": 720,
+        "sales": 9
+      },
+      "3room": {
+        "price": 498000,
+        "psf": 680,
+        "sales": 3
+      },
+      "4room": {
+        "price": 608688,
+        "psf": 608,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3911,6 +5700,23 @@
       "3room": 30,
       "4room": 30
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 378000,
+        "psf": 745,
+        "sales": 5
+      },
+      "3room": {
+        "price": 491500,
+        "psf": 671,
+        "sales": 2
+      },
+      "4room": {
+        "price": 608000,
+        "psf": 607,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3936,6 +5742,7 @@
       "4room": 48,
       "5room": 84
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -3971,6 +5778,7 @@
       "4room": 49,
       "5room": 47
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4005,6 +5813,7 @@
       "4room": 40,
       "5room": 45
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4040,6 +5849,7 @@
       "3room": 16,
       "4room": 24
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4075,6 +5885,7 @@
       "4room": 36,
       "5room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4110,6 +5921,7 @@
       "3room": 7,
       "4room": 21
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4145,6 +5957,7 @@
       "3room": 5,
       "4room": 10
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4180,6 +5993,7 @@
       "3room": 10,
       "4room": 10
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4214,6 +6028,7 @@
       "4room": 18,
       "5room": 61
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4248,6 +6063,7 @@
       "4room": 45,
       "5room": 25
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4274,6 +6090,7 @@
       "3room": 9,
       "4room": 9
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4300,6 +6117,7 @@
       "3room": 9,
       "4room": 9
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4325,6 +6143,7 @@
       "2room": 108,
       "4room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4350,6 +6169,7 @@
       "2room": 114,
       "4room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4375,6 +6195,7 @@
       "2room": 63,
       "3room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4400,6 +6221,7 @@
       "2room": 45,
       "3room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4425,6 +6247,7 @@
       "2room": 49,
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4450,6 +6273,7 @@
       "4room": 18,
       "5room": 72
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4476,6 +6300,7 @@
       "3room": 18,
       "4room": 54
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4502,6 +6327,7 @@
       "3room": 18,
       "4room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4527,6 +6353,7 @@
       "4room": 54,
       "5room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4552,6 +6379,7 @@
       "4room": 52,
       "5room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4577,6 +6405,7 @@
       "4room": 54,
       "5room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "canberra",
@@ -4601,6 +6430,13 @@
     "sold_units_by_type": {
       "4room": 28,
       "5room": 70
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 590000,
+        "psf": 498,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -4627,6 +6463,18 @@
       "4room": 28,
       "5room": 70
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 512888,
+        "psf": 529,
+        "sales": 1
+      },
+      "5room": {
+        "price": 586500,
+        "psf": 495,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4651,6 +6499,18 @@
     "sold_units_by_type": {
       "4room": 28,
       "5room": 56
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 523000,
+        "psf": 540,
+        "sales": 4
+      },
+      "5room": {
+        "price": 590000,
+        "psf": 498,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4677,6 +6537,13 @@
       "4room": 59,
       "5room": 56
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 562500,
+        "psf": 475,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4701,6 +6568,13 @@
     "sold_units_by_type": {
       "4room": 112
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 567,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4724,6 +6598,13 @@
     "total_dwelling_units": 117,
     "sold_units_by_type": {
       "4room": 117
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 521000,
+        "psf": 562,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -4750,6 +6631,18 @@
       "4room": 56,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 547,
+        "sales": 3
+      },
+      "5room": {
+        "price": 580500,
+        "psf": 490,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4773,6 +6666,13 @@
     "total_dwelling_units": 65,
     "sold_units_by_type": {
       "exec": 65
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 749844,
+        "psf": 536,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -4799,6 +6699,18 @@
       "4room": 28,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 547,
+        "sales": 1
+      },
+      "5room": {
+        "price": 580000,
+        "psf": 490,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4823,6 +6735,18 @@
     "sold_units_by_type": {
       "4room": 27,
       "5room": 65
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 542,
+        "sales": 3
+      },
+      "5room": {
+        "price": 610000,
+        "psf": 515,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4849,6 +6773,18 @@
       "4room": 27,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 522500,
+        "psf": 539,
+        "sales": 2
+      },
+      "5room": {
+        "price": 617944,
+        "psf": 522,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4873,6 +6809,18 @@
     "sold_units_by_type": {
       "4room": 28,
       "5room": 65
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 537500,
+        "psf": 555,
+        "sales": 2
+      },
+      "5room": {
+        "price": 610000,
+        "psf": 515,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4899,6 +6847,13 @@
       "4room": 26,
       "5room": 65
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 622500,
+        "psf": 526,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4924,6 +6879,18 @@
       "4room": 26,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 543000,
+        "psf": 561,
+        "sales": 1
+      },
+      "5room": {
+        "price": 597500,
+        "psf": 505,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4948,6 +6915,13 @@
     "sold_units_by_type": {
       "exec": 65
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 710000,
+        "psf": 507,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -4971,6 +6945,13 @@
     "total_dwelling_units": 65,
     "sold_units_by_type": {
       "exec": 65
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 794000,
+        "psf": 567,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4997,6 +6978,13 @@
       "4room": 26,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 538000,
+        "psf": 555,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5021,6 +7009,13 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 65
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 625000,
+        "psf": 528,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5047,6 +7042,18 @@
       "4room": 28,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 552,
+        "sales": 1
+      },
+      "5room": {
+        "price": 595000,
+        "psf": 503,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5071,6 +7078,13 @@
     "sold_units_by_type": {
       "4room": 27,
       "5room": 65
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 625000,
+        "psf": 528,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5097,6 +7111,18 @@
       "4room": 27,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 478000,
+        "psf": 493,
+        "sales": 1
+      },
+      "5room": {
+        "price": 600000,
+        "psf": 507,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5122,6 +7148,13 @@
       "4room": 28,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 537,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5145,6 +7178,13 @@
     "total_dwelling_units": 65,
     "sold_units_by_type": {
       "exec": 65
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 736500,
+        "psf": 526,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -5171,6 +7211,18 @@
       "4room": 39,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 527500,
+        "psf": 545,
+        "sales": 2
+      },
+      "5room": {
+        "price": 577500,
+        "psf": 488,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5195,6 +7247,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 522000,
+        "psf": 539,
+        "sales": 4
+      },
+      "5room": {
+        "price": 600000,
+        "psf": 507,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5222,6 +7286,7 @@
       "1room": 152,
       "2room": 304
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5246,6 +7311,18 @@
     "sold_units_by_type": {
       "2room": 126,
       "3room": 42
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 363750,
+        "psf": 735,
+        "sales": 6
+      },
+      "3room": {
+        "price": 496000,
+        "psf": 688,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5272,6 +7349,18 @@
       "3room": 44,
       "4room": 88
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 472888,
+        "psf": 656,
+        "sales": 9
+      },
+      "4room": {
+        "price": 540000,
+        "psf": 545,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5295,6 +7384,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 587500,
+        "psf": 593,
+        "sales": 14
+      }
     },
     "nearest_stations": [
       {
@@ -5321,6 +7417,18 @@
       "4room": 73,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 508500,
+        "psf": 525,
+        "sales": 2
+      },
+      "5room": {
+        "price": 628000,
+        "psf": 530,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5345,6 +7453,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 55
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 543,
+        "sales": 4
+      },
+      "5room": {
+        "price": 611500,
+        "psf": 512,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5371,6 +7491,18 @@
       "4room": 56,
       "5room": 55
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 549,
+        "sales": 5
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 510,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5395,6 +7527,18 @@
     "sold_units_by_type": {
       "4room": 76,
       "5room": 38
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 542,
+        "sales": 4
+      },
+      "5room": {
+        "price": 607500,
+        "psf": 513,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5422,6 +7566,23 @@
       "5room": 46,
       "exec": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550944,
+        "psf": 502,
+        "sales": 6
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 488,
+        "sales": 3
+      },
+      "exec": {
+        "price": 690000,
+        "psf": 468,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5447,6 +7608,23 @@
       "4room": 72,
       "5room": 48,
       "exec": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 549750,
+        "psf": 501,
+        "sales": 4
+      },
+      "5room": {
+        "price": 616000,
+        "psf": 498,
+        "sales": 1
+      },
+      "exec": {
+        "price": 715000,
+        "psf": 477,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5474,6 +7652,23 @@
       "5room": 48,
       "exec": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 492,
+        "sales": 4
+      },
+      "5room": {
+        "price": 591250,
+        "psf": 465,
+        "sales": 2
+      },
+      "exec": {
+        "price": 700000,
+        "psf": 475,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5498,6 +7693,18 @@
     "sold_units_by_type": {
       "5room": 24,
       "exec": 78
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 618000,
+        "psf": 487,
+        "sales": 1
+      },
+      "exec": {
+        "price": 680444,
+        "psf": 461,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5524,6 +7731,18 @@
       "5room": 24,
       "exec": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 559000,
+        "psf": 440,
+        "sales": 2
+      },
+      "exec": {
+        "price": 690000,
+        "psf": 468,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5549,6 +7768,18 @@
       "5room": 24,
       "exec": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 580000,
+        "psf": 457,
+        "sales": 3
+      },
+      "exec": {
+        "price": 710000,
+        "psf": 481,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5573,6 +7804,18 @@
     "sold_units_by_type": {
       "5room": 24,
       "exec": 78
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 575000,
+        "psf": 453,
+        "sales": 1
+      },
+      "exec": {
+        "price": 685000,
+        "psf": 465,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5600,6 +7843,13 @@
       "5room": 46,
       "exec": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 506,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5625,6 +7875,23 @@
       "4room": 72,
       "5room": 48,
       "exec": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538888,
+        "psf": 491,
+        "sales": 7
+      },
+      "5room": {
+        "price": 567500,
+        "psf": 447,
+        "sales": 2
+      },
+      "exec": {
+        "price": 723000,
+        "psf": 490,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5652,6 +7919,23 @@
       "5room": 48,
       "exec": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 556000,
+        "psf": 506,
+        "sales": 6
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 520,
+        "sales": 1
+      },
+      "exec": {
+        "price": 734000,
+        "psf": 498,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5677,6 +7961,18 @@
       "4room": 51,
       "5room": 63
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 541,
+        "sales": 5
+      },
+      "5room": {
+        "price": 580000,
+        "psf": 486,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5701,6 +7997,13 @@
     "sold_units_by_type": {
       "exec": 84
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 700000,
+        "psf": 500,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5724,6 +8027,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 774000,
+        "psf": 553,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5750,6 +8060,13 @@
       "4room": 38,
       "5room": 64
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 557,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5774,6 +8091,18 @@
     "sold_units_by_type": {
       "4room": 37,
       "5room": 64
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 535,
+        "sales": 3
+      },
+      "5room": {
+        "price": 562500,
+        "psf": 475,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5800,6 +8129,18 @@
       "4room": 38,
       "5room": 59
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 537,
+        "sales": 3
+      },
+      "5room": {
+        "price": 597500,
+        "psf": 505,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5825,6 +8166,18 @@
       "4room": 38,
       "5room": 59
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 517500,
+        "psf": 534,
+        "sales": 4
+      },
+      "5room": {
+        "price": 577500,
+        "psf": 488,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5848,6 +8201,13 @@
     "total_dwelling_units": 98,
     "sold_units_by_type": {
       "4room": 98
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538000,
+        "psf": 568,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -5874,6 +8234,18 @@
       "4room": 82,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 516,
+        "sales": 5
+      },
+      "5room": {
+        "price": 590000,
+        "psf": 498,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5897,6 +8269,13 @@
     "total_dwelling_units": 98,
     "sold_units_by_type": {
       "4room": 98
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 517,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5923,6 +8302,18 @@
       "4room": 36,
       "5room": 62
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 516,
+        "sales": 1
+      },
+      "5room": {
+        "price": 575000,
+        "psf": 486,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5948,6 +8339,18 @@
       "4room": 51,
       "5room": 64
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 495,
+        "sales": 1
+      },
+      "5room": {
+        "price": 550000,
+        "psf": 465,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -5971,6 +8374,13 @@
     "total_dwelling_units": 150,
     "sold_units_by_type": {
       "4room": 150
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 516000,
+        "psf": 551,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -5997,6 +8407,13 @@
       "4room": 30,
       "5room": 120
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 550000,
+        "psf": 462,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6022,6 +8439,18 @@
       "4room": 60,
       "5room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 509500,
+        "psf": 526,
+        "sales": 2
+      },
+      "5room": {
+        "price": 566500,
+        "psf": 478,
+        "sales": 14
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6045,6 +8474,13 @@
     "total_dwelling_units": 154,
     "sold_units_by_type": {
       "4room": 154
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 574,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6071,6 +8507,18 @@
       "4room": 82,
       "5room": 59
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 497944,
+        "psf": 514,
+        "sales": 2
+      },
+      "5room": {
+        "price": 610000,
+        "psf": 511,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6094,6 +8542,13 @@
     "total_dwelling_units": 114,
     "sold_units_by_type": {
       "4room": 114
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 556,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6119,6 +8574,13 @@
     "sold_units_by_type": {
       "4room": 119
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568888,
+        "psf": 559,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6143,6 +8605,13 @@
     "sold_units_by_type": {
       "4room": 119
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 577444,
+        "psf": 565,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6166,6 +8635,13 @@
     "total_dwelling_units": 119,
     "sold_units_by_type": {
       "4room": 119
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 572500,
+        "psf": 566,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6192,6 +8668,18 @@
       "4room": 108,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 522500,
+        "psf": 539,
+        "sales": 4
+      },
+      "5room": {
+        "price": 577500,
+        "psf": 488,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6216,6 +8704,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 542,
+        "sales": 5
+      },
+      "5room": {
+        "price": 588000,
+        "psf": 494,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6242,6 +8742,18 @@
       "4room": 82,
       "5room": 59
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 526,
+        "sales": 1
+      },
+      "5room": {
+        "price": 595000,
+        "psf": 498,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6266,6 +8778,18 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 520888,
+        "psf": 532,
+        "sales": 1
+      },
+      "5room": {
+        "price": 638000,
+        "psf": 534,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6292,6 +8816,18 @@
       "4room": 33,
       "5room": 77
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 592,
+        "sales": 1
+      },
+      "5room": {
+        "price": 588000,
+        "psf": 497,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6317,6 +8853,18 @@
       "4room": 47,
       "5room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 557500,
+        "psf": 572,
+        "sales": 2
+      },
+      "5room": {
+        "price": 630000,
+        "psf": 532,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6340,6 +8888,13 @@
     "total_dwelling_units": 77,
     "sold_units_by_type": {
       "exec": 77
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 754000,
+        "psf": 537,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6365,6 +8920,13 @@
     "sold_units_by_type": {
       "exec": 77
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 780000,
+        "psf": 557,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6388,6 +8950,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 783000,
+        "psf": 560,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6414,6 +8983,18 @@
       "4room": 48,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 522444,
+        "psf": 533,
+        "sales": 2
+      },
+      "5room": {
+        "price": 602500,
+        "psf": 509,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6439,6 +9020,18 @@
       "4room": 48,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 529000,
+        "psf": 543,
+        "sales": 2
+      },
+      "5room": {
+        "price": 632844,
+        "psf": 534,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6462,6 +9055,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 762500,
+        "psf": 545,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6488,6 +9088,18 @@
       "4room": 51,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 573,
+        "sales": 3
+      },
+      "5room": {
+        "price": 607500,
+        "psf": 513,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6512,6 +9124,18 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 84
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 597,
+        "sales": 1
+      },
+      "5room": {
+        "price": 608444,
+        "psf": 514,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6547,6 +9171,18 @@
       "4room": 48,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 548000,
+        "psf": 559,
+        "sales": 3
+      },
+      "5room": {
+        "price": 641944,
+        "psf": 542,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6580,6 +9216,13 @@
     "sold_units_by_type": {
       "exec": 77
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 770000,
+        "psf": 550,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6604,6 +9247,13 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 625000,
+        "psf": 525,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6630,6 +9280,18 @@
       "4room": 33,
       "5room": 77
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 533000,
+        "psf": 544,
+        "sales": 3
+      },
+      "5room": {
+        "price": 650000,
+        "psf": 544,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6655,6 +9317,13 @@
       "4room": 47,
       "5room": 66
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 630000,
+        "psf": 532,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6679,6 +9348,7 @@
     "sold_units_by_type": {
       "exec": 77
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6702,6 +9372,13 @@
     "total_dwelling_units": 98,
     "sold_units_by_type": {
       "4room": 98
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 568,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6727,6 +9404,13 @@
     "sold_units_by_type": {
       "4room": 100
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 542,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6750,6 +9434,13 @@
     "total_dwelling_units": 98,
     "sold_units_by_type": {
       "4room": 98
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 579,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6776,6 +9467,18 @@
       "4room": 50,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 583,
+        "sales": 1
+      },
+      "5room": {
+        "price": 585000,
+        "psf": 494,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6801,6 +9504,18 @@
       "4room": 49,
       "5room": 49
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 532,
+        "sales": 3
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 524,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6824,6 +9539,13 @@
     "total_dwelling_units": 100,
     "sold_units_by_type": {
       "4room": 100
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 550,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6849,6 +9571,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 539944,
+        "psf": 557,
+        "sales": 2
+      },
+      "5room": {
+        "price": 580000,
+        "psf": 490,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6876,6 +9610,7 @@
       "1room": 78,
       "2room": 52
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6904,6 +9639,13 @@
       "1room": 91,
       "2room": 15
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 335444,
+        "psf": 779,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6927,6 +9669,13 @@
     "total_dwelling_units": 105,
     "sold_units_by_type": {
       "5room": 105
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 619888,
+        "psf": 524,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6961,6 +9710,13 @@
     "sold_units_by_type": {
       "exec": 96
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 750000,
+        "psf": 557,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -6993,6 +9749,13 @@
     "total_dwelling_units": 109,
     "sold_units_by_type": {
       "5room": 109
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 610000,
+        "psf": 515,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7028,6 +9791,13 @@
       "4room": 75,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 545444,
+        "psf": 593,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -7061,6 +9831,18 @@
     "sold_units_by_type": {
       "4room": 74,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 563,
+        "sales": 1
+      },
+      "5room": {
+        "price": 615000,
+        "psf": 519,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7096,6 +9878,13 @@
       "4room": 76,
       "5room": 33
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 566,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -7129,6 +9918,18 @@
     "sold_units_by_type": {
       "4room": 76,
       "5room": 33
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 557,
+        "sales": 5
+      },
+      "5room": {
+        "price": 626000,
+        "psf": 529,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7164,6 +9965,18 @@
       "2room": 60,
       "3room": 54
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 379500,
+        "psf": 750,
+        "sales": 5
+      },
+      "3room": {
+        "price": 497500,
+        "psf": 680,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -7198,6 +10011,18 @@
       "3room": 31,
       "4room": 64
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 489000,
+        "psf": 668,
+        "sales": 4
+      },
+      "4room": {
+        "price": 605388,
+        "psf": 605,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -7231,6 +10056,18 @@
     "sold_units_by_type": {
       "3room": 15,
       "4room": 88
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 502500,
+        "psf": 687,
+        "sales": 2
+      },
+      "4room": {
+        "price": 590000,
+        "psf": 589,
+        "sales": 13
+      }
     },
     "nearest_stations": [
       {
@@ -7267,6 +10104,18 @@
       "3room": 54,
       "exec": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 382500,
+        "psf": 756,
+        "sales": 6
+      },
+      "3room": {
+        "price": 517500,
+        "psf": 707,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -7301,6 +10150,18 @@
       "3room": 32,
       "4room": 53
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 505000,
+        "psf": 690,
+        "sales": 4
+      },
+      "4room": {
+        "price": 618000,
+        "psf": 617,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -7334,6 +10195,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610988,
+        "psf": 610,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "canberra",
@@ -7366,6 +10234,13 @@
     "total_dwelling_units": 112,
     "sold_units_by_type": {
       "4room": 112
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 604,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -7401,6 +10276,18 @@
       "3room": 30,
       "4room": 105
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 488000,
+        "psf": 667,
+        "sales": 5
+      },
+      "4room": {
+        "price": 600000,
+        "psf": 599,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "sembawang",
@@ -7434,6 +10321,18 @@
     "sold_units_by_type": {
       "2room": 105,
       "3room": 45
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 371500,
+        "psf": 734,
+        "sales": 10
+      },
+      "3room": {
+        "price": 518750,
+        "psf": 709,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {

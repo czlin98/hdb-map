@@ -11,6 +11,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 822000,
+        "psf": 530,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -54,6 +61,18 @@
     "sold_units_by_type": {
       "3room": 54,
       "4room": 36
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 528,
+        "sales": 2
+      },
+      "4room": {
+        "price": 546500,
+        "psf": 493,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -99,6 +118,13 @@
       "3room": 19,
       "4room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 391250,
+        "psf": 559,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -142,6 +168,18 @@
     "sold_units_by_type": {
       "3room": 54,
       "4room": 36
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 554,
+        "sales": 2
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 469,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -187,6 +225,13 @@
       "3room": 24,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 595,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -231,6 +276,18 @@
       "3room": 54,
       "4room": 36
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 592,
+        "sales": 1
+      },
+      "4room": {
+        "price": 532888,
+        "psf": 481,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -273,6 +330,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 820000,
+        "psf": 529,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -318,6 +382,18 @@
       "3room": 54,
       "4room": 36
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 412944,
+        "psf": 526,
+        "sales": 2
+      },
+      "4room": {
+        "price": 538000,
+        "psf": 485,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -361,6 +437,13 @@
     "sold_units_by_type": {
       "3room": 19,
       "4room": 7
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 573,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -406,6 +489,18 @@
       "4room": 30,
       "5room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 470000,
+        "psf": 526,
+        "sales": 1
+      },
+      "5room": {
+        "price": 698888,
+        "psf": 492,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -449,6 +544,13 @@
     "sold_units_by_type": {
       "4room": 30,
       "5room": 66
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 548,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -494,6 +596,13 @@
       "3room": 19,
       "4room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 602,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -537,6 +646,13 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 535,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -583,6 +699,13 @@
       "4room": 7,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 607,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -626,6 +749,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 573,
+        "sales": 1
+      },
+      "4room": {
+        "price": 558000,
+        "psf": 503,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -671,6 +806,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 528,
+        "sales": 2
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 469,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -714,6 +861,13 @@
     "sold_units_by_type": {
       "3room": 19,
       "4room": 7
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 398000,
+        "psf": 578,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -759,6 +913,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 448000,
+        "psf": 570,
+        "sales": 3
+      },
+      "4room": {
+        "price": 493000,
+        "psf": 445,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -802,6 +968,13 @@
     "sold_units_by_type": {
       "3room": 21,
       "4room": 7
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 416000,
+        "psf": 604,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -847,6 +1020,18 @@
       "4room": 30,
       "5room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 475888,
+        "psf": 526,
+        "sales": 3
+      },
+      "5room": {
+        "price": 622000,
+        "psf": 478,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -890,6 +1075,13 @@
     "sold_units_by_type": {
       "4room": 30,
       "5room": 66
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 640000,
+        "psf": 491,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -935,6 +1127,13 @@
       "3room": 21,
       "4room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 610,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -979,6 +1178,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 566,
+        "sales": 2
+      },
+      "4room": {
+        "price": 541000,
+        "psf": 488,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1021,6 +1232,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 930000,
+        "psf": 592,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1066,6 +1284,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 515,
+        "sales": 4
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 505,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1109,6 +1339,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 522,
+        "sales": 1
+      },
+      "4room": {
+        "price": 570888,
+        "psf": 515,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1154,6 +1396,18 @@
       "3room": 21,
       "4room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400888,
+        "psf": 582,
+        "sales": 3
+      },
+      "4room": {
+        "price": 488000,
+        "psf": 498,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1198,6 +1452,13 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 437500,
+        "psf": 557,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1241,6 +1502,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 864000,
+        "psf": 557,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1283,6 +1551,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 920000,
+        "psf": 596,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1328,6 +1603,13 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 545,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1372,6 +1654,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 447500,
+        "psf": 570,
+        "sales": 2
+      },
+      "4room": {
+        "price": 535000,
+        "psf": 483,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1414,6 +1708,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 860000,
+        "psf": 533,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1458,6 +1759,13 @@
     "sold_units_by_type": {
       "exec": 16
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 810000,
+        "psf": 519,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1501,6 +1809,13 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 940000,
+        "psf": 563,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1543,6 +1858,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "exec": 90
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 867500,
+        "psf": 545,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1588,6 +1910,13 @@
       "4room": 27,
       "5room": 11
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 618000,
+        "psf": 471,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1632,6 +1961,13 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 478,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1674,6 +2010,13 @@
     "total_dwelling_units": 32,
     "sold_units_by_type": {
       "exec": 32
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 876500,
+        "psf": 558,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1719,6 +2062,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 535,
+        "sales": 2
+      },
+      "4room": {
+        "price": 535000,
+        "psf": 483,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -1762,6 +2117,18 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 519000,
+        "psf": 464,
+        "sales": 2
+      },
+      "5room": {
+        "price": 615000,
+        "psf": 468,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1807,6 +2174,18 @@
       "4room": 44,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 528888,
+        "psf": 472,
+        "sales": 1
+      },
+      "5room": {
+        "price": 617500,
+        "psf": 470,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -1850,6 +2229,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 560,
+        "sales": 2
+      },
+      "4room": {
+        "price": 566944,
+        "psf": 511,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1895,6 +2286,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 426000,
+        "psf": 542,
+        "sales": 1
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 478,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -1937,6 +2340,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "exec": 24
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 946500,
+        "psf": 602,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1982,6 +2392,7 @@
       "4room": 22,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "petir",
@@ -2026,6 +2437,13 @@
       "4room": 60,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560885,
+        "psf": 492,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2068,6 +2486,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 820000,
+        "psf": 536,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2112,6 +2537,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 492000,
+        "psf": 626,
+        "sales": 1
+      },
+      "4room": {
+        "price": 545000,
+        "psf": 492,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2160,6 +2597,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 573,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2204,6 +2648,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 573,
+        "sales": 3
+      },
+      "4room": {
+        "price": 555000,
+        "psf": 501,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2246,6 +2702,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 924944,
+        "psf": 597,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2290,6 +2753,13 @@
     "sold_units_by_type": {
       "5room": 80
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 780000,
+        "psf": 599,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2332,6 +2802,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "5room": 88
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 813000,
+        "psf": 624,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2376,6 +2853,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 783944,
+        "psf": 602,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2418,6 +2902,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "exec": 96
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 947500,
+        "psf": 629,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2463,6 +2954,13 @@
       "4room": 48,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 701,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -2506,6 +3004,13 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 48
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 850000,
+        "psf": 658,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2551,6 +3056,13 @@
       "4room": 71,
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 922944,
+        "psf": 703,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2594,6 +3106,18 @@
     "sold_units_by_type": {
       "4room": 93,
       "5room": 67
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 675000,
+        "psf": 609,
+        "sales": 3
+      },
+      "5room": {
+        "price": 930000,
+        "psf": 708,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2639,6 +3163,18 @@
       "4room": 103,
       "5room": 69
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 604,
+        "sales": 3
+      },
+      "5room": {
+        "price": 875000,
+        "psf": 672,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2682,6 +3218,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 791944,
+        "psf": 721,
+        "sales": 2
+      },
+      "5room": {
+        "price": 918000,
+        "psf": 711,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2727,6 +3275,18 @@
       "4room": 84,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 687500,
+        "psf": 632,
+        "sales": 8
+      },
+      "5room": {
+        "price": 828000,
+        "psf": 625,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2770,6 +3330,18 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 715000,
+        "psf": 658,
+        "sales": 2
+      },
+      "5room": {
+        "price": 861500,
+        "psf": 661,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2815,6 +3387,18 @@
       "4room": 84,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 644,
+        "sales": 5
+      },
+      "5room": {
+        "price": 916444,
+        "psf": 704,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2858,6 +3442,18 @@
     "sold_units_by_type": {
       "4room": 76,
       "5room": 38
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 628000,
+        "psf": 578,
+        "sales": 3
+      },
+      "5room": {
+        "price": 846500,
+        "psf": 645,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2903,6 +3499,13 @@
       "4room": 60,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 718000,
+        "psf": 660,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -2946,6 +3549,18 @@
     "sold_units_by_type": {
       "4room": 96,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 740000,
+        "psf": 658,
+        "sales": 2
+      },
+      "5room": {
+        "price": 912944,
+        "psf": 701,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2991,6 +3606,18 @@
       "4room": 84,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 644,
+        "sales": 6
+      },
+      "5room": {
+        "price": 875000,
+        "psf": 672,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -3034,6 +3661,18 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 94
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 682500,
+        "psf": 705,
+        "sales": 2
+      },
+      "5room": {
+        "price": 825000,
+        "psf": 697,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3079,6 +3718,18 @@
       "4room": 75,
       "5room": 94
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 685000,
+        "psf": 707,
+        "sales": 6
+      },
+      "5room": {
+        "price": 871000,
+        "psf": 736,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -3122,6 +3773,13 @@
     "sold_units_by_type": {
       "5room": 150
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 831944,
+        "psf": 703,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -3164,6 +3822,13 @@
     "total_dwelling_units": 135,
     "sold_units_by_type": {
       "exec": 135
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1100000,
+        "psf": 786,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3210,6 +3875,23 @@
       "5room": 58,
       "exec": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 730000,
+        "psf": 721,
+        "sales": 3
+      },
+      "5room": {
+        "price": 998000,
+        "psf": 835,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1180000,
+        "psf": 863,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -3253,6 +3935,18 @@
     "sold_units_by_type": {
       "4room": 85,
       "5room": 82
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 835000,
+        "psf": 856,
+        "sales": 8
+      },
+      "5room": {
+        "price": 950000,
+        "psf": 781,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3299,6 +3993,23 @@
       "5room": 82,
       "exec": 55
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 860000,
+        "psf": 878,
+        "sales": 1
+      },
+      "5room": {
+        "price": 938888,
+        "psf": 779,
+        "sales": 3
+      },
+      "exec": {
+        "price": 1055000,
+        "psf": 778,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -3344,6 +4055,18 @@
       "5room": 85,
       "exec": 57
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 802888,
+        "psf": 820,
+        "sales": 1
+      },
+      "5room": {
+        "price": 952500,
+        "psf": 787,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -3387,6 +4110,18 @@
     "sold_units_by_type": {
       "4room": 88,
       "5room": 85
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 820000,
+        "psf": 837,
+        "sales": 3
+      },
+      "5room": {
+        "price": 836500,
+        "psf": 691,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3432,6 +4167,13 @@
       "4room": 19,
       "5room": 71
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 633888,
+        "psf": 483,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -3465,6 +4207,18 @@
     "sold_units_by_type": {
       "4room": 22,
       "5room": 74
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 460,
+        "sales": 1
+      },
+      "5room": {
+        "price": 629000,
+        "psf": 479,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3500,6 +4254,13 @@
       "4room": 59,
       "5room": 43
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 516500,
+        "psf": 461,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -3534,6 +4295,18 @@
       "4room": 69,
       "5room": 53
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 518888,
+        "psf": 446,
+        "sales": 1
+      },
+      "5room": {
+        "price": 638888,
+        "psf": 487,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -3567,6 +4340,13 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 554,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3611,6 +4391,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 454444,
+        "psf": 578,
+        "sales": 4
+      },
+      "4room": {
+        "price": 482500,
+        "psf": 435,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -3653,6 +4445,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 491,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -3694,6 +4493,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 463,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3738,6 +4544,7 @@
       "4room": 9,
       "5room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pending",
@@ -3771,6 +4578,13 @@
     "sold_units_by_type": {
       "5room": 80
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 660000,
+        "psf": 475,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -3803,6 +4617,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "5room": 80
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 621500,
+        "psf": 473,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3838,6 +4659,7 @@
       "4room": 10,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pending",
@@ -3872,6 +4694,18 @@
       "4room": 66,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 481944,
+        "psf": 431,
+        "sales": 2
+      },
+      "5room": {
+        "price": 634000,
+        "psf": 483,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -3905,6 +4739,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 535,
+        "sales": 1
+      },
+      "4room": {
+        "price": 514000,
+        "psf": 464,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3950,6 +4796,18 @@
       "4room": 7,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 399000,
+        "psf": 579,
+        "sales": 2
+      },
+      "5room": {
+        "price": 608000,
+        "psf": 441,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -3993,6 +4851,13 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 496,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4035,6 +4900,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 460000,
+        "psf": 495,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4076,6 +4948,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 470000,
+        "psf": 520,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4120,6 +4999,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 447500,
+        "psf": 570,
+        "sales": 4
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 469,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4163,6 +5054,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 566,
+        "sales": 3
+      },
+      "4room": {
+        "price": 525888,
+        "psf": 474,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4205,6 +5108,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 528,
+        "sales": 1
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 496,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4250,6 +5165,13 @@
       "4room": 7,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 552,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4292,6 +5214,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 535,
+        "sales": 1
+      },
+      "4room": {
+        "price": 508444,
+        "psf": 459,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4337,6 +5271,7 @@
       "4room": 7,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pending",
@@ -4379,6 +5314,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 481000,
+        "psf": 499,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4420,6 +5362,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 465444,
+        "psf": 515,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4464,6 +5413,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 535,
+        "sales": 1
+      },
+      "4room": {
+        "price": 555000,
+        "psf": 495,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4506,6 +5467,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 845000,
+        "psf": 532,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4551,6 +5519,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 554,
+        "sales": 5
+      },
+      "4room": {
+        "price": 525000,
+        "psf": 474,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4594,6 +5574,13 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 419000,
+        "psf": 533,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4639,6 +5626,7 @@
       "4room": 7,
       "5room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pending",
@@ -4682,6 +5670,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 417000,
+        "psf": 531,
+        "sales": 4
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 505,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4723,6 +5723,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 835000,
+        "psf": 514,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4768,6 +5775,13 @@
       "4room": 46,
       "5room": 38
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 605000,
+        "psf": 461,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -4812,6 +5826,13 @@
       "4room": 96,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 467,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -4854,6 +5875,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 475000,
+        "psf": 516,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4899,6 +5927,18 @@
       "4room": 88,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 546500,
+        "psf": 484,
+        "sales": 4
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 503,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -4943,6 +5983,7 @@
       "4room": 57,
       "5room": 39
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -4986,6 +6027,13 @@
     "sold_units_by_type": {
       "exec": 76
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 840000,
+        "psf": 536,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5028,6 +6076,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 512500,
+        "psf": 515,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5073,6 +6128,18 @@
       "4room": 44,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 456,
+        "sales": 1
+      },
+      "5room": {
+        "price": 645000,
+        "psf": 491,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5116,6 +6183,13 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 40
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 690000,
+        "psf": 501,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5161,6 +6235,18 @@
       "4room": 34,
       "5room": 34
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 534444,
+        "psf": 460,
+        "sales": 2
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 518,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5205,6 +6291,13 @@
       "4room": 59,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 469,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5248,6 +6341,7 @@
       "4room": 9,
       "5room": 5
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5290,6 +6384,13 @@
     "sold_units_by_type": {
       "4room": 78,
       "5room": 42
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 630000,
+        "psf": 480,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5335,6 +6436,23 @@
       "5room": 42,
       "exec": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 463,
+        "sales": 2
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 503,
+        "sales": 1
+      },
+      "exec": {
+        "price": 875000,
+        "psf": 561,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5377,6 +6495,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 547,
+        "sales": 2
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 496,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5421,6 +6551,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 547,
+        "sales": 5
+      },
+      "4room": {
+        "price": 523000,
+        "psf": 472,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5464,6 +6606,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 444000,
+        "psf": 565,
+        "sales": 2
+      },
+      "4room": {
+        "price": 510888,
+        "psf": 461,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5506,6 +6660,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 446500,
+        "psf": 568,
+        "sales": 2
+      },
+      "4room": {
+        "price": 558500,
+        "psf": 504,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5551,6 +6717,23 @@
       "5room": 42,
       "exec": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 569444,
+        "psf": 509,
+        "sales": 2
+      },
+      "5room": {
+        "price": 705000,
+        "psf": 537,
+        "sales": 2
+      },
+      "exec": {
+        "price": 845000,
+        "psf": 543,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5592,6 +6775,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 924500,
+        "psf": 574,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5636,6 +6826,13 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 670000,
+        "psf": 510,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5678,6 +6875,13 @@
     "sold_units_by_type": {
       "4room": 116,
       "5room": 18
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 479,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5722,6 +6926,18 @@
       "4room": 78,
       "5room": 17
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 481,
+        "sales": 1
+      },
+      "5room": {
+        "price": 625000,
+        "psf": 472,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -5764,6 +6980,18 @@
     "sold_units_by_type": {
       "4room": 106,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 474,
+        "sales": 3
+      },
+      "5room": {
+        "price": 608888,
+        "psf": 464,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5808,6 +7036,7 @@
       "4room": 13,
       "5room": 5
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pending",
@@ -5850,6 +7079,13 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 40
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 620000,
+        "psf": 472,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5895,6 +7131,13 @@
       "5room": 40,
       "exec": 12
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 648000,
+        "psf": 493,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5937,6 +7180,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 473000,
+        "psf": 500,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -5978,6 +7228,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 531,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -6023,6 +7280,23 @@
       "5room": 40,
       "exec": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 460,
+        "sales": 1
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 487,
+        "sales": 1
+      },
+      "exec": {
+        "price": 810000,
+        "psf": 530,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pending",
@@ -6056,6 +7330,18 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 549000,
+        "psf": 486,
+        "sales": 2
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 518,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6099,6 +7385,18 @@
     "sold_units_by_type": {
       "4room": 57,
       "5room": 27
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538000,
+        "psf": 481,
+        "sales": 1
+      },
+      "5room": {
+        "price": 672000,
+        "psf": 512,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6144,6 +7442,18 @@
       "4room": 86,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 473,
+        "sales": 3
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 476,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -6186,6 +7496,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 518,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6231,6 +7548,18 @@
       "4room": 88,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 478,
+        "sales": 5
+      },
+      "5room": {
+        "price": 685000,
+        "psf": 524,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "petir",
@@ -6274,6 +7603,13 @@
     "sold_units_by_type": {
       "4room": 10,
       "5room": 6
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 565888,
+        "psf": 431,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6319,6 +7655,13 @@
       "4room": 70,
       "5room": 57
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 682000,
+        "psf": 519,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6362,6 +7705,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 470000,
+        "psf": 518,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6404,6 +7754,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "exec": 80
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 845000,
+        "psf": 538,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6449,6 +7806,18 @@
       "4room": 77,
       "5room": 11
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 429,
+        "sales": 1
+      },
+      "5room": {
+        "price": 688000,
+        "psf": 524,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6491,6 +7860,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "5room": 60
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 715000,
+        "psf": 540,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6535,6 +7911,13 @@
     "sold_units_by_type": {
       "exec": 24
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 879000,
+        "psf": 543,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6577,6 +7960,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 531,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6622,6 +8012,13 @@
       "4room": 44,
       "5room": 36
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 675000,
+        "psf": 490,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6666,6 +8063,7 @@
       "4room": 17,
       "5room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6710,6 +8108,13 @@
       "4room": 44,
       "5room": 36
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 690000,
+        "psf": 501,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6752,6 +8157,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 512000,
+        "psf": 531,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -6797,6 +8209,13 @@
       "4room": 30,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 532000,
+        "psf": 445,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6840,6 +8259,13 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 75
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 515,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6885,6 +8311,18 @@
       "4room": 71,
       "5room": 55
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 556944,
+        "psf": 498,
+        "sales": 2
+      },
+      "5room": {
+        "price": 685000,
+        "psf": 526,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6929,6 +8367,18 @@
       "4room": 44,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 509,
+        "sales": 1
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 501,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -6972,6 +8422,7 @@
       "4room": 65,
       "5room": 21
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7014,6 +8465,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 870000,
+        "psf": 554,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7055,6 +8513,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "5room": 64
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 695444,
+        "psf": 509,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7099,6 +8564,7 @@
       "4room": 10,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7140,6 +8606,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "5room": 64
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 759444,
+        "psf": 555,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7183,6 +8656,13 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 875000,
+        "psf": 525,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -7224,6 +8704,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "5room": 64
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 705000,
+        "psf": 510,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7268,6 +8755,7 @@
       "4room": 10,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "segar",
@@ -7309,6 +8797,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "5room": 64
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 704000,
+        "psf": 514,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7353,6 +8848,13 @@
       "4room": 34,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 473,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -7394,6 +8896,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 531,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -7438,6 +8947,18 @@
       "4room": 44,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 516500,
+        "psf": 461,
+        "sales": 4
+      },
+      "5room": {
+        "price": 708000,
+        "psf": 514,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7480,6 +9001,7 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7523,6 +9045,13 @@
       "4room": 64,
       "5room": 36
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 660000,
+        "psf": 503,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7564,6 +9093,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 518,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7607,6 +9143,18 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 517500,
+        "psf": 462,
+        "sales": 4
+      },
+      "5room": {
+        "price": 627500,
+        "psf": 482,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7652,6 +9200,13 @@
       "4room": 56,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 492,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7695,6 +9250,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 473,
+        "sales": 2
+      },
+      "5room": {
+        "price": 645000,
+        "psf": 495,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7740,6 +9307,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 528944,
+        "psf": 473,
+        "sales": 2
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 522,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7783,6 +9362,18 @@
     "sold_units_by_type": {
       "4room": 28,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 478,
+        "sales": 1
+      },
+      "5room": {
+        "price": 663000,
+        "psf": 513,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7828,6 +9419,18 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 533944,
+        "psf": 477,
+        "sales": 2
+      },
+      "5room": {
+        "price": 670000,
+        "psf": 514,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7871,6 +9474,18 @@
       "4room": 64,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 531500,
+        "psf": 494,
+        "sales": 2
+      },
+      "5room": {
+        "price": 655000,
+        "psf": 520,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -7913,6 +9528,18 @@
     "sold_units_by_type": {
       "3room": 78,
       "4room": 26
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 494000,
+        "psf": 675,
+        "sales": 8
+      },
+      "4room": {
+        "price": 685000,
+        "psf": 684,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7958,6 +9585,18 @@
       "4room": 92,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 649,
+        "sales": 3
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 592,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -8001,6 +9640,13 @@
     "sold_units_by_type": {
       "4room": 32,
       "5room": 64
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 770000,
+        "psf": 633,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8046,6 +9692,18 @@
       "3room": 68,
       "4room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 509000,
+        "psf": 695,
+        "sales": 5
+      },
+      "4room": {
+        "price": 654444,
+        "psf": 654,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -8089,6 +9747,18 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660444,
+        "psf": 660,
+        "sales": 2
+      },
+      "5room": {
+        "price": 800000,
+        "psf": 658,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -8134,6 +9804,18 @@
       "4room": 70,
       "5room": 70
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 629,
+        "sales": 3
+      },
+      "5room": {
+        "price": 785000,
+        "psf": 645,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "bangkit",
@@ -8177,6 +9859,18 @@
     "sold_units_by_type": {
       "4room": 68,
       "5room": 68
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 634,
+        "sales": 2
+      },
+      "5room": {
+        "price": 753888,
+        "psf": 620,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8222,6 +9916,18 @@
       "4room": 48,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 469,
+        "sales": 1
+      },
+      "5room": {
+        "price": 670000,
+        "psf": 519,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -8264,6 +9970,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 62
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 520900,
+        "psf": 477,
+        "sales": 4
+      },
+      "5room": {
+        "price": 668000,
+        "psf": 517,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8308,6 +10026,18 @@
       "4room": 56,
       "5room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 563000,
+        "psf": 518,
+        "sales": 1
+      },
+      "5room": {
+        "price": 637500,
+        "psf": 496,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -8350,6 +10080,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 498000,
+        "psf": 458,
+        "sales": 3
+      },
+      "5room": {
+        "price": 728000,
+        "psf": 564,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8394,6 +10136,18 @@
       "5room": 26,
       "exec": 52
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 608000,
+        "psf": 475,
+        "sales": 1
+      },
+      "exec": {
+        "price": 770000,
+        "psf": 511,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -8437,6 +10191,18 @@
       "5room": 26,
       "exec": 52
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 660000,
+        "psf": 507,
+        "sales": 1
+      },
+      "exec": {
+        "price": 799999,
+        "psf": 523,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -8479,6 +10245,13 @@
     "sold_units_by_type": {
       "5room": 26,
       "exec": 52
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 850000,
+        "psf": 560,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8524,6 +10297,13 @@
       "3room": 108,
       "studio_apartment": 117
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 642,
+        "sales": 15
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -8566,6 +10346,18 @@
     "sold_units_by_type": {
       "3room": 30,
       "4room": 82
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 509000,
+        "psf": 695,
+        "sales": 2
+      },
+      "4room": {
+        "price": 595000,
+        "psf": 594,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -8610,6 +10402,13 @@
       "3room": 15,
       "4room": 75
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 609,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -8652,6 +10451,18 @@
     "sold_units_by_type": {
       "3room": 15,
       "4room": 75
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 506888,
+        "psf": 693,
+        "sales": 1
+      },
+      "4room": {
+        "price": 623444,
+        "psf": 623,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -8696,6 +10507,18 @@
       "3room": 30,
       "4room": 90
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 495000,
+        "psf": 676,
+        "sales": 3
+      },
+      "4room": {
+        "price": 624000,
+        "psf": 623,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -8738,6 +10561,18 @@
     "sold_units_by_type": {
       "3room": 30,
       "4room": 90
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 477500,
+        "psf": 652,
+        "sales": 2
+      },
+      "4room": {
+        "price": 610000,
+        "psf": 609,
+        "sales": 13
+      }
     },
     "nearest_stations": [
       {
@@ -8782,6 +10617,18 @@
       "3room": 30,
       "4room": 60
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 485000,
+        "psf": 663,
+        "sales": 1
+      },
+      "4room": {
+        "price": 615500,
+        "psf": 615,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -8823,6 +10670,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 613500,
+        "psf": 613,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -8868,6 +10722,23 @@
       "5room": 71,
       "exec": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 537,
+        "sales": 3
+      },
+      "5room": {
+        "price": 619000,
+        "psf": 514,
+        "sales": 2
+      },
+      "exec": {
+        "price": 752000,
+        "psf": 525,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -8911,6 +10782,13 @@
       "4room": 44,
       "5room": 43,
       "exec": 28
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 685000,
+        "psf": 490,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8956,6 +10834,23 @@
       "5room": 29,
       "exec": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 537,
+        "sales": 1
+      },
+      "5room": {
+        "price": 587500,
+        "psf": 496,
+        "sales": 2
+      },
+      "exec": {
+        "price": 689000,
+        "psf": 489,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "fajar",
@@ -8999,6 +10894,23 @@
       "4room": 30,
       "5room": 56,
       "exec": 13
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 512000,
+        "psf": 514,
+        "sales": 2
+      },
+      "5room": {
+        "price": 604000,
+        "psf": 496,
+        "sales": 4
+      },
+      "exec": {
+        "price": 712500,
+        "psf": 509,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9044,6 +10956,23 @@
       "5room": 56,
       "exec": 13
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 512500,
+        "psf": 514,
+        "sales": 2
+      },
+      "5room": {
+        "price": 590000,
+        "psf": 498,
+        "sales": 3
+      },
+      "exec": {
+        "price": 700000,
+        "psf": 500,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9087,6 +11016,23 @@
       "4room": 44,
       "5room": 29,
       "exec": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 514000,
+        "psf": 531,
+        "sales": 4
+      },
+      "5room": {
+        "price": 607500,
+        "psf": 513,
+        "sales": 2
+      },
+      "exec": {
+        "price": 705888,
+        "psf": 497,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9132,6 +11078,18 @@
       "5room": 43,
       "exec": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 499000,
+        "psf": 515,
+        "sales": 4
+      },
+      "exec": {
+        "price": 700000,
+        "psf": 500,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9175,6 +11133,18 @@
       "4room": 31,
       "5room": 71,
       "exec": 14
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 488000,
+        "psf": 504,
+        "sales": 3
+      },
+      "5room": {
+        "price": 580000,
+        "psf": 490,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9220,6 +11190,13 @@
       "5room": 54,
       "exec": 22
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 595000,
+        "psf": 503,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9264,6 +11241,18 @@
       "5room": 54,
       "exec": 22
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 560000,
+        "psf": 473,
+        "sales": 3
+      },
+      "exec": {
+        "price": 739644,
+        "psf": 537,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9306,6 +11295,13 @@
     "sold_units_by_type": {
       "4room": 45,
       "exec": 15
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 710000,
+        "psf": 528,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9350,6 +11346,18 @@
       "4room": 39,
       "5room": 47
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 526,
+        "sales": 3
+      },
+      "5room": {
+        "price": 570000,
+        "psf": 481,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9392,6 +11400,13 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 47
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 541,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9437,6 +11452,18 @@
       "5room": 20,
       "exec": 36
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 580000,
+        "psf": 481,
+        "sales": 1
+      },
+      "exec": {
+        "price": 712500,
+        "psf": 530,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9481,6 +11508,13 @@
       "5room": 20,
       "exec": 36
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 669444,
+        "psf": 491,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9523,6 +11557,18 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 47
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 520,
+        "sales": 1
+      },
+      "5room": {
+        "price": 595000,
+        "psf": 503,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9567,6 +11613,7 @@
       "4room": 39,
       "5room": 47
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "segar",
@@ -9609,6 +11656,18 @@
     "sold_units_by_type": {
       "4room": 45,
       "exec": 15
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 517500,
+        "psf": 528,
+        "sales": 2
+      },
+      "exec": {
+        "price": 694000,
+        "psf": 516,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9654,6 +11713,18 @@
       "5room": 54,
       "exec": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 502000,
+        "psf": 512,
+        "sales": 1
+      },
+      "5room": {
+        "price": 595000,
+        "psf": 503,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9698,6 +11769,18 @@
       "5room": 54,
       "exec": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 521,
+        "sales": 1
+      },
+      "5room": {
+        "price": 500000,
+        "psf": 422,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9740,6 +11823,18 @@
     "sold_units_by_type": {
       "3room": 110,
       "4room": 56
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 500800,
+        "psf": 694,
+        "sales": 11
+      },
+      "4room": {
+        "price": 577500,
+        "psf": 579,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -9784,6 +11879,18 @@
       "3room": 42,
       "4room": 84
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 501500,
+        "psf": 695,
+        "sales": 4
+      },
+      "4room": {
+        "price": 601500,
+        "psf": 604,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9826,6 +11933,18 @@
     "sold_units_by_type": {
       "3room": 42,
       "4room": 56
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475944,
+        "psf": 660,
+        "sales": 4
+      },
+      "4room": {
+        "price": 569000,
+        "psf": 572,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9870,6 +11989,13 @@
       "2room": 115,
       "3room": 23
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 359000,
+        "psf": 710,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -9912,6 +12038,18 @@
     "sold_units_by_type": {
       "4room": 126,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 579000,
+        "psf": 527,
+        "sales": 4
+      },
+      "5room": {
+        "price": 815944,
+        "psf": 611,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9957,6 +12095,18 @@
       "4room": 132,
       "5room": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 548500,
+        "psf": 495,
+        "sales": 8
+      },
+      "5room": {
+        "price": 648888,
+        "psf": 486,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -9999,6 +12149,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "exec": 132
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 890000,
+        "psf": 586,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -10044,6 +12201,18 @@
       "4room": 56,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 510,
+        "sales": 4
+      },
+      "5room": {
+        "price": 760000,
+        "psf": 574,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -10087,6 +12256,18 @@
     "sold_units_by_type": {
       "4room": 131,
       "5room": 50
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 508,
+        "sales": 3
+      },
+      "5room": {
+        "price": 690000,
+        "psf": 521,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10132,6 +12313,18 @@
       "4room": 78,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 524,
+        "sales": 1
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 522,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -10175,6 +12368,18 @@
       "4room": 45,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 483,
+        "sales": 1
+      },
+      "5room": {
+        "price": 696888,
+        "psf": 535,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -10216,6 +12421,13 @@
     "total_dwelling_units": 138,
     "sold_units_by_type": {
       "4room": 138
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 517000,
+        "psf": 532,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -10259,6 +12471,13 @@
     "sold_units_by_type": {
       "4room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 537,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -10300,6 +12519,13 @@
     "total_dwelling_units": 150,
     "sold_units_by_type": {
       "4room": 150
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 551,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -10344,6 +12570,18 @@
       "4room": 60,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 478,
+        "sales": 3
+      },
+      "5room": {
+        "price": 650000,
+        "psf": 503,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -10386,6 +12624,18 @@
     "sold_units_by_type": {
       "4room": 68,
       "5room": 26
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 530,
+        "sales": 1
+      },
+      "5room": {
+        "price": 600000,
+        "psf": 465,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10431,6 +12681,13 @@
       "5room": 28,
       "exec": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 514,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -10473,6 +12730,18 @@
     "sold_units_by_type": {
       "4room": 34,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 465,
+        "sales": 1
+      },
+      "5room": {
+        "price": 645000,
+        "psf": 491,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10517,6 +12786,18 @@
       "4room": 46,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 557000,
+        "psf": 502,
+        "sales": 1
+      },
+      "5room": {
+        "price": 620000,
+        "psf": 468,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -10559,6 +12840,18 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 57
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 548444,
+        "psf": 500,
+        "sales": 2
+      },
+      "5room": {
+        "price": 608000,
+        "psf": 467,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10603,6 +12896,18 @@
       "4room": 58,
       "5room": 43
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 487,
+        "sales": 2
+      },
+      "5room": {
+        "price": 723000,
+        "psf": 517,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -10645,6 +12950,13 @@
     "sold_units_by_type": {
       "4room": 65,
       "5room": 54
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 647444,
+        "psf": 497,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10690,6 +13002,23 @@
       "5room": 32,
       "exec": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 561500,
+        "psf": 506,
+        "sales": 2
+      },
+      "5room": {
+        "price": 668888,
+        "psf": 505,
+        "sales": 1
+      },
+      "exec": {
+        "price": 770000,
+        "psf": 500,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -10733,6 +13062,18 @@
       "4room": 46,
       "5room": 46,
       "exec": 19
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 559000,
+        "psf": 504,
+        "sales": 2
+      },
+      "5room": {
+        "price": 718000,
+        "psf": 551,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10779,6 +13120,23 @@
       "5room": 32,
       "exec": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 556500,
+        "psf": 504,
+        "sales": 2
+      },
+      "5room": {
+        "price": 665000,
+        "psf": 502,
+        "sales": 1
+      },
+      "exec": {
+        "price": 770000,
+        "psf": 497,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -10822,6 +13180,18 @@
       "4room": 35,
       "5room": 46,
       "exec": 19
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 519,
+        "sales": 3
+      },
+      "exec": {
+        "price": 925000,
+        "psf": 609,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10868,6 +13238,18 @@
       "5room": 32,
       "exec": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 523,
+        "sales": 1
+      },
+      "5room": {
+        "price": 681944,
+        "psf": 513,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -10911,6 +13293,18 @@
     "sold_units_by_type": {
       "4room": 34,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 528000,
+        "psf": 481,
+        "sales": 3
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 522,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10957,6 +13351,13 @@
       "5room": 32,
       "exec": 20
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 703333,
+        "psf": 540,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -11000,6 +13401,18 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 478,
+        "sales": 1
+      },
+      "5room": {
+        "price": 607500,
+        "psf": 466,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11046,6 +13459,23 @@
       "5room": 32,
       "exec": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 528,
+        "sales": 3
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 551,
+        "sales": 3
+      },
+      "exec": {
+        "price": 924000,
+        "psf": 598,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -11088,6 +13518,13 @@
     "total_dwelling_units": 86,
     "sold_units_by_type": {
       "exec": 86
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 845000,
+        "psf": 549,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11134,6 +13571,23 @@
       "5room": 27,
       "exec": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 546944,
+        "psf": 493,
+        "sales": 2
+      },
+      "5room": {
+        "price": 670888,
+        "psf": 515,
+        "sales": 1
+      },
+      "exec": {
+        "price": 945000,
+        "psf": 605,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -11178,6 +13632,18 @@
       "4room": 54,
       "5room": 22,
       "exec": 44
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 689444,
+        "psf": 534,
+        "sales": 2
+      },
+      "exec": {
+        "price": 989000,
+        "psf": 647,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11224,6 +13690,13 @@
       "5room": 27,
       "exec": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 573000,
+        "psf": 517,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -11266,6 +13739,13 @@
     "total_dwelling_units": 108,
     "sold_units_by_type": {
       "exec": 108
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 923000,
+        "psf": 604,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -11311,6 +13791,18 @@
       "4room": 56,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550888,
+        "psf": 512,
+        "sales": 1
+      },
+      "5room": {
+        "price": 775000,
+        "psf": 590,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -11354,6 +13846,13 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 61
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 807500,
+        "psf": 623,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11399,6 +13898,18 @@
       "4room": 56,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 576,
+        "sales": 3
+      },
+      "5room": {
+        "price": 750000,
+        "psf": 573,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -11442,6 +13953,18 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 73
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 578888,
+        "psf": 532,
+        "sales": 1
+      },
+      "5room": {
+        "price": 840000,
+        "psf": 650,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11487,6 +14010,18 @@
       "4room": 56,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 567,
+        "sales": 2
+      },
+      "5room": {
+        "price": 751444,
+        "psf": 572,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -11530,6 +14065,18 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 73
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 625944,
+        "psf": 582,
+        "sales": 2
+      },
+      "5room": {
+        "price": 900000,
+        "psf": 697,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11575,6 +14122,13 @@
       "4room": 56,
       "5room": 63
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 571000,
+        "psf": 530,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -11618,6 +14172,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 61
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 594000,
+        "psf": 549,
+        "sales": 2
+      },
+      "5room": {
+        "price": 831500,
+        "psf": 644,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -11663,6 +14229,18 @@
       "4room": 56,
       "5room": 63
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 608444,
+        "psf": 560,
+        "sales": 2
+      },
+      "5room": {
+        "price": 825000,
+        "psf": 628,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -11705,6 +14283,13 @@
     "total_dwelling_units": 94,
     "sold_units_by_type": {
       "exec": 94
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 975000,
+        "psf": 647,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11749,6 +14334,13 @@
     "sold_units_by_type": {
       "exec": 94
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1068000,
+        "psf": 699,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -11791,6 +14383,13 @@
     "total_dwelling_units": 94,
     "sold_units_by_type": {
       "exec": 94
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 945000,
+        "psf": 623,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -11836,6 +14435,13 @@
       "4room": 57,
       "5room": 83
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 800000,
+        "psf": 619,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -11880,6 +14486,18 @@
       "4room": 64,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 617944,
+        "psf": 624,
+        "sales": 4
+      },
+      "5room": {
+        "price": 722000,
+        "psf": 599,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -11922,6 +14540,18 @@
     "sold_units_by_type": {
       "4room": 64,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 616500,
+        "psf": 623,
+        "sales": 4
+      },
+      "5room": {
+        "price": 705000,
+        "psf": 585,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11966,6 +14596,18 @@
       "4room": 16,
       "5room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 621,
+        "sales": 2
+      },
+      "5room": {
+        "price": 706944,
+        "psf": 586,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -12008,6 +14650,18 @@
     "sold_units_by_type": {
       "4room": 61,
       "5room": 31
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 601,
+        "sales": 8
+      },
+      "5room": {
+        "price": 718000,
+        "psf": 596,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12052,6 +14706,18 @@
       "4room": 64,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 621000,
+        "psf": 627,
+        "sales": 5
+      },
+      "5room": {
+        "price": 706000,
+        "psf": 586,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -12094,6 +14760,18 @@
     "sold_units_by_type": {
       "2room": 64,
       "3room": 48
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 355000,
+        "psf": 702,
+        "sales": 7
+      },
+      "3room": {
+        "price": 487444,
+        "psf": 676,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -12141,6 +14819,18 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 370000,
+        "psf": 731,
+        "sales": 3
+      },
+      "3room": {
+        "price": 491944,
+        "psf": 682,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -12183,6 +14873,18 @@
     "sold_units_by_type": {
       "3room": 34,
       "4room": 68
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 507500,
+        "psf": 704,
+        "sales": 2
+      },
+      "4room": {
+        "price": 571500,
+        "psf": 577,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12227,6 +14929,18 @@
       "3room": 51,
       "4room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 510000,
+        "psf": 707,
+        "sales": 7
+      },
+      "4room": {
+        "price": 616000,
+        "psf": 622,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -12269,6 +14983,18 @@
     "sold_units_by_type": {
       "4room": 32,
       "5room": 81
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 636,
+        "sales": 3
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 547,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12313,6 +15039,18 @@
       "4room": 32,
       "5room": 81
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 612888,
+        "psf": 619,
+        "sales": 5
+      },
+      "5room": {
+        "price": 743944,
+        "psf": 614,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -12355,6 +15093,18 @@
     "sold_units_by_type": {
       "3room": 34,
       "4room": 85
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 666,
+        "sales": 5
+      },
+      "4room": {
+        "price": 620000,
+        "psf": 626,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -12399,6 +15149,18 @@
       "4room": 65,
       "5room": 51
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 608000,
+        "psf": 614,
+        "sales": 5
+      },
+      "5room": {
+        "price": 745444,
+        "psf": 613,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "segar",
@@ -12440,6 +15202,13 @@
     "total_dwelling_units": 73,
     "sold_units_by_type": {
       "4room": 73
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 664,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -12483,6 +15252,13 @@
     "total_dwelling_units": 78,
     "sold_units_by_type": {
       "4room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 601000,
+        "psf": 614,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -12528,6 +15304,18 @@
       "4room": 94,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 806444,
+        "psf": 757,
+        "sales": 2
+      },
+      "5room": {
+        "price": 890944,
+        "psf": 684,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -12571,6 +15359,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 108
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 745000,
+        "psf": 699,
+        "sales": 2
+      },
+      "5room": {
+        "price": 959000,
+        "psf": 739,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -12616,6 +15416,18 @@
       "4room": 48,
       "5room": 116
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 710000,
+        "psf": 666,
+        "sales": 1
+      },
+      "5room": {
+        "price": 940000,
+        "psf": 722,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -12660,6 +15472,18 @@
       "4room": 48,
       "5room": 116
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 750000,
+        "psf": 704,
+        "sales": 1
+      },
+      "5room": {
+        "price": 880000,
+        "psf": 681,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -12703,6 +15527,13 @@
     "sold_units_by_type": {
       "exec": 126
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 928000,
+        "psf": 667,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -12745,6 +15576,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "5room": 80
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 760000,
+        "psf": 642,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -12790,6 +15628,18 @@
       "4room": 91,
       "5room": 81
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 569444,
+        "psf": 588,
+        "sales": 4
+      },
+      "5room": {
+        "price": 719000,
+        "psf": 604,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -12832,6 +15682,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "5room": 80
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 698888,
+        "psf": 590,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12877,6 +15734,18 @@
       "4room": 90,
       "5room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560888,
+        "psf": 579,
+        "sales": 1
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 603,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -12920,6 +15789,13 @@
     "sold_units_by_type": {
       "4room": 43,
       "5room": 80
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 546000,
+        "psf": 564,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12965,6 +15841,18 @@
       "4room": 90,
       "5room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 568,
+        "sales": 3
+      },
+      "5room": {
+        "price": 685000,
+        "psf": 579,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -13008,6 +15896,18 @@
     "sold_units_by_type": {
       "4room": 43,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 588,
+        "sales": 1
+      },
+      "5room": {
+        "price": 678000,
+        "psf": 567,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -13053,6 +15953,18 @@
       "4room": 90,
       "5room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 552,
+        "sales": 4
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 569,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -13095,6 +16007,13 @@
     "total_dwelling_units": 117,
     "sold_units_by_type": {
       "4room": 117
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 552500,
+        "psf": 584,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -13139,6 +16058,13 @@
     "sold_units_by_type": {
       "exec": 80
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 882500,
+        "psf": 631,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -13181,6 +16107,13 @@
     "total_dwelling_units": 117,
     "sold_units_by_type": {
       "4room": 117
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 575,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -13226,6 +16159,13 @@
       "4room": 57,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 578,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -13269,6 +16209,18 @@
     "sold_units_by_type": {
       "4room": 57,
       "5room": 38
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 532000,
+        "psf": 549,
+        "sales": 3
+      },
+      "5room": {
+        "price": 710888,
+        "psf": 595,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13314,6 +16266,18 @@
       "4room": 46,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 541500,
+        "psf": 556,
+        "sales": 2
+      },
+      "5room": {
+        "price": 615000,
+        "psf": 519,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -13357,6 +16321,18 @@
     "sold_units_by_type": {
       "4room": 41,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538000,
+        "psf": 549,
+        "sales": 3
+      },
+      "5room": {
+        "price": 590000,
+        "psf": 498,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13402,6 +16378,18 @@
       "4room": 41,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 519444,
+        "psf": 533,
+        "sales": 2
+      },
+      "5room": {
+        "price": 655000,
+        "psf": 553,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -13445,6 +16433,13 @@
     "sold_units_by_type": {
       "4room": 21,
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 615000,
+        "psf": 515,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -13490,6 +16485,18 @@
       "4room": 125,
       "5room": 109
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 578000,
+        "psf": 597,
+        "sales": 11
+      },
+      "5room": {
+        "price": 672000,
+        "psf": 568,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -13533,6 +16540,18 @@
     "sold_units_by_type": {
       "4room": 126,
       "5room": 108
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 614,
+        "sales": 7
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 600,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13578,6 +16597,18 @@
       "4room": 126,
       "5room": 108
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 586000,
+        "psf": 592,
+        "sales": 8
+      },
+      "5room": {
+        "price": 670000,
+        "psf": 566,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -13621,6 +16652,18 @@
     "sold_units_by_type": {
       "4room": 121,
       "5room": 112
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 602888,
+        "psf": 614,
+        "sales": 11
+      },
+      "5room": {
+        "price": 725000,
+        "psf": 612,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -13666,6 +16709,18 @@
       "4room": 122,
       "5room": 112
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 557,
+        "sales": 3
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 600,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -13709,6 +16764,18 @@
     "sold_units_by_type": {
       "4room": 121,
       "5room": 111
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 577,
+        "sales": 7
+      },
+      "5room": {
+        "price": 727500,
+        "psf": 614,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13755,6 +16822,7 @@
       "1room": 109,
       "2room": 54
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bukit-panjang",
@@ -13800,6 +16868,7 @@
       "1room": 114,
       "2room": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "senja",
@@ -13845,6 +16914,23 @@
       "3room": 47,
       "4room": 24
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 395000,
+        "psf": 781,
+        "sales": 5
+      },
+      "3room": {
+        "price": 544500,
+        "psf": 755,
+        "sales": 2
+      },
+      "4room": {
+        "price": 660000,
+        "psf": 659,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -13888,6 +16974,13 @@
     "sold_units_by_type": {
       "4room": 118
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 678000,
+        "psf": 677,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -13930,6 +17023,13 @@
     "total_dwelling_units": 118,
     "sold_units_by_type": {
       "4room": 118
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 683800,
+        "psf": 683,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -13976,6 +17076,23 @@
       "3room": 47,
       "4room": 24
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 400000,
+        "psf": 791,
+        "sales": 7
+      },
+      "3room": {
+        "price": 526888,
+        "psf": 731,
+        "sales": 4
+      },
+      "4room": {
+        "price": 637500,
+        "psf": 637,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -14020,6 +17137,13 @@
       "2room": 25,
       "4room": 44,
       "studio_apartment": 107
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 629,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -14066,6 +17190,13 @@
       "4room": 44,
       "studio_apartment": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 627000,
+        "psf": 626,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -14109,6 +17240,18 @@
     "sold_units_by_type": {
       "4room": 95,
       "5room": 126
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 665500,
+        "psf": 668,
+        "sales": 8
+      },
+      "5room": {
+        "price": 808888,
+        "psf": 671,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -14154,6 +17297,18 @@
       "4room": 130,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 649000,
+        "psf": 648,
+        "sales": 18
+      },
+      "5room": {
+        "price": 800000,
+        "psf": 664,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -14198,6 +17353,18 @@
       "2room": 112,
       "3room": 112
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 380000,
+        "psf": 767,
+        "sales": 6
+      },
+      "3room": {
+        "price": 535000,
+        "psf": 742,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -14241,6 +17408,13 @@
     "sold_units_by_type": {
       "4room": 171
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 666,
+        "sales": 17
+      }
+    },
     "nearest_stations": [
       {
         "id": "senja",
@@ -14283,6 +17457,13 @@
     "total_dwelling_units": 182,
     "sold_units_by_type": {
       "4room": 182
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 661444,
+        "psf": 668,
+        "sales": 14
+      }
     },
     "nearest_stations": [
       {
@@ -14328,6 +17509,7 @@
       "4room": 106,
       "5room": 124
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14373,6 +17555,7 @@
       "3room": 68,
       "4room": 148
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14418,6 +17601,7 @@
       "3room": 17,
       "4room": 66
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14462,6 +17646,7 @@
       "4room": 80,
       "5room": 21
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14506,6 +17691,7 @@
       "4room": 57,
       "5room": 58
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14551,6 +17737,7 @@
       "1room": 101,
       "2room": 101
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14594,6 +17781,7 @@
       "2room": 234,
       "3room": 70
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14638,6 +17826,7 @@
       "3room": 35,
       "4room": 68
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14682,6 +17871,18 @@
       "4room": 17,
       "5room": 49,
       "exec": 38
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 695944,
+        "psf": 582,
+        "sales": 2
+      },
+      "exec": {
+        "price": 868888,
+        "psf": 621,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14728,6 +17929,18 @@
       "5room": 48,
       "exec": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 562,
+        "sales": 1
+      },
+      "5room": {
+        "price": 642500,
+        "psf": 542,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14773,6 +17986,18 @@
       "5room": 48,
       "exec": 38
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 660000,
+        "psf": 557,
+        "sales": 1
+      },
+      "exec": {
+        "price": 780000,
+        "psf": 557,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14816,6 +18041,18 @@
     "sold_units_by_type": {
       "5room": 36,
       "exec": 38
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 710888,
+        "psf": 600,
+        "sales": 1
+      },
+      "exec": {
+        "price": 838000,
+        "psf": 599,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -14862,6 +18099,18 @@
       "5room": 47,
       "exec": 38
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 637500,
+        "psf": 536,
+        "sales": 6
+      },
+      "exec": {
+        "price": 864000,
+        "psf": 617,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14907,6 +18156,18 @@
       "5room": 47,
       "exec": 38
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 630000,
+        "psf": 532,
+        "sales": 2
+      },
+      "exec": {
+        "price": 853888,
+        "psf": 610,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jelapang",
@@ -14950,6 +18211,18 @@
     "sold_units_by_type": {
       "5room": 36,
       "exec": 38
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 682500,
+        "psf": 576,
+        "sales": 2
+      },
+      "exec": {
+        "price": 765000,
+        "psf": 547,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {

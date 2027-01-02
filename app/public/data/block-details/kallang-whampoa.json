@@ -14,6 +14,18 @@
       "4room": 1,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 640,
+        "sales": 7
+      },
+      "5room": {
+        "price": 912000,
+        "psf": 554,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "nicoll-highway",
@@ -58,6 +70,13 @@
       "3room": 106,
       "4room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 712,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mountbatten",
@@ -101,6 +120,7 @@
     "rental_units_by_type": {
       "2room": 176
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -143,6 +163,13 @@
     "sold_units_by_type": {
       "4room": 154
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 566,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -168,6 +195,7 @@
     "rental_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "novena",
@@ -202,6 +230,13 @@
       "3room": 180,
       "4room": 26,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 520000,
+        "psf": 721,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -248,6 +283,23 @@
       "5room": 96,
       "exec": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 778000,
+        "psf": 688,
+        "sales": 1
+      },
+      "5room": {
+        "price": 930000,
+        "psf": 665,
+        "sales": 4
+      },
+      "exec": {
+        "price": 1000000,
+        "psf": 659,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mountbatten",
@@ -291,6 +343,7 @@
     "rental_units_by_type": {
       "1room": 224
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -333,6 +386,7 @@
     "sold_units_by_type": {
       "4room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -365,6 +419,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 544,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -399,6 +460,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 829000,
+        "psf": 653,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -432,6 +500,13 @@
     "sold_units_by_type": {
       "4room": 128
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 547500,
+        "psf": 541,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -455,6 +530,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "3room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 613888,
+        "psf": 634,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -498,6 +580,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 501000,
+        "psf": 511,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -530,6 +619,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 820000,
+        "psf": 646,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -564,6 +660,13 @@
     "sold_units_by_type": {
       "4room": 198
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568444,
+        "psf": 562,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -587,6 +690,13 @@
     "total_dwelling_units": 36,
     "sold_units_by_type": {
       "3room": 36
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 610000,
+        "psf": 766,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -620,6 +730,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 852500,
+        "psf": 671,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -655,6 +772,18 @@
       "4room": 48,
       "5room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 709444,
+        "psf": 640,
+        "sales": 2
+      },
+      "5room": {
+        "price": 939500,
+        "psf": 644,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -679,6 +808,13 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 788000,
+        "psf": 672,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -712,6 +848,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "4room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 599,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -747,6 +890,18 @@
       "4room": 48,
       "5room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 709444,
+        "psf": 640,
+        "sales": 2
+      },
+      "5room": {
+        "price": 880000,
+        "psf": 606,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -771,6 +926,18 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 50
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 888000,
+        "psf": 757,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1134000,
+        "psf": 758,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -815,6 +982,18 @@
       "4room": 65,
       "5room": 47
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 728888,
+        "psf": 670,
+        "sales": 1
+      },
+      "5room": {
+        "price": 968888,
+        "psf": 750,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -857,6 +1036,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 907500,
+        "psf": 562,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -881,6 +1067,18 @@
     "sold_units_by_type": {
       "3room": 120,
       "4room": 155
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 643888,
+        "psf": 808,
+        "sales": 5
+      },
+      "4room": {
+        "price": 830000,
+        "psf": 741,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -915,6 +1113,13 @@
     "sold_units_by_type": {
       "4room": 97
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 623,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -948,6 +1153,13 @@
     "sold_units_by_type": {
       "exec": 68
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 907500,
+        "psf": 562,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -972,6 +1184,18 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 692500,
+        "psf": 590,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1115000,
+        "psf": 740,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1007,6 +1231,18 @@
       "4room": 48,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 687500,
+        "psf": 620,
+        "sales": 2
+      },
+      "5room": {
+        "price": 915000,
+        "psf": 634,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -1031,6 +1267,18 @@
     "sold_units_by_type": {
       "3room": 140,
       "4room": 155
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 608888,
+        "psf": 764,
+        "sales": 3
+      },
+      "4room": {
+        "price": 815000,
+        "psf": 721,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1074,6 +1322,13 @@
     "sold_units_by_type": {
       "exec": 75
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 970000,
+        "psf": 600,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -1099,6 +1354,23 @@
       "3room": 8,
       "4room": 104,
       "5room": 28
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 607,
+        "sales": 1
+      },
+      "4room": {
+        "price": 750000,
+        "psf": 679,
+        "sales": 9
+      },
+      "5room": {
+        "price": 985000,
+        "psf": 715,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1133,6 +1405,18 @@
     "sold_units_by_type": {
       "4room": 87,
       "5room": 87
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 938000,
+        "psf": 958,
+        "sales": 7
+      },
+      "5room": {
+        "price": 1200000,
+        "psf": 937,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1177,6 +1461,18 @@
       "4room": 116,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 942444,
+        "psf": 964,
+        "sales": 8
+      },
+      "5room": {
+        "price": 1200000,
+        "psf": 937,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1219,6 +1515,18 @@
     "sold_units_by_type": {
       "4room": 68,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 779000,
+        "psf": 696,
+        "sales": 4
+      },
+      "5room": {
+        "price": 975000,
+        "psf": 749,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1263,6 +1571,18 @@
       "4room": 53,
       "5room": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 697500,
+        "psf": 638,
+        "sales": 2
+      },
+      "5room": {
+        "price": 895000,
+        "psf": 676,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1287,6 +1607,18 @@
     "sold_units_by_type": {
       "3room": 71,
       "4room": 149
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 862500,
+        "psf": 1178,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1090000,
+        "psf": 1089,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -1331,6 +1663,18 @@
       "3room": 70,
       "4room": 114
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 832500,
+        "psf": 1137,
+        "sales": 4
+      },
+      "4room": {
+        "price": 1100000,
+        "psf": 1099,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1374,6 +1718,18 @@
       "3room": 71,
       "4room": 149
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 812000,
+        "psf": 1109,
+        "sales": 11
+      },
+      "4room": {
+        "price": 1050000,
+        "psf": 1049,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1416,6 +1772,18 @@
     "sold_units_by_type": {
       "4room": 116,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 868500,
+        "psf": 897,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1043888,
+        "psf": 890,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1462,6 +1830,18 @@
       "5room": 98,
       "exec": 26
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 998000,
+        "psf": 706,
+        "sales": 5
+      },
+      "exec": {
+        "price": 1128000,
+        "psf": 743,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "katong-park",
@@ -1504,6 +1884,13 @@
     "sold_units_by_type": {
       "4room": 114
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 563000,
+        "psf": 623,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1537,6 +1924,13 @@
     "sold_units_by_type": {
       "3room": 276,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 612,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -1580,6 +1974,13 @@
     "sold_units_by_type": {
       "exec": 102
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1180000,
+        "psf": 728,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1604,6 +2005,18 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 38
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 730000,
+        "psf": 658,
+        "sales": 1
+      },
+      "5room": {
+        "price": 874500,
+        "psf": 669,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1630,6 +2043,7 @@
       "4room": 12,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kallang",
@@ -1663,6 +2077,13 @@
     "sold_units_by_type": {
       "3room": 4,
       "4room": 128
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 706500,
+        "psf": 768,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1707,6 +2128,13 @@
       "4room": 44,
       "5room": 35
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 845000,
+        "psf": 638,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1730,6 +2158,13 @@
     "total_dwelling_units": 50,
     "sold_units_by_type": {
       "4room": 50
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 767500,
+        "psf": 676,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1756,6 +2191,18 @@
       "3room": 27,
       "4room": 37,
       "5room": 28
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 545000,
+        "psf": 791,
+        "sales": 1
+      },
+      "5room": {
+        "price": 985444,
+        "psf": 728,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1800,6 +2247,18 @@
       "4room": 49,
       "5room": 47
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 742400,
+        "psf": 648,
+        "sales": 4
+      },
+      "5room": {
+        "price": 930000,
+        "psf": 697,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1823,6 +2282,13 @@
     "total_dwelling_units": 86,
     "sold_units_by_type": {
       "4room": 86
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 740000,
+        "psf": 661,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1858,6 +2324,13 @@
       "4room": 35,
       "5room": 50
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 930000,
+        "psf": 681,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1881,6 +2354,13 @@
     "total_dwelling_units": 198,
     "sold_units_by_type": {
       "4room": 198
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1100000,
+        "psf": 1099,
+        "sales": 23
+      }
     },
     "nearest_stations": [
       {
@@ -1915,6 +2395,13 @@
     "sold_units_by_type": {
       "3room": 34,
       "4room": 170
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1057500,
+        "psf": 1056,
+        "sales": 14
+      }
     },
     "nearest_stations": [
       {
@@ -1952,6 +2439,18 @@
       "4room": 81,
       "studio_apartment": 42
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 765000,
+        "psf": 1045,
+        "sales": 3
+      },
+      "4room": {
+        "price": 1095000,
+        "psf": 1094,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -1987,6 +2486,18 @@
       "3room": 54,
       "4room": 27,
       "studio_apartment": 71
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 736000,
+        "psf": 1006,
+        "sales": 3
+      },
+      "4room": {
+        "price": 988000,
+        "psf": 987,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2031,6 +2542,7 @@
       "4room": 38,
       "5room": 25
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kallang",
@@ -2065,6 +2577,13 @@
       "4room": 40,
       "5room": 35
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 822500,
+        "psf": 581,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -2089,6 +2608,13 @@
     "sold_units_by_type": {
       "4room": 18,
       "5room": 80
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 912000,
+        "psf": 631,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2115,6 +2641,7 @@
       "3room": 56,
       "4room": 58
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kallang",
@@ -2148,6 +2675,13 @@
     "sold_units_by_type": {
       "3room": 29,
       "4room": 100
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 835000,
+        "psf": 1124,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2183,6 +2717,18 @@
       "3room": 90,
       "4room": 114
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 650000,
+        "psf": 901,
+        "sales": 7
+      },
+      "4room": {
+        "price": 890000,
+        "psf": 889,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -2207,6 +2753,18 @@
     "sold_units_by_type": {
       "3room": 84,
       "4room": 90
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 670000,
+        "psf": 929,
+        "sales": 13
+      },
+      "4room": {
+        "price": 887500,
+        "psf": 887,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -2242,6 +2800,18 @@
       "3room": 87,
       "4room": 116
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 598500,
+        "psf": 830,
+        "sales": 8
+      },
+      "4room": {
+        "price": 830000,
+        "psf": 829,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -2276,6 +2846,18 @@
       "3room": 58,
       "4room": 116
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 650000,
+        "psf": 901,
+        "sales": 10
+      },
+      "4room": {
+        "price": 853000,
+        "psf": 852,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -2309,6 +2891,18 @@
     "sold_units_by_type": {
       "4room": 68,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 708,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1009000,
+        "psf": 746,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2352,6 +2946,18 @@
     "sold_units_by_type": {
       "3room": 58,
       "4room": 116
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 657500,
+        "psf": 985,
+        "sales": 4
+      },
+      "4room": {
+        "price": 871500,
+        "psf": 900,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2397,6 +3003,18 @@
       "3room": 88,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 728888,
+        "psf": 657,
+        "sales": 1
+      },
+      "4room": {
+        "price": 888888,
+        "psf": 671,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "katong-park",
@@ -2438,6 +3056,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 832500,
+        "psf": 678,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2482,6 +3107,7 @@
     "sold_units_by_type": {
       "4room": 10
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -2515,6 +3141,13 @@
     "sold_units_by_type": {
       "3room": 130,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 459444,
+        "psf": 647,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2560,6 +3193,18 @@
       "4room": 72,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 665000,
+        "psf": 719,
+        "sales": 3
+      },
+      "5room": {
+        "price": 936000,
+        "psf": 669,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -2602,6 +3247,18 @@
     "sold_units_by_type": {
       "4room": 96,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 710000,
+        "psf": 637,
+        "sales": 4
+      },
+      "5room": {
+        "price": 965000,
+        "psf": 714,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2647,6 +3304,18 @@
       "4room": 72,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 644000,
+        "psf": 712,
+        "sales": 1
+      },
+      "5room": {
+        "price": 900000,
+        "psf": 643,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -2689,6 +3358,18 @@
     "sold_units_by_type": {
       "3room": 80,
       "4room": 42
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 490000,
+        "psf": 711,
+        "sales": 9
+      },
+      "4room": {
+        "price": 710000,
+        "psf": 744,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2733,6 +3414,18 @@
       "3room": 40,
       "4room": 40
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 513888,
+        "psf": 746,
+        "sales": 1
+      },
+      "4room": {
+        "price": 720000,
+        "psf": 704,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -2775,6 +3468,18 @@
     "sold_units_by_type": {
       "4room": 116,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 864000,
+        "psf": 892,
+        "sales": 6
+      },
+      "5room": {
+        "price": 955000,
+        "psf": 807,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2819,6 +3524,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 886500,
+        "psf": 686,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -2852,6 +3564,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 57
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 866500,
+        "psf": 789,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1045000,
+        "psf": 796,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2896,6 +3620,18 @@
       "3room": 86,
       "4room": 44,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 741444,
+        "psf": 669,
+        "sales": 4
+      },
+      "4room": {
+        "price": 881500,
+        "psf": 635,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2945,6 +3681,23 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 502944,
+        "psf": 697,
+        "sales": 2
+      },
+      "4room": {
+        "price": 692255,
+        "psf": 692,
+        "sales": 2
+      },
+      "5room": {
+        "price": 930000,
+        "psf": 645,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -2969,6 +3722,18 @@
     "sold_units_by_type": {
       "4room": 30,
       "5room": 57
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 930000,
+        "psf": 839,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1070000,
+        "psf": 815,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3012,6 +3777,7 @@
     "sold_units_by_type": {
       "4room": 233
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3056,6 +3822,7 @@
       "3room": 39,
       "4room": 153
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3102,6 +3869,7 @@
     "rental_units_by_type": {
       "2room": 38
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3144,6 +3912,7 @@
     "sold_units_by_type": {
       "4room": 201
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3187,6 +3956,7 @@
       "3room": 104,
       "4room": 139
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3230,6 +4000,18 @@
       "4room": 60,
       "5room": 57
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 827500,
+        "psf": 765,
+        "sales": 2
+      },
+      "5room": {
+        "price": 936500,
+        "psf": 713,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kallang",
@@ -3271,6 +4053,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "4room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 796,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3316,6 +4105,18 @@
       "3room": 116,
       "4room": 58
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 663000,
+        "psf": 993,
+        "sales": 13
+      },
+      "4room": {
+        "price": 785000,
+        "psf": 966,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -3359,6 +4160,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 624000,
+        "psf": 637,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3382,6 +4190,13 @@
     "total_dwelling_units": 210,
     "sold_units_by_type": {
       "4room": 210
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 548000,
+        "psf": 579,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -3427,6 +4242,7 @@
       "1room": 144,
       "2room": 72
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3461,6 +4277,7 @@
       "3room": 90,
       "4room": 226
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3495,6 +4312,18 @@
       "4room": 118,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 608000,
+        "psf": 716,
+        "sales": 7
+      },
+      "5room": {
+        "price": 778000,
+        "psf": 688,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3520,6 +4349,13 @@
       "3room": 8,
       "4room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 549,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3544,6 +4380,13 @@
     "sold_units_by_type": {
       "3room": 266,
       "5room": 7
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 452000,
+        "psf": 569,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -3587,6 +4430,7 @@
     "sold_units_by_type": {
       "4room": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -3631,6 +4475,18 @@
       "4room": 97,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 616250,
+        "psf": 737,
+        "sales": 8
+      },
+      "5room": {
+        "price": 825000,
+        "psf": 730,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3655,6 +4511,7 @@
     "sold_units_by_type": {
       "4room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3680,6 +4537,7 @@
     "rental_units_by_type": {
       "2room": 150
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "nicoll-highway",
@@ -3724,6 +4582,18 @@
       "4room": 51,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 705000,
+        "psf": 768,
+        "sales": 4
+      },
+      "5room": {
+        "price": 860000,
+        "psf": 761,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3747,6 +4617,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 643500,
+        "psf": 657,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -3773,6 +4650,7 @@
     "rental_units_by_type": {
       "2room": 150
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -3817,6 +4695,18 @@
       "4room": 51,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 663500,
+        "psf": 725,
+        "sales": 2
+      },
+      "5room": {
+        "price": 865444,
+        "psf": 766,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3840,6 +4730,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "4room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 596900,
+        "psf": 582,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3875,6 +4772,7 @@
     "rental_units_by_type": {
       "2room": 360
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kallang",
@@ -3910,6 +4808,7 @@
       "3room": 27,
       "4room": 27
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3953,6 +4852,7 @@
       "3room": 28,
       "4room": 134
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -3996,6 +4896,13 @@
       "2room": 1,
       "3room": 134,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 514000,
+        "psf": 672,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4041,6 +4948,13 @@
       "3room": 112,
       "4room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 357500,
+        "psf": 554,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "mountbatten",
@@ -4084,6 +4998,7 @@
     "rental_units_by_type": {
       "2room": 176
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -4127,6 +5042,13 @@
       "3room": 152,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 388000,
+        "psf": 611,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4152,6 +5074,7 @@
     "rental_units_by_type": {
       "2room": 318
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4178,6 +5101,18 @@
       "4room": 22,
       "5room": 3,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 636,
+        "sales": 10
+      },
+      "4room": {
+        "price": 680000,
+        "psf": 679,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4213,6 +5148,7 @@
       "3room": 44,
       "4room": 151
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kallang",
@@ -4256,6 +5192,7 @@
       "3room": 44,
       "4room": 172
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kallang",
@@ -4299,6 +5236,7 @@
     "rental_units_by_type": {
       "2room": 320
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4323,6 +5261,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 858000,
+        "psf": 676,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4346,6 +5291,13 @@
     "total_dwelling_units": 198,
     "sold_units_by_type": {
       "4room": 198
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 637500,
+        "psf": 676,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4390,6 +5342,7 @@
     "rental_units_by_type": {
       "2room": 118
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4413,6 +5366,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 880000,
+        "psf": 693,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4447,6 +5407,13 @@
     "sold_units_by_type": {
       "3room": 124,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 418888,
+        "psf": 572,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4491,6 +5458,18 @@
       "3room": 8,
       "4room": 40
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 527500,
+        "psf": 598,
+        "sales": 2
+      },
+      "4room": {
+        "price": 556500,
+        "psf": 568,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4524,6 +5503,13 @@
     "sold_units_by_type": {
       "3room": 122,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 615,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4561,6 +5547,18 @@
       "4room": 132,
       "studio_apartment": 53
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 805000,
+        "psf": 1100,
+        "sales": 9
+      },
+      "4room": {
+        "price": 1145000,
+        "psf": 1156,
+        "sales": 20
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4594,6 +5592,13 @@
     "sold_units_by_type": {
       "3room": 69,
       "4room": 23
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 545500,
+        "psf": 714,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4631,6 +5636,18 @@
       "4room": 120,
       "studio_apartment": 35
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 820000,
+        "psf": 1120,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1080000,
+        "psf": 1091,
+        "sales": 17
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4663,6 +5680,13 @@
     "total_dwelling_units": 211,
     "sold_units_by_type": {
       "4room": 211
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1120000,
+        "psf": 1131,
+        "sales": 39
+      }
     },
     "nearest_stations": [
       {
@@ -4707,6 +5731,13 @@
       "3room": 116,
       "4room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 303333,
+        "psf": 503,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4732,6 +5763,13 @@
       "3room": 67,
       "4room": 23,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 628,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4779,6 +5817,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 310000,
+        "psf": 514,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4803,6 +5848,18 @@
     "sold_units_by_type": {
       "4room": 85,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 554500,
+        "psf": 603,
+        "sales": 2
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 548,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4830,6 +5887,7 @@
       "3room": 27,
       "4room": 27
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4872,6 +5930,18 @@
     "sold_units_by_type": {
       "4room": 132,
       "5room": 50
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 928000,
+        "psf": 1014,
+        "sales": 9
+      },
+      "5room": {
+        "price": 947000,
+        "psf": 800,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4916,6 +5986,7 @@
       "3room": 33,
       "4room": 130
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -4958,6 +6029,18 @@
     "sold_units_by_type": {
       "4room": 110,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 950000,
+        "psf": 981,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1068888,
+        "psf": 903,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5002,6 +6085,18 @@
       "4room": 137,
       "5room": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 935000,
+        "psf": 965,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1000000,
+        "psf": 845,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kallang",
@@ -5045,6 +6140,18 @@
       "4room": 132,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 930000,
+        "psf": 960,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1020000,
+        "psf": 861,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kallang",
@@ -5080,6 +6187,13 @@
       "3room": 134,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 601,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "lavender",
@@ -5113,6 +6227,13 @@
     "sold_units_by_type": {
       "3room": 110,
       "4room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 357000,
+        "psf": 553,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -5157,6 +6278,13 @@
       "3room": 276,
       "5room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 584,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5190,6 +6318,13 @@
     "sold_units_by_type": {
       "3room": 124,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 594,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5234,6 +6369,18 @@
       "4room": 44,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 562500,
+        "psf": 622,
+        "sales": 2
+      },
+      "5room": {
+        "price": 755000,
+        "psf": 575,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5259,6 +6406,7 @@
     "rental_units_by_type": {
       "1room": 288
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5302,6 +6450,7 @@
     "rental_units_by_type": {
       "1room": 276
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5348,6 +6497,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 299000,
+        "psf": 496,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5373,6 +6529,7 @@
     "rental_units_by_type": {
       "1room": 288
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5416,6 +6573,13 @@
       "3room": 116,
       "4room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 315000,
+        "psf": 523,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5440,6 +6604,13 @@
     "sold_units_by_type": {
       "3room": 118,
       "4room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 312500,
+        "psf": 527,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -5468,6 +6639,18 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 594,
+        "sales": 13
+      },
+      "5room": {
+        "price": 894000,
+        "psf": 611,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5511,6 +6694,13 @@
     "sold_units_by_type": {
       "3room": 120
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 307500,
+        "psf": 524,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5535,6 +6725,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 800000,
+        "psf": 729,
+        "sales": 1
+      },
+      "5room": {
+        "price": 929444,
+        "psf": 720,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5569,6 +6771,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 840000,
+        "psf": 773,
+        "sales": 3
+      },
+      "5room": {
+        "price": 924250,
+        "psf": 716,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5613,6 +6827,13 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 780000,
+        "psf": 871,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5636,6 +6857,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 530,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5680,6 +6908,13 @@
       "4room": 120,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 921944,
+        "psf": 938,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -5722,6 +6957,18 @@
     "sold_units_by_type": {
       "3room": 65,
       "4room": 105
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 719944,
+        "psf": 969,
+        "sales": 4
+      },
+      "4room": {
+        "price": 938000,
+        "psf": 947,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5766,6 +7013,18 @@
       "3room": 69,
       "4room": 97
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 702500,
+        "psf": 946,
+        "sales": 4
+      },
+      "4room": {
+        "price": 859944,
+        "psf": 898,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -5808,6 +7067,13 @@
     "sold_units_by_type": {
       "3room": 61,
       "4room": 101
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 945000,
+        "psf": 954,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -5852,6 +7118,18 @@
       "4room": 42,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 781500,
+        "psf": 723,
+        "sales": 2
+      },
+      "5room": {
+        "price": 868888,
+        "psf": 673,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -5895,6 +7173,13 @@
     "sold_units_by_type": {
       "3room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 878000,
+        "psf": 978,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -5918,6 +7203,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 620000,
+        "psf": 495,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5962,6 +7254,13 @@
       "3room": 22,
       "4room": 126
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 905000,
+        "psf": 945,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -6005,6 +7304,18 @@
       "4room": 127,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 888000,
+        "psf": 917,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1099000,
+        "psf": 928,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kallang",
@@ -6038,6 +7349,18 @@
     "sold_units_by_type": {
       "4room": 96,
       "5room": 46
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 892500,
+        "psf": 921,
+        "sales": 8
+      },
+      "5room": {
+        "price": 1200000,
+        "psf": 1013,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6073,6 +7396,18 @@
       "4room": 125,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 928000,
+        "psf": 958,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1100000,
+        "psf": 929,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kallang",
@@ -6106,6 +7441,18 @@
     "sold_units_by_type": {
       "4room": 127,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 925000,
+        "psf": 955,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1010000,
+        "psf": 853,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6141,6 +7488,7 @@
     "rental_units_by_type": {
       "1room": 336
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -6183,6 +7531,13 @@
     "sold_units_by_type": {
       "4room": 88,
       "5room": 5
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 838000,
+        "psf": 740,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6227,6 +7582,13 @@
       "3room": 118,
       "4room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 340000,
+        "psf": 526,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "katong-park",
@@ -6269,6 +7631,18 @@
     "sold_units_by_type": {
       "4room": 51,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 788000,
+        "psf": 718,
+        "sales": 3
+      },
+      "5room": {
+        "price": 910400,
+        "psf": 708,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6313,6 +7687,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -6336,6 +7711,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "4room": 56
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 613888,
+        "psf": 620,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6380,6 +7762,13 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 1100000,
+        "psf": 1098,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -6403,6 +7792,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "4room": 56
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 656,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6447,6 +7843,13 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 1000000,
+        "psf": 788,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -6471,6 +7874,18 @@
     "sold_units_by_type": {
       "3room": 227,
       "4room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 415500,
+        "psf": 575,
+        "sales": 8
+      },
+      "4room": {
+        "price": 940000,
+        "psf": 590,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6513,6 +7928,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "4room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 668000,
+        "psf": 682,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6557,6 +7979,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -6581,6 +8004,13 @@
     "sold_units_by_type": {
       "3room": 225,
       "4room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 391500,
+        "psf": 562,
+        "sales": 16
+      }
     },
     "nearest_stations": [
       {
@@ -6615,6 +8045,7 @@
     "sold_units_by_type": {
       "3room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -6642,6 +8073,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 495000,
+        "psf": 590,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6690,6 +8128,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 549,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -6723,6 +8168,7 @@
     "sold_units_by_type": {
       "3room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -6746,6 +8192,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "exec": 64
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1320000,
+        "psf": 840,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6789,6 +8242,13 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 950000,
+        "psf": 952,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -6813,6 +8273,13 @@
     "sold_units_by_type": {
       "3room": 75,
       "4room": 13
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 677500,
+        "psf": 684,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6857,6 +8324,13 @@
     "sold_units_by_type": {
       "5room": 92
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 919000,
+        "psf": 700,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "lavender",
@@ -6899,6 +8373,13 @@
     "sold_units_by_type": {
       "3room": 182,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 469000,
+        "psf": 726,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6944,6 +8425,13 @@
       "4room": 1,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 507500,
+        "psf": 786,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "lavender",
@@ -6985,6 +8473,13 @@
     "total_dwelling_units": 104,
     "sold_units_by_type": {
       "4room": 104
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 623000,
+        "psf": 706,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7032,6 +8527,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 481500,
+        "psf": 746,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1041944,
+        "psf": 743,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "lavender",
@@ -7074,6 +8581,13 @@
     "sold_units_by_type": {
       "3room": 148,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 712,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7118,6 +8632,13 @@
       "3room": 126,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 545,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -7160,6 +8681,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -7186,6 +8708,7 @@
       "1room": 180,
       "2room": 14
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -7229,6 +8752,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1080000,
+        "psf": 697,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -7271,6 +8801,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 780000,
+        "psf": 630,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -7305,6 +8842,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -7328,6 +8866,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 806000,
+        "psf": 657,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7365,6 +8910,18 @@
       "4room": 12,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 463444,
+        "psf": 633,
+        "sales": 6
+      },
+      "4room": {
+        "price": 725000,
+        "psf": 660,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -7399,6 +8956,13 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 870000,
+        "psf": 1012,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -7422,6 +8986,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 507944,
+        "psf": 542,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7466,6 +9037,18 @@
       "4room": 88,
       "5room": 35
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 750000,
+        "psf": 657,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1160000,
+        "psf": 876,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -7499,6 +9082,18 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 926000,
+        "psf": 812,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1160000,
+        "psf": 869,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7534,6 +9129,7 @@
     "rental_units_by_type": {
       "1room": 336
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -7578,6 +9174,18 @@
       "4room": 41,
       "5room": 67
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 858000,
+        "psf": 745,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1068000,
+        "psf": 794,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -7620,6 +9228,13 @@
     "sold_units_by_type": {
       "3room": 100,
       "4room": 10
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 540,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7664,6 +9279,13 @@
       "3room": 77,
       "4room": 33
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 622,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -7689,6 +9311,18 @@
       "3room": 148,
       "4room": 22,
       "exec": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 490000,
+        "psf": 669,
+        "sales": 8
+      },
+      "4room": {
+        "price": 683000,
+        "psf": 690,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7733,6 +9367,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -7757,6 +9392,13 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 888000,
+        "psf": 920,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -7780,6 +9422,13 @@
     "total_dwelling_units": 100,
     "sold_units_by_type": {
       "4room": 100
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635500,
+        "psf": 649,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7814,6 +9463,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -7837,6 +9487,13 @@
     "total_dwelling_units": 127,
     "sold_units_by_type": {
       "4room": 127
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 634000,
+        "psf": 640,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7881,6 +9538,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 548,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -7923,6 +9587,13 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 1094444,
+        "psf": 900,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -7947,6 +9618,7 @@
     "sold_units_by_type": {
       "4room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -7988,6 +9660,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 655000,
+        "psf": 520,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8031,6 +9710,7 @@
     "sold_units_by_type": {
       "3room": 10
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -8054,6 +9734,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 922944,
+        "psf": 689,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8087,6 +9774,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 670000,
+        "psf": 538,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -8130,6 +9824,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -8155,6 +9850,7 @@
       "2room": 154,
       "4room": 276
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -8187,6 +9883,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 709888,
+        "psf": 564,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -8230,6 +9933,13 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 980000,
+        "psf": 1163,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -8254,6 +9964,18 @@
     "sold_units_by_type": {
       "3room": 376,
       "5room": 10
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 408000,
+        "psf": 583,
+        "sales": 17
+      },
+      "5room": {
+        "price": 788000,
+        "psf": 488,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8297,6 +10019,7 @@
     "sold_units_by_type": {
       "3room": 7
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -8321,6 +10044,18 @@
     "sold_units_by_type": {
       "4room": 57,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 860000,
+        "psf": 799,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1004000,
+        "psf": 765,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8364,6 +10099,13 @@
     "sold_units_by_type": {
       "3room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 1398888,
+        "psf": 746,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -8387,6 +10129,13 @@
     "total_dwelling_units": 7,
     "sold_units_by_type": {
       "3room": 7
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 950000,
+        "psf": 1112,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8412,6 +10161,18 @@
     "sold_units_by_type": {
       "4room": 57,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 815000,
+        "psf": 757,
+        "sales": 2
+      },
+      "5room": {
+        "price": 970000,
+        "psf": 751,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8456,6 +10217,18 @@
       "4room": 57,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 825000,
+        "psf": 766,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1044888,
+        "psf": 796,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -8498,6 +10271,18 @@
     "sold_units_by_type": {
       "4room": 55,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 851944,
+        "psf": 791,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1030000,
+        "psf": 797,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8542,6 +10327,18 @@
       "3room": 192,
       "4room": 48
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 688000,
+        "psf": 954,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1005000,
+        "psf": 1004,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kallang",
@@ -8580,6 +10377,13 @@
     "rental_units_by_type": {
       "1room": 57,
       "2room": 67
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 319000,
+        "psf": 706,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8625,6 +10429,18 @@
       "4room": 49,
       "5room": 53
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 920000,
+        "psf": 795,
+        "sales": 8
+      },
+      "5room": {
+        "price": 1083888,
+        "psf": 799,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -8667,6 +10483,13 @@
     "sold_units_by_type": {
       "3room": 112,
       "4room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 349000,
+        "psf": 535,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8712,6 +10535,18 @@
       "4room": 33,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 578,
+        "sales": 3
+      },
+      "4room": {
+        "price": 587500,
+        "psf": 587,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -8736,6 +10571,18 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 884000,
+        "psf": 813,
+        "sales": 2
+      },
+      "5room": {
+        "price": 991500,
+        "psf": 768,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8779,6 +10626,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -8804,6 +10652,7 @@
     "rental_units_by_type": {
       "1room": 336
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -8846,6 +10695,13 @@
     "sold_units_by_type": {
       "3room": 9
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 1108000,
+        "psf": 1097,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -8871,6 +10727,7 @@
     "rental_units_by_type": {
       "1room": 336
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -8904,6 +10761,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -8927,6 +10785,13 @@
     "total_dwelling_units": 8,
     "sold_units_by_type": {
       "3room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 1130000,
+        "psf": 918,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8955,6 +10820,18 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 397499,
+        "psf": 568,
+        "sales": 12
+      },
+      "5room": {
+        "price": 826000,
+        "psf": 544,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8998,6 +10875,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -9022,6 +10900,18 @@
     "sold_units_by_type": {
       "3room": 280,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 572,
+        "sales": 9
+      },
+      "5room": {
+        "price": 835000,
+        "psf": 597,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9065,6 +10955,13 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 888000,
+        "psf": 653,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -9089,6 +10986,13 @@
     "sold_units_by_type": {
       "3room": 282,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 440500,
+        "psf": 630,
+        "sales": 14
+      }
     },
     "nearest_stations": [
       {
@@ -9132,6 +11036,13 @@
     "sold_units_by_type": {
       "3room": 59
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 367900,
+        "psf": 526,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -9165,6 +11076,7 @@
     "sold_units_by_type": {
       "3room": 42
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -9199,6 +11111,13 @@
       "3room": 378,
       "5room": 9
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 578,
+        "sales": 20
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -9231,6 +11150,13 @@
     "total_dwelling_units": 121,
     "sold_units_by_type": {
       "4room": 121
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 787500,
+        "psf": 710,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9275,6 +11201,7 @@
       "4room": 22,
       "5room": 22
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -9317,6 +11244,7 @@
     "sold_units_by_type": {
       "4room": 121
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -9361,6 +11289,18 @@
       "4room": 37,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 500000,
+        "psf": 737,
+        "sales": 7
+      },
+      "4room": {
+        "price": 715000,
+        "psf": 645,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -9404,6 +11344,13 @@
       "3room": 96,
       "4room": 26
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 535944,
+        "psf": 790,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -9446,6 +11393,13 @@
     "sold_units_by_type": {
       "4room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 618000,
+        "psf": 684,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "novena",
@@ -9480,6 +11434,23 @@
       "3room": 24,
       "4room": 56,
       "5room": 158
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 768000,
+        "psf": 1026,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1065000,
+        "psf": 1047,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1388880,
+        "psf": 1120,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -9527,6 +11498,13 @@
     "rental_units_by_type": {
       "2room": 2
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 290000,
+        "psf": 550,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "mountbatten",
@@ -9570,6 +11548,7 @@
     "rental_units_by_type": {
       "1room": 252
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -9614,6 +11593,7 @@
       "1room": 336,
       "2room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -9662,6 +11642,18 @@
     "rental_units_by_type": {
       "2room": 4
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 358000,
+        "psf": 739,
+        "sales": 3
+      },
+      "3room": {
+        "price": 434000,
+        "psf": 655,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -9690,6 +11682,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 385000,
+        "psf": 606,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -9714,6 +11713,13 @@
     "sold_units_by_type": {
       "3room": 164,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 366944,
+        "psf": 578,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -9749,6 +11755,13 @@
       "3room": 246,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 387500,
+        "psf": 545,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -9773,6 +11786,13 @@
     "sold_units_by_type": {
       "3room": 264,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 363000,
+        "psf": 504,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -9799,6 +11819,13 @@
       "3room": 206,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 386500,
+        "psf": 552,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -9823,6 +11850,13 @@
     "sold_units_by_type": {
       "3room": 202,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 354000,
+        "psf": 557,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -9850,6 +11884,13 @@
       "4room": 249,
       "studio_apartment": 67
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 948000,
+        "psf": 947,
+        "sales": 28
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -9875,6 +11916,23 @@
       "3room": 24,
       "4room": 56,
       "5room": 158
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 640000,
+        "psf": 874,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1090000,
+        "psf": 1076,
+        "sales": 9
+      },
+      "5room": {
+        "price": 1372500,
+        "psf": 1149,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -9919,6 +11977,7 @@
     "rental_units_by_type": {
       "1room": 304
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -9965,6 +12024,13 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 303500,
+        "psf": 569,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "mountbatten",
@@ -10009,6 +12075,7 @@
       "1room": 336,
       "2room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -10054,6 +12121,13 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 486666,
+        "psf": 551,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -10078,6 +12152,13 @@
     "sold_units_by_type": {
       "3room": 86,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 680,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -10124,6 +12205,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -10166,6 +12248,13 @@
     "sold_units_by_type": {
       "3room": 130,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 479000,
+        "psf": 754,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10211,6 +12300,13 @@
     },
     "rental_units_by_type": {
       "2room": 127
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 350000,
+        "psf": 739,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -10258,6 +12354,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 515500,
+        "psf": 761,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "lavender",
@@ -10299,6 +12402,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1050000,
+        "psf": 848,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10343,6 +12453,7 @@
     "rental_units_by_type": {
       "1room": 180
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -10385,6 +12496,18 @@
     "sold_units_by_type": {
       "4room": 82,
       "5room": 33
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 964000,
+        "psf": 995,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1110000,
+        "psf": 937,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10429,6 +12552,13 @@
       "4room": 82,
       "5room": 33
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1000000,
+        "psf": 1021,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "lavender",
@@ -10471,6 +12601,18 @@
     "sold_units_by_type": {
       "4room": 29,
       "5room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 865000,
+        "psf": 945,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1188888,
+        "psf": 1004,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10515,6 +12657,13 @@
       "3room": 195,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 535,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -10539,6 +12688,13 @@
     "sold_units_by_type": {
       "4room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 490,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -10562,6 +12718,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "4room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 488888,
+        "psf": 499,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10588,6 +12751,13 @@
       "3room": 146,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 500,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -10612,6 +12782,13 @@
     "sold_units_by_type": {
       "3room": 197,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 378500,
+        "psf": 533,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -10638,6 +12815,23 @@
       "3room": 81,
       "4room": 162,
       "5room": 27
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 807000,
+        "psf": 1071,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1223000,
+        "psf": 1196,
+        "sales": 12
+      },
+      "5room": {
+        "price": 1459444,
+        "psf": 1169,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10682,6 +12876,23 @@
       "3room": 87,
       "4room": 145,
       "5room": 58
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 828000,
+        "psf": 1099,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1148888,
+        "psf": 1124,
+        "sales": 7
+      },
+      "5room": {
+        "price": 1390000,
+        "psf": 1108,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10728,6 +12939,13 @@
       "5room": 25,
       "studio_apartment": 29
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1089000,
+        "psf": 1117,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "kallang",
@@ -10772,6 +12990,23 @@
       "4room": 56,
       "5room": 158
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 770000,
+        "psf": 1037,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1112500,
+        "psf": 1088,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1300000,
+        "psf": 1125,
+        "sales": 18
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -10813,6 +13048,13 @@
     "total_dwelling_units": 156,
     "sold_units_by_type": {
       "4room": 156
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 650,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -10861,6 +13103,13 @@
     "rental_units_by_type": {
       "2room": 3
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 318000,
+        "psf": 610,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "mountbatten",
@@ -10905,6 +13154,7 @@
       "1room": 336,
       "2room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lavender",
@@ -10947,6 +13197,13 @@
     "sold_units_by_type": {
       "4room": 77
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 755000,
+        "psf": 674,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -10983,6 +13240,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 491000,
+        "psf": 642,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -11007,6 +13271,13 @@
     "sold_units_by_type": {
       "3room": 126,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 520,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11042,6 +13313,13 @@
       "3room": 120,
       "4room": 24
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 453000,
+        "psf": 595,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -11074,6 +13352,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "4room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 521,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11110,6 +13395,13 @@
       "4room": 24,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 489944,
+        "psf": 611,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -11142,6 +13434,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "4room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 531,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11178,6 +13477,13 @@
       "4room": 26,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 429000,
+        "psf": 586,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -11210,6 +13516,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "4room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 521,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -11247,6 +13560,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 622,
+        "sales": 5
+      },
+      "4room": {
+        "price": 452500,
+        "psf": 457,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "geylang-bahru",
@@ -11280,6 +13605,13 @@
     "sold_units_by_type": {
       "3room": 174,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 379000,
+        "psf": 533,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -11315,6 +13647,18 @@
       "3room": 322,
       "5room": 9
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 360000,
+        "psf": 515,
+        "sales": 11
+      },
+      "5room": {
+        "price": 788000,
+        "psf": 563,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "boon-keng",
@@ -11347,6 +13691,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 529,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {

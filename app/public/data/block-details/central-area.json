@@ -14,6 +14,7 @@
       "3room": 14,
       "other_room": 14
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -57,6 +58,18 @@
     "sold_units_by_type": {
       "3room": 158,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 500000,
+        "psf": 787,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1150000,
+        "psf": 828,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -104,6 +117,13 @@
       "3room": 16,
       "4room": 4
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 319444,
+        "psf": 560,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -149,6 +169,7 @@
     "sold_units_by_type": {
       "3room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "rochor",
@@ -194,6 +215,7 @@
       "1room": 176,
       "2room": 22
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -241,6 +263,7 @@
       "1room": 176,
       "2room": 22
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -288,6 +311,7 @@
       "1room": 160,
       "2room": 22
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "outram-park",
@@ -334,6 +358,18 @@
       "4room": 176,
       "5room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1371000,
+        "psf": 1353,
+        "sales": 12
+      },
+      "5room": {
+        "price": 1560000,
+        "psf": 1367,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "outram-park",
@@ -378,6 +414,18 @@
     "sold_units_by_type": {
       "4room": 176,
       "5room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1435888,
+        "psf": 1390,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1550000,
+        "psf": 1371,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -424,6 +472,18 @@
       "4room": 176,
       "5room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1375000,
+        "psf": 1371,
+        "sales": 20
+      },
+      "5room": {
+        "price": 1530000,
+        "psf": 1354,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "outram-park",
@@ -468,6 +528,18 @@
     "sold_units_by_type": {
       "4room": 176,
       "5room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1361944,
+        "psf": 1338,
+        "sales": 12
+      },
+      "5room": {
+        "price": 1550000,
+        "psf": 1358,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -514,6 +586,18 @@
       "4room": 176,
       "5room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1368000,
+        "psf": 1367,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1485000,
+        "psf": 1292,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "outram-park",
@@ -558,6 +642,18 @@
     "sold_units_by_type": {
       "4room": 176,
       "5room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1388888,
+        "psf": 1358,
+        "sales": 9
+      },
+      "5room": {
+        "price": 1471500,
+        "psf": 1284,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -604,6 +700,18 @@
       "4room": 176,
       "5room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1305000,
+        "psf": 1276,
+        "sales": 14
+      },
+      "5room": {
+        "price": 1574190,
+        "psf": 1380,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "cantonment",
@@ -649,6 +757,7 @@
     "rental_units_by_type": {
       "1room": 264
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -693,6 +802,13 @@
       "3room": 190,
       "5room": 10
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 590000,
+        "psf": 820,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanjong-pagar",
@@ -735,6 +851,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 800000,
+        "psf": 906,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bras-basah",
@@ -776,6 +899,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 828000,
+        "psf": 938,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -821,6 +951,7 @@
     "rental_units_by_type": {
       "2room": 298
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -862,6 +993,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 629000,
+        "psf": 672,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -905,6 +1043,7 @@
     "sold_units_by_type": {
       "4room": 78
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bencoolen",
@@ -952,6 +1091,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 550000,
+        "psf": 852,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bencoolen",
@@ -996,6 +1142,13 @@
       "3room": 122,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 618000,
+        "psf": 875,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bencoolen",
@@ -1039,6 +1192,13 @@
     "sold_units_by_type": {
       "3room": 28,
       "4room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 600000,
+        "psf": 832,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1085,6 +1245,18 @@
       "4room": 94,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 650000,
+        "psf": 901,
+        "sales": 2
+      },
+      "4room": {
+        "price": 843000,
+        "psf": 807,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bugis",
@@ -1130,6 +1302,7 @@
       "4room": 4,
       "5room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bugis",
@@ -1174,6 +1347,7 @@
     "rental_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -1216,6 +1390,13 @@
     "sold_units_by_type": {
       "3room": 180,
       "5room": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 536500,
+        "psf": 791,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1261,6 +1442,13 @@
       "3room": 135,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 485000,
+        "psf": 651,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -1304,6 +1492,13 @@
     "sold_units_by_type": {
       "3room": 126,
       "5room": 7
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 490000,
+        "psf": 700,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1349,6 +1544,7 @@
     "rental_units_by_type": {
       "1room": 270
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -1398,6 +1594,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 540000,
+        "psf": 850,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanjong-pagar",
@@ -1442,6 +1645,13 @@
     "sold_units_by_type": {
       "3room": 137,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 518888,
+        "psf": 742,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1491,6 +1701,13 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 391888,
+        "psf": 700,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -1535,6 +1752,7 @@
     "rental_units_by_type": {
       "2room": 126
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "maxwell",
@@ -1579,6 +1797,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 788000,
+        "psf": 882,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1630,6 +1855,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 501500,
+        "psf": 777,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "maxwell",
@@ -1674,6 +1906,13 @@
     "total_dwelling_units": 131,
     "sold_units_by_type": {
       "4room": 131
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 838000,
+        "psf": 911,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1721,6 +1960,13 @@
       "3room": 308,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 467500,
+        "psf": 668,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -1766,6 +2012,7 @@
       "2room": 144,
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -1811,6 +2058,13 @@
     "sold_units_by_type": {
       "3room": 248,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 719,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1858,6 +2112,13 @@
       "3room": 188,
       "5room": 11
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 520000,
+        "psf": 819,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanjong-pagar",
@@ -1901,6 +2162,7 @@
     "rental_units_by_type": {
       "1room": 430
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "maxwell",
@@ -1948,6 +2210,7 @@
       "2room": 132,
       "3room": 11
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -1994,6 +2257,13 @@
       "3room": 164,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 569000,
+        "psf": 896,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanjong-pagar",
@@ -2037,6 +2307,7 @@
     "rental_units_by_type": {
       "1room": 328
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -2082,6 +2353,7 @@
       "1room": 271,
       "2room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -2127,6 +2399,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 548000,
+        "psf": 661,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -2170,6 +2449,13 @@
     "sold_units_by_type": {
       "3room": 116,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 588000,
+        "psf": 910,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2215,6 +2501,13 @@
       "3room": 124,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 591944,
+        "psf": 861,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -2258,6 +2551,13 @@
     "sold_units_by_type": {
       "3room": 110,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 598000,
+        "psf": 828,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2306,6 +2606,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 566944,
+        "psf": 833,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -2349,6 +2656,13 @@
     "sold_units_by_type": {
       "3room": 122,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 580000,
+        "psf": 898,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2395,6 +2709,7 @@
       "2room": 144,
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "havelock",
@@ -2442,6 +2757,18 @@
       "4room": 73,
       "5room": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 780000,
+        "psf": 665,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1128000,
+        "psf": 776,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -2486,6 +2813,18 @@
       "3room": 118,
       "4room": 18,
       "exec": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 568000,
+        "psf": 728,
+        "sales": 4
+      },
+      "4room": {
+        "price": 800000,
+        "psf": 658,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2532,6 +2871,18 @@
       "4room": 70,
       "5room": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 802000,
+        "psf": 671,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1039000,
+        "psf": 743,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -2576,6 +2927,18 @@
       "3room": 99,
       "4room": 24
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 575000,
+        "psf": 726,
+        "sales": 6
+      },
+      "4room": {
+        "price": 810000,
+        "psf": 690,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -2618,6 +2981,13 @@
     "total_dwelling_units": 21,
     "sold_units_by_type": {
       "3room": 21
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 542000,
+        "psf": 690,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2664,6 +3034,18 @@
       "4room": 44,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 584000,
+        "psf": 743,
+        "sales": 2
+      },
+      "4room": {
+        "price": 792500,
+        "psf": 715,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -2707,6 +3089,18 @@
       "3room": 9,
       "4room": 73,
       "5room": 14
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 815000,
+        "psf": 701,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1010750,
+        "psf": 676,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2752,6 +3146,13 @@
       "4room": 18,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 548000,
+        "psf": 688,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -2796,6 +3197,7 @@
       "4room": 73,
       "5room": 14
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -2839,6 +3241,18 @@
       "4room": 74,
       "5room": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 806500,
+        "psf": 718,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1120000,
+        "psf": 754,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jalan-besar",
@@ -2880,6 +3294,13 @@
     "total_dwelling_units": 127,
     "sold_units_by_type": {
       "4room": 127
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 594000,
+        "psf": 673,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2925,6 +3346,13 @@
       "3room": 12,
       "4room": 140
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 623,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "little-india",
@@ -2967,6 +3395,13 @@
     "total_dwelling_units": 115,
     "sold_units_by_type": {
       "4room": 115
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 646,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3011,6 +3446,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "little-india",
@@ -3058,6 +3494,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 690000,
+        "psf": 622,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "little-india",
@@ -3101,6 +3544,13 @@
     "sold_units_by_type": {
       "4room": 69,
       "5room": 9
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 790000,
+        "psf": 699,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3146,6 +3596,18 @@
       "4room": 69,
       "5room": 9
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 684000,
+        "psf": 807,
+        "sales": 6
+      },
+      "5room": {
+        "price": 781000,
+        "psf": 691,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -3189,6 +3651,18 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 57
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 730000,
+        "psf": 798,
+        "sales": 1
+      },
+      "5room": {
+        "price": 817500,
+        "psf": 723,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3234,6 +3708,18 @@
       "4room": 36,
       "5room": 57
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 732,
+        "sales": 4
+      },
+      "5room": {
+        "price": 764000,
+        "psf": 676,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "farrer-park",
@@ -3276,6 +3762,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 820000,
+        "psf": 918,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3325,6 +3818,23 @@
     },
     "rental_units_by_type": {
       "2room": 1
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 299000,
+        "psf": 519,
+        "sales": 4
+      },
+      "3room": {
+        "price": 435000,
+        "psf": 532,
+        "sales": 1
+      },
+      "4room": {
+        "price": 688888,
+        "psf": 598,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3376,6 +3886,18 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 285000,
+        "psf": 646,
+        "sales": 1
+      },
+      "3room": {
+        "price": 474500,
+        "psf": 704,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "rochor",
@@ -3418,6 +3940,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 810000,
+        "psf": 907,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3468,6 +3997,18 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 330000,
+        "psf": 562,
+        "sales": 2
+      },
+      "3room": {
+        "price": 450000,
+        "psf": 633,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinatown",
@@ -3514,6 +4055,18 @@
       "2room": 15,
       "3room": 247,
       "4room": 37
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 370000,
+        "psf": 764,
+        "sales": 3
+      },
+      "3room": {
+        "price": 410888,
+        "psf": 680,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {

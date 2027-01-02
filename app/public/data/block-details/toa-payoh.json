@@ -12,6 +12,13 @@
       "3room": 194,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 369000,
+        "psf": 512,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -44,6 +51,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 740000,
+        "psf": 578,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -88,6 +102,13 @@
       "4room": 68,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 800000,
+        "psf": 715,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -111,6 +132,13 @@
     "total_dwelling_units": 192,
     "sold_units_by_type": {
       "3room": 192
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 388000,
+        "psf": 510,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -155,6 +183,13 @@
     "sold_units_by_type": {
       "3room": 120
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 613944,
+        "psf": 760,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -190,6 +225,18 @@
       "3room": 91,
       "4room": 118
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 829000,
+        "psf": 1133,
+        "sales": 18
+      },
+      "4room": {
+        "price": 1140000,
+        "psf": 1139,
+        "sales": 23
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -222,6 +269,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "exec": 64
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1352500,
+        "psf": 855,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -265,6 +319,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1237500,
+        "psf": 796,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -311,6 +372,13 @@
       "4room": 20,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 630000,
+        "psf": 791,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -344,6 +412,13 @@
     "sold_units_by_type": {
       "2room": 66,
       "4room": 139
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1125000,
+        "psf": 1101,
+        "sales": 30
+      }
     },
     "nearest_stations": [
       {
@@ -379,6 +454,18 @@
       "3room": 52,
       "4room": 148
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 822500,
+        "psf": 1124,
+        "sales": 12
+      },
+      "4room": {
+        "price": 1077500,
+        "psf": 1076,
+        "sales": 34
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -413,6 +500,7 @@
     "rental_units_by_type": {
       "2room": 159
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -457,6 +545,13 @@
       "3room": 62,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 590000,
+        "psf": 699,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -490,6 +585,18 @@
     "sold_units_by_type": {
       "3room": 56,
       "4room": 60
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 825000,
+        "psf": 1127,
+        "sales": 9
+      },
+      "4room": {
+        "price": 1100000,
+        "psf": 1099,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -525,6 +632,18 @@
       "3room": 76,
       "4room": 76
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 826500,
+        "psf": 1129,
+        "sales": 4
+      },
+      "4room": {
+        "price": 1095000,
+        "psf": 1094,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -559,6 +678,7 @@
     "rental_units_by_type": {
       "2room": 160
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -604,6 +724,13 @@
       "4room": 48,
       "exec": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 597500,
+        "psf": 750,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -639,6 +766,18 @@
       "3room": 94,
       "4room": 156
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 785000,
+        "psf": 1072,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1078000,
+        "psf": 1077,
+        "sales": 20
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -673,6 +812,7 @@
     "rental_units_by_type": {
       "2room": 160
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -717,6 +857,18 @@
       "3room": 152,
       "4room": 26
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 537500,
+        "psf": 675,
+        "sales": 6
+      },
+      "4room": {
+        "price": 774944,
+        "psf": 699,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -750,6 +902,18 @@
     "sold_units_by_type": {
       "4room": 28,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1125000,
+        "psf": 1112,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1350000,
+        "psf": 1110,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -785,6 +949,18 @@
       "4room": 54,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1075000,
+        "psf": 1062,
+        "sales": 13
+      },
+      "5room": {
+        "price": 1350000,
+        "psf": 1100,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -819,6 +995,7 @@
     "rental_units_by_type": {
       "2room": 158
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -863,6 +1040,13 @@
       "3room": 36,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 530000,
+        "psf": 665,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -896,6 +1080,18 @@
     "sold_units_by_type": {
       "4room": 62,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1088888,
+        "psf": 1076,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1355000,
+        "psf": 1109,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -931,6 +1127,18 @@
       "4room": 55,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1180000,
+        "psf": 1166,
+        "sales": 10
+      },
+      "5room": {
+        "price": 1268000,
+        "psf": 1042,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -963,6 +1171,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "3room": 96
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 527,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1008,6 +1223,18 @@
       "3room": 65,
       "4room": 39
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 592500,
+        "psf": 744,
+        "sales": 4
+      },
+      "4room": {
+        "price": 755000,
+        "psf": 681,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -1043,6 +1270,18 @@
       "4room": 52,
       "5room": 15
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 807944,
+        "psf": 1104,
+        "sales": 8
+      },
+      "4room": {
+        "price": 1050000,
+        "psf": 1049,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -1076,6 +1315,18 @@
     "sold_units_by_type": {
       "4room": 30,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1084500,
+        "psf": 1083,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1430444,
+        "psf": 1176,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1113,6 +1364,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 364500,
+        "psf": 513,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1159,6 +1417,18 @@
       "4room": 26,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 580000,
+        "psf": 728,
+        "sales": 6
+      },
+      "4room": {
+        "price": 838000,
+        "psf": 756,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -1192,6 +1462,18 @@
     "sold_units_by_type": {
       "3room": 96,
       "4room": 60
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 808000,
+        "psf": 1104,
+        "sales": 5
+      },
+      "4room": {
+        "price": 1016000,
+        "psf": 1015,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1227,6 +1509,18 @@
       "4room": 32,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1100000,
+        "psf": 1099,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1480000,
+        "psf": 1217,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -1259,6 +1553,13 @@
     "total_dwelling_units": 99,
     "sold_units_by_type": {
       "3room": 99
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 412000,
+        "psf": 580,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1303,6 +1604,13 @@
     "sold_units_by_type": {
       "3room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 548888,
+        "psf": 630,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -1336,6 +1644,13 @@
     "sold_units_by_type": {
       "4room": 32,
       "5room": 30
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1468888,
+        "psf": 1208,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1371,6 +1686,13 @@
       "4room": 32,
       "5room": 30
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1590000,
+        "psf": 1307,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -1405,6 +1727,18 @@
       "4room": 68,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 765000,
+        "psf": 670,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1000000,
+        "psf": 774,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -1428,6 +1762,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 762944,
+        "psf": 576,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1472,6 +1813,18 @@
       "4room": 94,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 712500,
+        "psf": 655,
+        "sales": 4
+      },
+      "5room": {
+        "price": 830000,
+        "psf": 632,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -1499,6 +1852,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 385000,
+        "psf": 550,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1544,6 +1904,18 @@
       "4room": 97,
       "5room": 43
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1157500,
+        "psf": 1156,
+        "sales": 12
+      },
+      "5room": {
+        "price": 1480000,
+        "psf": 1217,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -1577,6 +1949,18 @@
     "sold_units_by_type": {
       "4room": 92,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1059000,
+        "psf": 1058,
+        "sales": 12
+      },
+      "5room": {
+        "price": 1470000,
+        "psf": 1209,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1614,6 +1998,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 399000,
+        "psf": 562,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1659,6 +2050,13 @@
       "2room": 46,
       "4room": 53
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1074000,
+        "psf": 1073,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -1693,6 +2091,18 @@
       "2room": 77,
       "4room": 37
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 450000,
+        "psf": 1100,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1067944,
+        "psf": 1067,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -1726,6 +2136,13 @@
     "sold_units_by_type": {
       "3room": 118,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 347500,
+        "psf": 497,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1771,6 +2188,13 @@
       "2room": 75,
       "4room": 37
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1108000,
+        "psf": 1107,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -1805,6 +2229,18 @@
       "3room": 15,
       "4room": 75
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 788888,
+        "psf": 1078,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1083444,
+        "psf": 1082,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -1838,6 +2274,13 @@
     "sold_units_by_type": {
       "3room": 118,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 357500,
+        "psf": 511,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1883,6 +2326,13 @@
       "3room": 92,
       "4room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 631,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -1916,6 +2366,18 @@
     "sold_units_by_type": {
       "3room": 13,
       "4room": 72
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 848888,
+        "psf": 1160,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1078000,
+        "psf": 1077,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -1951,6 +2413,13 @@
       "3room": 43,
       "4room": 25
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 815000,
+        "psf": 1113,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -1984,6 +2453,13 @@
     "sold_units_by_type": {
       "3room": 118,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 507,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2029,6 +2505,13 @@
       "3room": 92,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 569,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -2063,6 +2546,18 @@
       "2room": 10,
       "3room": 49,
       "4room": 37
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 808888,
+        "psf": 1105,
+        "sales": 9
+      },
+      "4room": {
+        "price": 1128888,
+        "psf": 1128,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2099,6 +2594,18 @@
       "3room": 46,
       "4room": 37
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 770000,
+        "psf": 1052,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1100000,
+        "psf": 1099,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -2131,6 +2638,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "3room": 120
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 365000,
+        "psf": 522,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2177,6 +2691,18 @@
       "4room": 44,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 443888,
+        "psf": 616,
+        "sales": 3
+      },
+      "4room": {
+        "price": 585000,
+        "psf": 581,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -2211,6 +2737,18 @@
       "3room": 48,
       "4room": 48
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 800500,
+        "psf": 1094,
+        "sales": 8
+      },
+      "4room": {
+        "price": 1053444,
+        "psf": 1052,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -2244,6 +2782,18 @@
     "sold_units_by_type": {
       "3room": 48,
       "4room": 48
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 854444,
+        "psf": 1167,
+        "sales": 12
+      },
+      "4room": {
+        "price": 1150000,
+        "psf": 1149,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -2290,6 +2840,13 @@
     "rental_units_by_type": {
       "3room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 555,
+        "sales": 15
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -2334,6 +2891,13 @@
       "3room": 32,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 569,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -2370,6 +2934,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 365000,
+        "psf": 522,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2415,6 +2986,18 @@
       "3room": 90,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 610,
+        "sales": 5
+      },
+      "4room": {
+        "price": 612500,
+        "psf": 569,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -2448,6 +3031,18 @@
     "sold_units_by_type": {
       "3room": 116,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 357944,
+        "psf": 512,
+        "sales": 8
+      },
+      "5room": {
+        "price": 800000,
+        "psf": 572,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2493,6 +3088,18 @@
       "3room": 72,
       "4room": 24
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 586,
+        "sales": 4
+      },
+      "4room": {
+        "price": 594444,
+        "psf": 572,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -2526,6 +3133,18 @@
     "sold_units_by_type": {
       "3room": 102,
       "4room": 237
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 815000,
+        "psf": 1102,
+        "sales": 26
+      },
+      "4room": {
+        "price": 1084000,
+        "psf": 1083,
+        "sales": 52
+      }
     },
     "nearest_stations": [
       {
@@ -2569,6 +3188,13 @@
     "sold_units_by_type": {
       "3room": 114,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 360000,
+        "psf": 515,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2614,6 +3240,18 @@
       "3room": 92,
       "4room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 645,
+        "sales": 5
+      },
+      "4room": {
+        "price": 635000,
+        "psf": 590,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -2648,6 +3286,7 @@
       "4room": 104,
       "5room": 71
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -2691,6 +3330,7 @@
       "4room": 30,
       "5room": 26
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -2734,6 +3374,7 @@
       "4room": 92,
       "5room": 30
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -2777,6 +3418,13 @@
       "4room": 18,
       "5room": 54
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 848000,
+        "psf": 597,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2819,6 +3467,13 @@
     "sold_units_by_type": {
       "3room": 176
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 493,
+        "sales": 15
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -2842,6 +3497,13 @@
     "total_dwelling_units": 160,
     "sold_units_by_type": {
       "2room": 160
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 280000,
+        "psf": 660,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -2887,6 +3549,18 @@
       "3room": 85,
       "4room": 61
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 589,
+        "sales": 3
+      },
+      "4room": {
+        "price": 639000,
+        "psf": 618,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -2920,6 +3594,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 933500,
+        "psf": 863,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1160000,
+        "psf": 883,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2967,6 +3653,18 @@
       "5room": 62,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 555000,
+        "psf": 687,
+        "sales": 3
+      },
+      "5room": {
+        "price": 968888,
+        "psf": 672,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3000,6 +3698,18 @@
     "sold_units_by_type": {
       "4room": 91,
       "5room": 77
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 931500,
+        "psf": 857,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1126444,
+        "psf": 851,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3045,6 +3755,13 @@
       "4room": 42,
       "5room": 81
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1100000,
+        "psf": 730,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3077,6 +3794,13 @@
     "total_dwelling_units": 128,
     "sold_units_by_type": {
       "3room": 128
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 389000,
+        "psf": 509,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -3121,6 +3845,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3154,6 +3879,13 @@
     "sold_units_by_type": {
       "3room": 130,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 508,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3198,6 +3930,13 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1260000,
+        "psf": 727,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3233,6 +3972,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 375000,
+        "psf": 520,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -3277,6 +4023,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3313,6 +4060,13 @@
     },
     "rental_units_by_type": {
       "3room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 410500,
+        "psf": 569,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -3357,6 +4111,7 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3390,6 +4145,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3422,6 +4178,13 @@
     "total_dwelling_units": 200,
     "sold_units_by_type": {
       "3room": 200
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 372333,
+        "psf": 516,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3466,6 +4229,13 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1260000,
+        "psf": 727,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3499,6 +4269,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3531,6 +4302,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "4room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 638000,
+        "psf": 575,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3574,6 +4352,13 @@
     "sold_units_by_type": {
       "3room": 176
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 330000,
+        "psf": 472,
+        "sales": 15
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3598,6 +4383,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3631,6 +4417,18 @@
     "sold_units_by_type": {
       "3room": 77,
       "4room": 154
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 830000,
+        "psf": 1134,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1138444,
+        "psf": 1137,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -3676,6 +4474,18 @@
       "3room": 78,
       "4room": 156
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 830000,
+        "psf": 1134,
+        "sales": 6
+      },
+      "4room": {
+        "price": 1130088,
+        "psf": 1129,
+        "sales": 23
+      }
+    },
     "nearest_stations": [
       {
         "id": "caldecott",
@@ -3719,6 +4529,13 @@
     "sold_units_by_type": {
       "exec": 16
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1260000,
+        "psf": 727,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3754,6 +4571,18 @@
       "3room": 78,
       "4room": 76,
       "studio_apartment": 51
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 813000,
+        "psf": 1111,
+        "sales": 3
+      },
+      "4room": {
+        "price": 1170000,
+        "psf": 1169,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -3801,6 +4630,18 @@
       "4room": 78,
       "studio_apartment": 51
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 788000,
+        "psf": 1077,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1120888,
+        "psf": 1120,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "caldecott",
@@ -3844,6 +4685,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3877,6 +4719,7 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3912,6 +4755,23 @@
       "4room": 38,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 592888,
+        "psf": 744,
+        "sales": 1
+      },
+      "4room": {
+        "price": 793888,
+        "psf": 709,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1230000,
+        "psf": 757,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3945,6 +4805,7 @@
     "sold_units_by_type": {
       "4room": 32
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -3979,6 +4840,13 @@
       "3room": 42,
       "4room": 35,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 583000,
+        "psf": 732,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4015,6 +4883,13 @@
       "4room": 35,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 555000,
+        "psf": 697,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4048,6 +4923,7 @@
     "sold_units_by_type": {
       "4room": 32
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4082,6 +4958,23 @@
       "3room": 19,
       "4room": 63,
       "5room": 164
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 805888,
+        "psf": 1070,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1129000,
+        "psf": 1153,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1518000,
+        "psf": 1231,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -4128,6 +5021,18 @@
       "4room": 60,
       "5room": 158
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1141500,
+        "psf": 1165,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1510000,
+        "psf": 1199,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -4172,6 +5077,18 @@
       "3room": 19,
       "4room": 60,
       "5room": 158
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1125000,
+        "psf": 1149,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1375000,
+        "psf": 1134,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -4218,6 +5135,23 @@
       "4room": 68,
       "5room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 587000,
+        "psf": 737,
+        "sales": 1
+      },
+      "4room": {
+        "price": 828000,
+        "psf": 740,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1292500,
+        "psf": 755,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4252,6 +5186,23 @@
       "3room": 19,
       "4room": 60,
       "5room": 158
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 745000,
+        "psf": 989,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1064000,
+        "psf": 1086,
+        "sales": 12
+      },
+      "5room": {
+        "price": 1285000,
+        "psf": 1081,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -4298,6 +5249,18 @@
       "4room": 63,
       "5room": 164
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1110000,
+        "psf": 1133,
+        "sales": 7
+      },
+      "5room": {
+        "price": 1510000,
+        "psf": 1211,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "caldecott",
@@ -4342,6 +5305,13 @@
       "4room": 18,
       "5room": 54
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 811000,
+        "psf": 571,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bartley",
@@ -4376,6 +5346,18 @@
       "4room": 68,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 774444,
+        "psf": 685,
+        "sales": 2
+      },
+      "5room": {
+        "price": 952500,
+        "psf": 737,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4401,6 +5383,18 @@
       "3room": 75,
       "4room": 40,
       "5room": 7
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 609444,
+        "psf": 765,
+        "sales": 4
+      },
+      "4room": {
+        "price": 790000,
+        "psf": 692,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4435,6 +5429,13 @@
     "sold_units_by_type": {
       "4room": 115,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 870000,
+        "psf": 862,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4479,6 +5480,13 @@
     "sold_units_by_type": {
       "4room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 685000,
+        "psf": 573,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4512,6 +5520,18 @@
     "sold_units_by_type": {
       "4room": 115,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 918000,
+        "psf": 853,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1180000,
+        "psf": 953,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4558,6 +5578,23 @@
       "4room": 68,
       "5room": 9
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 607500,
+        "psf": 763,
+        "sales": 2
+      },
+      "4room": {
+        "price": 755000,
+        "psf": 674,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1254000,
+        "psf": 766,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4591,6 +5628,18 @@
     "sold_units_by_type": {
       "4room": 107,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 900000,
+        "psf": 929,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1150000,
+        "psf": 971,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4637,6 +5686,18 @@
       "4room": 68,
       "5room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 600000,
+        "psf": 753,
+        "sales": 7
+      },
+      "4room": {
+        "price": 857500,
+        "psf": 724,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4670,6 +5731,18 @@
     "sold_units_by_type": {
       "4room": 107,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 898000,
+        "psf": 919,
+        "sales": 9
+      },
+      "5room": {
+        "price": 1160000,
+        "psf": 980,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4714,6 +5787,13 @@
     "sold_units_by_type": {
       "4room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 750000,
+        "psf": 628,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4747,6 +5827,18 @@
     "sold_units_by_type": {
       "4room": 195,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 977500,
+        "psf": 1049,
+        "sales": 10
+      },
+      "5room": {
+        "price": 1276944,
+        "psf": 1078,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4793,6 +5885,23 @@
       "4room": 68,
       "5room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 558888,
+        "psf": 702,
+        "sales": 3
+      },
+      "4room": {
+        "price": 797500,
+        "psf": 712,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1175000,
+        "psf": 755,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4826,6 +5935,13 @@
     "sold_units_by_type": {
       "4room": 195,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 980000,
+        "psf": 1019,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -4874,6 +5990,18 @@
     "rental_units_by_type": {
       "3room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 635000,
+        "psf": 922,
+        "sales": 5
+      },
+      "4room": {
+        "price": 791888,
+        "psf": 827,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -4907,6 +6035,18 @@
     "sold_units_by_type": {
       "4room": 156,
       "5room": 73
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 981000,
+        "psf": 1026,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1175000,
+        "psf": 992,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4952,6 +6092,7 @@
     "rental_units_by_type": {
       "2room": 180
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -4999,6 +6140,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 675000,
+        "psf": 980,
+        "sales": 1
+      },
+      "4room": {
+        "price": 802000,
+        "psf": 898,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -5033,6 +6186,7 @@
     "rental_units_by_type": {
       "2room": 180
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5077,6 +6231,13 @@
       "4room": 21,
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 940000,
+        "psf": 726,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -5102,6 +6263,13 @@
       "4room": 68,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 782000,
+        "psf": 699,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -5125,6 +6293,13 @@
     "total_dwelling_units": 150,
     "sold_units_by_type": {
       "4room": 150
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 619500,
+        "psf": 559,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5169,6 +6344,7 @@
     "rental_units_by_type": {
       "1room": 257
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -5194,6 +6370,7 @@
     "rental_units_by_type": {
       "2room": 180
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5237,6 +6414,18 @@
     "sold_units_by_type": {
       "4room": 156,
       "5room": 73
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 944444,
+        "psf": 991,
+        "sales": 16
+      },
+      "5room": {
+        "price": 1240000,
+        "psf": 1047,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5282,6 +6471,18 @@
       "4room": 29,
       "5room": 111
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 880000,
+        "psf": 809,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1084000,
+        "psf": 812,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5325,6 +6526,18 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 910000,
+        "psf": 837,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1180000,
+        "psf": 884,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5370,6 +6583,13 @@
       "4room": 53,
       "5room": 87
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1224444,
+        "psf": 925,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5412,6 +6632,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "4room": 140
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 868000,
+        "psf": 798,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5457,6 +6684,18 @@
       "4room": 88,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 896000,
+        "psf": 824,
+        "sales": 7
+      },
+      "5room": {
+        "price": 1038888,
+        "psf": 818,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5500,6 +6739,18 @@
     "sold_units_by_type": {
       "3room": 346,
       "5room": 7
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 392000,
+        "psf": 513,
+        "sales": 13
+      },
+      "5room": {
+        "price": 980000,
+        "psf": 679,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5545,6 +6796,13 @@
       "3room": 148,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 542,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5578,6 +6836,13 @@
     "total_dwelling_units": 154,
     "sold_units_by_type": {
       "3room": 154
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 381944,
+        "psf": 546,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -5613,6 +6878,18 @@
     "sold_units_by_type": {
       "4room": 17,
       "5room": 51
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 720000,
+        "psf": 592,
+        "sales": 1
+      },
+      "5room": {
+        "price": 830000,
+        "psf": 584,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5650,6 +6927,7 @@
     "rental_units_by_type": {
       "2room": 126
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5687,6 +6965,13 @@
     "rental_units_by_type": {
       "2room": 117
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 290000,
+        "psf": 665,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5721,6 +7006,13 @@
     "sold_units_by_type": {
       "3room": 130,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 540,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5766,6 +7058,13 @@
       "3room": 120,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 372750,
+        "psf": 531,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5804,6 +7103,13 @@
     "rental_units_by_type": {
       "3room": 12
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 388000,
+        "psf": 515,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5838,6 +7144,13 @@
     "sold_units_by_type": {
       "4room": 152
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 621500,
+        "psf": 563,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bartley",
@@ -5871,6 +7184,13 @@
     "sold_units_by_type": {
       "3room": 320
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 376444,
+        "psf": 522,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5896,6 +7216,7 @@
     "rental_units_by_type": {
       "1room": 308
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -5930,6 +7251,18 @@
     "sold_units_by_type": {
       "4room": 67,
       "5room": 93
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 752000,
+        "psf": 668,
+        "sales": 2
+      },
+      "5room": {
+        "price": 975000,
+        "psf": 736,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -5966,6 +7299,18 @@
       "4room": 21,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 840000,
+        "psf": 716,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1035000,
+        "psf": 782,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6000,6 +7345,13 @@
     "sold_units_by_type": {
       "4room": 25,
       "5room": 10
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 750000,
+        "psf": 664,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6039,6 +7391,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 345000,
+        "psf": 486,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6074,6 +7433,18 @@
       "3room": 122,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 358000,
+        "psf": 512,
+        "sales": 3
+      },
+      "5room": {
+        "price": 935000,
+        "psf": 575,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6107,6 +7478,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 619,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6153,6 +7531,13 @@
       "4room": 17,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 596,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6188,6 +7573,13 @@
       "4room": 1,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 458688,
+        "psf": 636,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6221,6 +7613,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 624000,
+        "psf": 690,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6253,6 +7652,13 @@
     "total_dwelling_units": 114,
     "sold_units_by_type": {
       "4room": 114
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 532,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6288,6 +7694,13 @@
       "3room": 144,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 362000,
+        "psf": 502,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6313,6 +7726,13 @@
       "3room": 52,
       "4room": 17,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 402500,
+        "psf": 558,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6348,6 +7768,7 @@
       "3room": 21,
       "4room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6381,6 +7802,13 @@
     "sold_units_by_type": {
       "3room": 22,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 596,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6416,6 +7844,13 @@
       "3room": 28,
       "4room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 528000,
+        "psf": 629,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6448,6 +7883,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 820000,
+        "psf": 635,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6491,6 +7933,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 697,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6514,6 +7963,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 627000,
+        "psf": 693,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6540,6 +7996,13 @@
       "3room": 194,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 343000,
+        "psf": 483,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -6564,6 +8027,13 @@
     "sold_units_by_type": {
       "3room": 528,
       "5room": 11
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 338000,
+        "psf": 476,
+        "sales": 28
+      }
     },
     "nearest_stations": [
       {
@@ -6590,6 +8060,7 @@
       "2room": 58,
       "studio_apartment": 130
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -6614,6 +8085,13 @@
     "sold_units_by_type": {
       "3room": 168,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 593,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -6650,6 +8128,13 @@
       "3room": 196,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 360000,
+        "psf": 499,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -6683,6 +8168,13 @@
     "sold_units_by_type": {
       "3room": 92,
       "4room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 319888,
+        "psf": 521,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6725,6 +8217,13 @@
     "total_dwelling_units": 62,
     "sold_units_by_type": {
       "exec": 62
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 910444,
+        "psf": 579,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6769,6 +8268,13 @@
       "3room": 144,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 485,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -6793,6 +8299,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 506000,
+        "psf": 540,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -6816,6 +8329,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 534,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6851,6 +8371,7 @@
       "3room": 52,
       "4room": 35
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -6894,6 +8415,7 @@
       "3room": 66,
       "4room": 75
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -6937,6 +8459,7 @@
       "3room": 53,
       "4room": 49
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -6979,6 +8502,13 @@
     "sold_units_by_type": {
       "4room": 152
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 534,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -7013,6 +8543,13 @@
       "3room": 166,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 627,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -7046,6 +8583,13 @@
     "total_dwelling_units": 152,
     "sold_units_by_type": {
       "4room": 152
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 550,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -7083,6 +8627,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 382500,
+        "psf": 547,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -7129,6 +8680,13 @@
       "3room": 162,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400888,
+        "psf": 579,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -7173,6 +8731,7 @@
     "sold_units_by_type": {
       "4room": 104
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7216,6 +8775,7 @@
     "sold_units_by_type": {
       "4room": 112
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7260,6 +8820,7 @@
       "3room": 28,
       "4room": 62
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7305,6 +8866,7 @@
       "3room": 29,
       "4room": 40
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7348,6 +8910,13 @@
     "sold_units_by_type": {
       "3room": 168,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 412000,
+        "psf": 556,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7394,6 +8963,7 @@
       "3room": 22,
       "4room": 44
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7439,6 +9009,7 @@
       "3room": 13,
       "4room": 33
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7484,6 +9055,7 @@
       "3room": 13,
       "4room": 33
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7528,6 +9100,7 @@
       "2room": 62,
       "3room": 25
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7570,6 +9143,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 459000,
+        "psf": 526,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7616,6 +9196,7 @@
       "1room": 168,
       "2room": 144
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7658,6 +9239,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 505500,
+        "psf": 580,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7702,6 +9290,13 @@
     "sold_units_by_type": {
       "exec": 58
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 972888,
+        "psf": 619,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "mattar",
@@ -7745,6 +9340,7 @@
     "rental_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -7770,6 +9366,7 @@
     "rental_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -7796,6 +9393,7 @@
       "4room": 50,
       "5room": 26
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -7840,6 +9438,7 @@
       "4room": 74,
       "5room": 52
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7884,6 +9483,7 @@
       "4room": 72,
       "5room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7928,6 +9528,7 @@
       "4room": 35,
       "5room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -7971,6 +9572,13 @@
     "sold_units_by_type": {
       "4room": 170
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 465000,
+        "psf": 527,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -7996,6 +9604,7 @@
       "2room": 54,
       "4room": 50
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -8041,6 +9650,7 @@
       "3room": 28,
       "4room": 50
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -8086,6 +9696,7 @@
       "3room": 28,
       "4room": 50
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -8129,6 +9740,13 @@
     "sold_units_by_type": {
       "4room": 170
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 475000,
+        "psf": 538,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -8154,6 +9772,7 @@
       "4room": 40,
       "5room": 38
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8198,6 +9817,7 @@
       "4room": 40,
       "5room": 38
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8242,6 +9862,7 @@
       "4room": 40,
       "5room": 38
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8285,6 +9906,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 744500,
+        "psf": 590,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -8310,6 +9938,7 @@
       "4room": 40,
       "5room": 38
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8355,6 +9984,7 @@
       "4room": 67,
       "5room": 26
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8400,6 +10030,7 @@
       "4room": 72,
       "5room": 22
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8443,6 +10074,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 688000,
+        "psf": 561,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -8468,6 +10106,7 @@
       "3room": 42,
       "4room": 117
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8512,6 +10151,7 @@
       "3room": 26,
       "4room": 82
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8556,6 +10196,7 @@
       "3room": 28,
       "4room": 92
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8599,6 +10240,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 652500,
+        "psf": 518,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -8622,6 +10270,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 677500,
+        "psf": 538,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8647,6 +10302,13 @@
     "sold_units_by_type": {
       "4room": 190
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 463888,
+        "psf": 526,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -8670,6 +10332,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 465000,
+        "psf": 527,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8695,6 +10364,13 @@
     "sold_units_by_type": {
       "4room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 485000,
+        "psf": 549,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -8718,6 +10394,13 @@
     "total_dwelling_units": 266,
     "sold_units_by_type": {
       "4room": 266
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 465000,
+        "psf": 527,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -8744,6 +10427,7 @@
       "4room": 89,
       "5room": 13
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8779,6 +10463,7 @@
       "4room": 64,
       "5room": 31
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8802,6 +10487,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 685000,
+        "psf": 558,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -8828,6 +10520,7 @@
       "4room": 75,
       "5room": 10
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8862,6 +10555,7 @@
       "4room": 78,
       "5room": 13
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8896,6 +10590,7 @@
       "4room": 84,
       "5room": 14
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8929,6 +10624,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 687500,
+        "psf": 546,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -8954,6 +10656,7 @@
       "4room": 90,
       "5room": 15
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -8988,6 +10691,7 @@
       "4room": 96,
       "5room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -9023,6 +10727,7 @@
       "4room": 64,
       "5room": 32
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -9048,6 +10753,13 @@
       "3room": 170,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 364444,
+        "psf": 517,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -9071,6 +10783,13 @@
     "total_dwelling_units": 150,
     "sold_units_by_type": {
       "4room": 150
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 544,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9097,6 +10816,7 @@
       "4room": 22,
       "5room": 44
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -9131,6 +10851,7 @@
       "4room": 62,
       "5room": 23
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -9164,6 +10885,13 @@
     "sold_units_by_type": {
       "4room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 485000,
+        "psf": 549,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -9189,6 +10917,7 @@
       "4room": 62,
       "5room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -9233,6 +10962,7 @@
       "4room": 87,
       "5room": 35
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -9277,6 +11007,7 @@
       "4room": 47,
       "5room": 46
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -9310,6 +11041,13 @@
     "sold_units_by_type": {
       "4room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 454000,
+        "psf": 514,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -9333,6 +11071,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 688000,
+        "psf": 561,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9358,6 +11103,13 @@
     "sold_units_by_type": {
       "3room": 176
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 388000,
+        "psf": 538,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -9382,6 +11134,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 591500,
+        "psf": 470,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -9405,6 +11164,13 @@
     "total_dwelling_units": 176,
     "sold_units_by_type": {
       "3room": 176
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 500,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -9434,6 +11200,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 357000,
+        "psf": 510,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -9458,6 +11231,13 @@
     "sold_units_by_type": {
       "3room": 119,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 360000,
+        "psf": 507,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9484,6 +11264,7 @@
       "3room": 28,
       "4room": 95
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -9527,6 +11308,7 @@
       "3room": 15,
       "4room": 108
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -9570,6 +11352,7 @@
       "3room": 45,
       "4room": 67
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "woodleigh",
@@ -9613,6 +11396,13 @@
       "3room": 114,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 366000,
+        "psf": 516,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -9638,6 +11428,13 @@
       "3room": 126,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 375000,
+        "psf": 522,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -9661,6 +11458,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1057500,
+        "psf": 673,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9694,6 +11498,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 950000,
+        "psf": 605,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9729,6 +11540,18 @@
       "4room": 42,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 768000,
+        "psf": 693,
+        "sales": 3
+      },
+      "5room": {
+        "price": 894000,
+        "psf": 692,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -9763,6 +11586,18 @@
       "4room": 42,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 782000,
+        "psf": 705,
+        "sales": 3
+      },
+      "5room": {
+        "price": 902900,
+        "psf": 684,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -9795,6 +11630,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 970000,
+        "psf": 617,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9830,6 +11672,18 @@
       "4room": 48,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 655000,
+        "psf": 580,
+        "sales": 1
+      },
+      "5room": {
+        "price": 848000,
+        "psf": 615,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -9854,6 +11708,13 @@
     "sold_units_by_type": {
       "4room": 41,
       "5room": 5
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 536,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9880,6 +11741,13 @@
       "4room": 10,
       "5room": 6
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 799000,
+        "psf": 558,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -9904,6 +11772,18 @@
     "sold_units_by_type": {
       "4room": 28,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 581,
+        "sales": 1
+      },
+      "5room": {
+        "price": 810000,
+        "psf": 617,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9930,6 +11810,7 @@
       "4room": 14,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -9954,6 +11835,18 @@
     "sold_units_by_type": {
       "4room": 68,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 666500,
+        "psf": 595,
+        "sales": 2
+      },
+      "5room": {
+        "price": 787000,
+        "psf": 604,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9980,6 +11873,18 @@
       "4room": 56,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 581,
+        "sales": 1
+      },
+      "5room": {
+        "price": 805500,
+        "psf": 606,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10004,6 +11909,18 @@
     "sold_units_by_type": {
       "4room": 88,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 685000,
+        "psf": 612,
+        "sales": 3
+      },
+      "5room": {
+        "price": 815000,
+        "psf": 626,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10030,6 +11947,18 @@
       "4room": 48,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 647500,
+        "psf": 578,
+        "sales": 4
+      },
+      "5room": {
+        "price": 815000,
+        "psf": 626,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10053,6 +11982,13 @@
     "total_dwelling_units": 198,
     "sold_units_by_type": {
       "3room": 198
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 492,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -10079,6 +12015,18 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 658000,
+        "psf": 593,
+        "sales": 3
+      },
+      "5room": {
+        "price": 796500,
+        "psf": 612,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10103,6 +12051,13 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 16
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 665000,
+        "psf": 588,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10129,6 +12084,7 @@
       "4room": 10,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10154,6 +12110,7 @@
       "4room": 18,
       "5room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10177,6 +12134,13 @@
     "total_dwelling_units": 78,
     "sold_units_by_type": {
       "exec": 78
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 975500,
+        "psf": 621,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -10203,6 +12167,13 @@
       "4room": 28,
       "5room": 28
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 845000,
+        "psf": 643,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10228,6 +12199,18 @@
       "4room": 72,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 702000,
+        "psf": 604,
+        "sales": 1
+      },
+      "5room": {
+        "price": 875000,
+        "psf": 666,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -10251,6 +12234,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1081500,
+        "psf": 673,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -10277,6 +12267,13 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 890000,
+        "psf": 651,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10302,6 +12299,18 @@
       "4room": 78,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 679000,
+        "psf": 608,
+        "sales": 6
+      },
+      "5room": {
+        "price": 820066,
+        "psf": 612,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10326,6 +12335,13 @@
     "sold_units_by_type": {
       "3room": 198
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 357500,
+        "psf": 496,
+        "sales": 16
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10349,6 +12365,13 @@
     "total_dwelling_units": 139,
     "sold_units_by_type": {
       "4room": 139
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 995000,
+        "psf": 994,
+        "sales": 19
+      }
     },
     "nearest_stations": [
       {
@@ -10375,6 +12398,18 @@
       "3room": 68,
       "4room": 70
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 751500,
+        "psf": 1027,
+        "sales": 10
+      },
+      "4room": {
+        "price": 995000,
+        "psf": 994,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10400,6 +12435,18 @@
       "3room": 70,
       "4room": 70
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 740000,
+        "psf": 1011,
+        "sales": 13
+      },
+      "4room": {
+        "price": 983800,
+        "psf": 983,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10423,6 +12470,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "4room": 140
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 994000,
+        "psf": 993,
+        "sales": 18
+      }
     },
     "nearest_stations": [
       {
@@ -10449,6 +12503,7 @@
       "3room": 44,
       "4room": 173
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -10473,6 +12528,7 @@
     "sold_units_by_type": {
       "4room": 163
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -10498,6 +12554,7 @@
       "3room": 57,
       "4room": 105
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -10522,6 +12579,7 @@
     "sold_units_by_type": {
       "4room": 236
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -10546,6 +12604,7 @@
     "sold_units_by_type": {
       "4room": 233
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -10569,6 +12628,13 @@
     "total_dwelling_units": 198,
     "sold_units_by_type": {
       "3room": 198
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 496,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -10595,6 +12661,7 @@
       "2room": 150,
       "4room": 89
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "potong-pasir",
@@ -10619,6 +12686,13 @@
     "sold_units_by_type": {
       "3room": 168,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 478,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10646,6 +12720,13 @@
     },
     "rental_units_by_type": {
       "3room": 10
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 340000,
+        "psf": 554,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10690,6 +12771,13 @@
       "3room": 172,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 356000,
+        "psf": 494,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10724,6 +12812,18 @@
       "4room": 72,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 790000,
+        "psf": 713,
+        "sales": 4
+      },
+      "5room": {
+        "price": 999000,
+        "psf": 780,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10749,6 +12849,13 @@
       "4room": 72,
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1002500,
+        "psf": 779,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10773,6 +12880,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 902000,
+        "psf": 822,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1000000,
+        "psf": 781,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10802,6 +12921,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 361500,
+        "psf": 499,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -10827,6 +12953,13 @@
       "3room": 109,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 358000,
+        "psf": 489,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -10851,6 +12984,13 @@
     "sold_units_by_type": {
       "3room": 100,
       "4room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 303000,
+        "psf": 494,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10896,6 +13036,7 @@
       "3room": 39,
       "4room": 156
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -10941,6 +13082,7 @@
       "3room": 39,
       "4room": 156
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "caldecott",
@@ -10984,6 +13126,7 @@
     "sold_units_by_type": {
       "4room": 245
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "caldecott",
@@ -11029,6 +13172,7 @@
       "3room": 24,
       "4room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -11073,6 +13217,13 @@
       "4room": 48,
       "5room": 24
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 850000,
+        "psf": 642,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -11105,6 +13256,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "5room": 80
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 883000,
+        "psf": 664,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -11140,6 +13298,13 @@
       "4room": 48,
       "5room": 69
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 935000,
+        "psf": 670,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -11172,6 +13337,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "5room": 90
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 852500,
+        "psf": 639,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11206,6 +13378,13 @@
     "sold_units_by_type": {
       "3room": 80
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 333000,
+        "psf": 533,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -11239,6 +13418,7 @@
     "sold_units_by_type": {
       "5room": 87
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -11271,6 +13451,13 @@
     "total_dwelling_units": 87,
     "sold_units_by_type": {
       "5room": 87
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 980944,
+        "psf": 700,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -11306,6 +13493,7 @@
     "rental_units_by_type": {
       "1room": 258
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -11330,6 +13518,13 @@
     "sold_units_by_type": {
       "3room": 96,
       "4room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 303000,
+        "psf": 494,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11373,6 +13568,13 @@
     "sold_units_by_type": {
       "5room": 114
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 888000,
+        "psf": 665,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -11409,6 +13611,18 @@
     },
     "rental_units_by_type": {
       "2room": 2
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 340000,
+        "psf": 632,
+        "sales": 7
+      },
+      "3room": {
+        "price": 370000,
+        "psf": 531,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -11447,6 +13661,13 @@
       "2room": 254,
       "3room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 310000,
+        "psf": 670,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -11482,6 +13703,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 377500,
+        "psf": 516,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -11519,6 +13747,13 @@
     "rental_units_by_type": {
       "2room": 117
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 280000,
+        "psf": 605,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -11554,6 +13789,13 @@
     },
     "rental_units_by_type": {
       "2room": 70
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 272000,
+        "psf": 588,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11593,6 +13835,18 @@
       "2room": 63,
       "3room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 270250,
+        "psf": 591,
+        "sales": 4
+      },
+      "3room": {
+        "price": 285000,
+        "psf": 465,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -11628,6 +13882,13 @@
     },
     "rental_units_by_type": {
       "3room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 318000,
+        "psf": 484,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -11667,6 +13928,13 @@
       "2room": 68,
       "3room": 2
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 280000,
+        "psf": 619,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -11699,6 +13967,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "3room": 120
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 335000,
+        "psf": 510,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -11734,6 +14009,13 @@
       "4room": 21,
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 959000,
+        "psf": 739,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -11758,6 +14040,13 @@
     "sold_units_by_type": {
       "4room": 29,
       "5room": 116
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 877500,
+        "psf": 815,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11796,6 +14085,18 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 300000,
+        "psf": 516,
+        "sales": 1
+      },
+      "3room": {
+        "price": 387500,
+        "psf": 507,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -11829,6 +14130,18 @@
     "sold_units_by_type": {
       "4room": 29,
       "5room": 116
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 548,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1052000,
+        "psf": 814,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11864,6 +14177,7 @@
       "2room": 59,
       "studio_apartment": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -11898,6 +14212,7 @@
     "rental_units_by_type": {
       "2room": 237
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -11932,6 +14247,7 @@
     "rental_units_by_type": {
       "2room": 239
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -11965,6 +14281,13 @@
     "sold_units_by_type": {
       "3room": 136,
       "4room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 378000,
+        "psf": 549,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -12001,6 +14324,7 @@
       "2room": 229,
       "3room": 11
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12033,6 +14357,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "3room": 90
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 357500,
+        "psf": 536,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12068,6 +14399,18 @@
       "4room": 28,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 850000,
+        "psf": 745,
+        "sales": 2
+      },
+      "5room": {
+        "price": 952944,
+        "psf": 738,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -12092,6 +14435,18 @@
     "sold_units_by_type": {
       "3room": 68,
       "4room": 34
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 679000,
+        "psf": 928,
+        "sales": 8
+      },
+      "4room": {
+        "price": 915000,
+        "psf": 914,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -12135,6 +14490,13 @@
     "sold_units_by_type": {
       "3room": 26
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 318000,
+        "psf": 462,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12169,6 +14531,7 @@
       "3room": 24,
       "4room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12202,6 +14565,7 @@
     "sold_units_by_type": {
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12236,6 +14600,13 @@
       "3room": 148,
       "4room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 374000,
+        "psf": 551,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12269,6 +14640,13 @@
     "sold_units_by_type": {
       "4room": 269,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 907500,
+        "psf": 1053,
+        "sales": 24
+      }
     },
     "nearest_stations": [
       {
@@ -12312,6 +14690,13 @@
     "total_dwelling_units": 191,
     "sold_units_by_type": {
       "4room": 191
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1030000,
+        "psf": 1052,
+        "sales": 13
+      }
     },
     "nearest_stations": [
       {
@@ -12357,6 +14742,18 @@
       "4room": 82,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 985000,
+        "psf": 1006,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1272500,
+        "psf": 1075,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12400,6 +14797,13 @@
     "sold_units_by_type": {
       "4room": 191
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 957388,
+        "psf": 976,
+        "sales": 14
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12432,6 +14836,13 @@
     "total_dwelling_units": 308,
     "sold_units_by_type": {
       "4room": 308
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 887500,
+        "psf": 1027,
+        "sales": 14
+      }
     },
     "nearest_stations": [
       {
@@ -12466,6 +14877,18 @@
     "sold_units_by_type": {
       "5room": 57,
       "exec": 12
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 918000,
+        "psf": 636,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1200000,
+        "psf": 764,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12510,6 +14933,18 @@
       "3room": 139,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 330000,
+        "psf": 465,
+        "sales": 3
+      },
+      "5room": {
+        "price": 706888,
+        "psf": 498,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -12534,6 +14969,18 @@
     "sold_units_by_type": {
       "4room": 51,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 886000,
+        "psf": 791,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1003000,
+        "psf": 758,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12579,6 +15026,18 @@
       "4room": 48,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 888000,
+        "psf": 793,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1060000,
+        "psf": 794,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12612,6 +15071,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 892900,
+        "psf": 798,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1009000,
+        "psf": 756,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12647,6 +15118,18 @@
       "4room": 23,
       "5room": 46
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 975000,
+        "psf": 871,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1185000,
+        "psf": 902,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12680,6 +15163,18 @@
     "sold_units_by_type": {
       "4room": 34,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 880000,
+        "psf": 794,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1230000,
+        "psf": 937,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12715,6 +15210,18 @@
       "4room": 34,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 960000,
+        "psf": 866,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1034000,
+        "psf": 794,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12748,6 +15255,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 13
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 840888,
+        "psf": 750,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1044000,
+        "psf": 795,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12793,6 +15312,13 @@
       "4room": 24,
       "5room": 48
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1239000,
+        "psf": 943,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12836,6 +15362,18 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 850000,
+        "psf": 767,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1070000,
+        "psf": 822,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -12881,6 +15419,13 @@
       "3room": 74,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 548,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -12924,6 +15469,18 @@
     "sold_units_by_type": {
       "4room": 63,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 900000,
+        "psf": 796,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1158000,
+        "psf": 861,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12969,6 +15526,18 @@
       "4room": 24,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 988000,
+        "psf": 874,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1260000,
+        "psf": 959,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -13013,6 +15582,18 @@
       "4room": 34,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 905000,
+        "psf": 801,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1269000,
+        "psf": 966,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -13055,6 +15636,13 @@
     "total_dwelling_units": 10,
     "sold_units_by_type": {
       "3room": 10
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 519,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13100,6 +15688,13 @@
       "3room": 145,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 562,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -13133,6 +15728,13 @@
     "sold_units_by_type": {
       "3room": 154,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 411000,
+        "psf": 562,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13178,6 +15780,13 @@
       "3room": 142,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 587,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "toa-payoh",
@@ -13221,6 +15830,13 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 18
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 818988,
+        "psf": 728,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13266,6 +15882,18 @@
       "3room": 34,
       "4room": 112
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 692500,
+        "psf": 946,
+        "sales": 2
+      },
+      "4room": {
+        "price": 907500,
+        "psf": 907,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "bartley",
@@ -13308,6 +15936,13 @@
     "sold_units_by_type": {
       "3room": 176
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 351500,
+        "psf": 495,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -13331,6 +15966,13 @@
     "total_dwelling_units": 192,
     "sold_units_by_type": {
       "3room": 192
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 346500,
+        "psf": 471,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -13375,6 +16017,7 @@
     "sold_units_by_type": {
       "3room": 23
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -13418,6 +16061,13 @@
     "sold_units_by_type": {
       "3room": 45
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 341500,
+        "psf": 529,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -13451,6 +16101,13 @@
     "sold_units_by_type": {
       "3room": 33,
       "4room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 348000,
+        "psf": 539,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -13495,6 +16152,13 @@
     "sold_units_by_type": {
       "3room": 192
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 354000,
+        "psf": 484,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -13537,6 +16201,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "5room": 80
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1050000,
+        "psf": 739,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -13581,6 +16252,13 @@
     "sold_units_by_type": {
       "3room": 192
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 399000,
+        "psf": 531,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "braddell",
@@ -13623,6 +16301,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "exec": 64
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1200000,
+        "psf": 769,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13667,6 +16352,7 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "braddell",
@@ -13709,6 +16395,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1253000,
+        "psf": 803,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {

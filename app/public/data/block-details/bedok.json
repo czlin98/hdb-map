@@ -12,6 +12,13 @@
       "3room": 204,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 381044,
+        "psf": 600,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -36,6 +43,18 @@
     "sold_units_by_type": {
       "4room": 10,
       "5room": 92
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 539899,
+        "psf": 487,
+        "sales": 1
+      },
+      "5room": {
+        "price": 730224,
+        "psf": 512,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -70,6 +89,13 @@
     "sold_units_by_type": {
       "4room": 56,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 674000,
+        "psf": 674,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -107,6 +133,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 417500,
+        "psf": 569,
+        "sales": 10
+      },
+      "4room": {
+        "price": 480000,
+        "psf": 485,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -134,6 +172,13 @@
     "rental_units_by_type": {
       "2room": 133
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 310000,
+        "psf": 640,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -158,6 +203,13 @@
     "sold_units_by_type": {
       "4room": 16,
       "5room": 94
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 491,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -192,6 +244,7 @@
     "sold_units_by_type": {
       "exec": 10
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -219,6 +272,13 @@
       "5room": 2,
       "exec": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 423000,
+        "psf": 523,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -243,6 +303,13 @@
     "sold_units_by_type": {
       "3room": 16,
       "4room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 575,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -278,6 +345,18 @@
       "4room": 22,
       "5room": 51
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 765500,
+        "psf": 684,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1025000,
+        "psf": 762,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -304,6 +383,18 @@
       "4room": 26,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 397500,
+        "psf": 550,
+        "sales": 4
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 541,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -328,6 +419,18 @@
     "sold_units_by_type": {
       "3room": 88,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 448888,
+        "psf": 622,
+        "sales": 3
+      },
+      "4room": {
+        "price": 588500,
+        "psf": 584,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -363,6 +466,13 @@
       "4room": 22,
       "5room": 51
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1113000,
+        "psf": 824,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -389,6 +499,18 @@
       "4room": 26,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 5
+      },
+      "4room": {
+        "price": 480000,
+        "psf": 490,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -413,6 +535,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 653500,
+        "psf": 502,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -447,6 +576,7 @@
     "sold_units_by_type": {
       "exec": 55
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -482,6 +612,13 @@
       "4room": 26,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 434084,
+        "psf": 561,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -506,6 +643,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 432500,
+        "psf": 578,
+        "sales": 6
+      },
+      "4room": {
+        "price": 590000,
+        "psf": 589,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -540,6 +689,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -567,6 +717,13 @@
     "rental_units_by_type": {
       "2room": 134
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 305000,
+        "psf": 630,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -591,6 +748,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 551,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -614,6 +778,13 @@
     "total_dwelling_units": 43,
     "sold_units_by_type": {
       "exec": 43
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1200000,
+        "psf": 764,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -649,6 +820,18 @@
       "3room": 132,
       "4room": 22
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 434000,
+        "psf": 602,
+        "sales": 3
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 562,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -674,6 +857,18 @@
       "3room": 72,
       "4room": 48
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 437000,
+        "psf": 606,
+        "sales": 3
+      },
+      "4room": {
+        "price": 558444,
+        "psf": 564,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -698,6 +893,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -732,6 +928,18 @@
       "3room": 132,
       "4room": 22
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 504,
+        "sales": 3
+      },
+      "4room": {
+        "price": 600000,
+        "psf": 613,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -758,6 +966,18 @@
       "4room": 66,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 443500,
+        "psf": 603,
+        "sales": 6
+      },
+      "4room": {
+        "price": 589000,
+        "psf": 588,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -781,6 +1001,13 @@
     "total_dwelling_units": 47,
     "sold_units_by_type": {
       "exec": 47
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1200000,
+        "psf": 756,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -818,6 +1045,23 @@
       "5room": 3,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425444,
+        "psf": 555,
+        "sales": 6
+      },
+      "4room": {
+        "price": 565000,
+        "psf": 577,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1050000,
+        "psf": 598,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -843,6 +1087,7 @@
       "3room": 24,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -877,6 +1122,13 @@
       "4room": 22,
       "5room": 51
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 960000,
+        "psf": 737,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -910,6 +1162,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1080000,
+        "psf": 712,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -933,6 +1192,13 @@
     "total_dwelling_units": 2,
     "sold_units_by_type": {
       "exec": 2
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 970000,
+        "psf": 635,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -958,6 +1224,13 @@
     "sold_units_by_type": {
       "exec": 84
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1240000,
+        "psf": 806,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -981,6 +1254,13 @@
     "total_dwelling_units": 81,
     "sold_units_by_type": {
       "exec": 81
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 975000,
+        "psf": 620,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1015,6 +1295,13 @@
     "sold_units_by_type": {
       "exec": 67
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1170000,
+        "psf": 744,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -1039,6 +1326,18 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 708000,
+        "psf": 658,
+        "sales": 1
+      },
+      "5room": {
+        "price": 905000,
+        "psf": 712,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1067,6 +1366,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 532,
+        "sales": 3
+      },
+      "exec": {
+        "price": 1030000,
+        "psf": 594,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -1090,6 +1401,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 560,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1125,6 +1443,13 @@
       "4room": 28,
       "5room": 20
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1017500,
+        "psf": 781,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -1159,6 +1484,7 @@
       "4room": 12,
       "5room": 84
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -1184,6 +1510,7 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -1218,6 +1545,18 @@
       "4room": 39,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 722000,
+        "psf": 634,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1050000,
+        "psf": 750,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -1242,6 +1581,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 84
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 536,
+        "sales": 1
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 524,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1276,6 +1627,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 690500,
+        "psf": 520,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1320,6 +1678,18 @@
       "4room": 23,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 812000,
+        "psf": 725,
+        "sales": 2
+      },
+      "5room": {
+        "price": 999999,
+        "psf": 715,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -1346,6 +1716,13 @@
     },
     "rental_units_by_type": {
       "2room": 126
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 325000,
+        "psf": 686,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1381,6 +1758,13 @@
       "3room": 40,
       "4room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 557500,
+        "psf": 554,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -1415,6 +1799,13 @@
       "4room": 18,
       "5room": 6
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 870000,
+        "psf": 657,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -1441,6 +1832,13 @@
     },
     "rental_units_by_type": {
       "2room": 128
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 325000,
+        "psf": 686,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1474,6 +1872,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1094000,
+        "psf": 678,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1509,6 +1914,18 @@
       "4room": 23,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 790000,
+        "psf": 706,
+        "sales": 3
+      },
+      "5room": {
+        "price": 948888,
+        "psf": 678,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -1535,6 +1952,18 @@
       "4room": 33,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 451000,
+        "psf": 567,
+        "sales": 7
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 531,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -1558,6 +1987,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 975000,
+        "psf": 601,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1592,6 +2028,18 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 12
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 740000,
+        "psf": 661,
+        "sales": 1
+      },
+      "5room": {
+        "price": 980000,
+        "psf": 717,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1629,6 +2077,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 455444,
+        "psf": 570,
+        "sales": 10
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 493,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -1664,6 +2124,23 @@
       "4room": 48,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428888,
+        "psf": 595,
+        "sales": 1
+      },
+      "4room": {
+        "price": 577500,
+        "psf": 583,
+        "sales": 2
+      },
+      "5room": {
+        "price": 899990,
+        "psf": 624,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -1698,6 +2175,18 @@
       "4room": 23,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 825000,
+        "psf": 737,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1052000,
+        "psf": 814,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -1724,6 +2213,18 @@
       "4room": 36,
       "5room": 2,
       "exec": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 547,
+        "sales": 9
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 521,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1759,6 +2260,13 @@
       "3room": 81,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 448000,
+        "psf": 603,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -1793,6 +2301,13 @@
       "4room": 16,
       "5room": 92
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 760000,
+        "psf": 574,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -1826,6 +2341,13 @@
     "sold_units_by_type": {
       "4room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 559,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -1849,6 +2371,13 @@
     "total_dwelling_units": 154,
     "sold_units_by_type": {
       "4room": 154
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 520,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1882,6 +2411,13 @@
     "total_dwelling_units": 32,
     "sold_units_by_type": {
       "4room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 565,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1917,6 +2453,7 @@
     "rental_units_by_type": {
       "1room": 308
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -1951,6 +2488,18 @@
       "4room": 16,
       "5room": 92
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 522,
+        "sales": 1
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 508,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -1983,6 +2532,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 568,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2017,6 +2573,13 @@
     "sold_units_by_type": {
       "4room": 154
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 505000,
+        "psf": 510,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -2050,6 +2613,13 @@
     "sold_units_by_type": {
       "3room": 83,
       "4room": 17
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 455500,
+        "psf": 632,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2087,6 +2657,13 @@
       "5room": 4,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 474000,
+        "psf": 542,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -2110,6 +2687,13 @@
     "total_dwelling_units": 126,
     "sold_units_by_type": {
       "4room": 126
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 577,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2145,6 +2729,13 @@
       "3room": 30,
       "4room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 386500,
+        "psf": 536,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -2177,6 +2768,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 599000,
+        "psf": 562,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2212,6 +2810,18 @@
       "3room": 121,
       "4room": 33
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 397500,
+        "psf": 551,
+        "sales": 6
+      },
+      "4room": {
+        "price": 535000,
+        "psf": 540,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -2235,6 +2845,13 @@
     "total_dwelling_units": 114,
     "sold_units_by_type": {
       "4room": 114
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 547500,
+        "psf": 606,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2270,6 +2887,13 @@
       "3room": 121,
       "4room": 33
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 578,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -2293,6 +2917,13 @@
     "total_dwelling_units": 124,
     "sold_units_by_type": {
       "4room": 124
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 608,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2328,6 +2959,13 @@
       "3room": 117,
       "4room": 39
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 541,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -2352,6 +2990,13 @@
     "sold_units_by_type": {
       "3room": 32,
       "4room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 630,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2388,6 +3033,18 @@
       "4room": 39,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 417500,
+        "psf": 565,
+        "sales": 6
+      },
+      "4room": {
+        "price": 536500,
+        "psf": 569,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -2412,6 +3069,18 @@
     "sold_units_by_type": {
       "3room": 32,
       "4room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 417500,
+        "psf": 606,
+        "sales": 2
+      },
+      "4room": {
+        "price": 620000,
+        "psf": 554,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2450,6 +3119,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 427500,
+        "psf": 579,
+        "sales": 4
+      },
+      "4room": {
+        "price": 545000,
+        "psf": 550,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -2474,6 +3155,13 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 597,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2510,6 +3198,18 @@
       "4room": 38,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 564,
+        "sales": 6
+      },
+      "4room": {
+        "price": 521500,
+        "psf": 555,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -2544,6 +3244,7 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -2578,6 +3279,7 @@
     "rental_units_by_type": {
       "2room": 234
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bayshore",
@@ -2610,6 +3312,13 @@
     "total_dwelling_units": 150,
     "sold_units_by_type": {
       "4room": 150
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 529000,
+        "psf": 534,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2644,6 +3353,13 @@
     "sold_units_by_type": {
       "exec": 70
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 971500,
+        "psf": 612,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -2677,6 +3393,13 @@
     "sold_units_by_type": {
       "4room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 569000,
+        "psf": 575,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -2701,6 +3424,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 608000,
+        "psf": 681,
+        "sales": 3
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 564,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2735,6 +3470,13 @@
     "sold_units_by_type": {
       "4room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 547000,
+        "psf": 552,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -2758,6 +3500,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 608,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2792,6 +3541,13 @@
     "sold_units_by_type": {
       "4room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 522500,
+        "psf": 528,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -2815,6 +3571,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 627000,
+        "psf": 566,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2850,6 +3613,18 @@
       "3room": 121,
       "4room": 33
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 422500,
+        "psf": 582,
+        "sales": 6
+      },
+      "4room": {
+        "price": 510000,
+        "psf": 515,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -2882,6 +3657,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 577500,
+        "psf": 639,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2918,6 +3700,23 @@
       "4room": 33,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438444,
+        "psf": 608,
+        "sales": 2
+      },
+      "4room": {
+        "price": 531500,
+        "psf": 537,
+        "sales": 2
+      },
+      "exec": {
+        "price": 918888,
+        "psf": 573,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -2950,6 +3749,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 562,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2985,6 +3791,13 @@
       "3room": 27,
       "4room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 385000,
+        "psf": 534,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -3018,6 +3831,18 @@
     "sold_units_by_type": {
       "3room": 87,
       "4room": 52
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 454500,
+        "psf": 660,
+        "sales": 6
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 641,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3053,6 +3878,18 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 572,
+        "sales": 1
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 524,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -3085,6 +3922,13 @@
     "total_dwelling_units": 70,
     "sold_units_by_type": {
       "exec": 70
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 912500,
+        "psf": 593,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -3125,6 +3969,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 423500,
+        "psf": 584,
+        "sales": 8
+      },
+      "4room": {
+        "price": 528000,
+        "psf": 533,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -3158,6 +4014,13 @@
     "sold_units_by_type": {
       "3room": 16,
       "4room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 639,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3193,6 +4056,18 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 568,
+        "sales": 2
+      },
+      "5room": {
+        "price": 678000,
+        "psf": 538,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -3227,6 +4102,18 @@
       "3room": 72,
       "4room": 36
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 452000,
+        "psf": 656,
+        "sales": 2
+      },
+      "4room": {
+        "price": 600000,
+        "psf": 664,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -3260,6 +4147,13 @@
     "sold_units_by_type": {
       "5room": 95
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 950000,
+        "psf": 674,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -3283,6 +4177,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "5room": 140
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 880000,
+        "psf": 681,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3318,6 +4219,18 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 675,
+        "sales": 1
+      },
+      "5room": {
+        "price": 731250,
+        "psf": 557,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -3352,6 +4265,18 @@
       "4room": 78,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 586,
+        "sales": 3
+      },
+      "5room": {
+        "price": 697500,
+        "psf": 531,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -3385,6 +4310,18 @@
     "sold_units_by_type": {
       "4room": 88,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 588888,
+        "psf": 651,
+        "sales": 3
+      },
+      "5room": {
+        "price": 735000,
+        "psf": 560,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3421,6 +4358,7 @@
       "4room": 16,
       "5room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -3455,6 +4393,13 @@
       "3room": 32,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 452500,
+        "psf": 657,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -3487,6 +4432,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 949000,
+        "psf": 617,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3522,6 +4474,13 @@
       "4room": 82,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 603,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -3556,6 +4515,18 @@
       "4room": 78,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 630,
+        "sales": 5
+      },
+      "5room": {
+        "price": 747500,
+        "psf": 569,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -3588,6 +4559,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 593000,
+        "psf": 647,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3622,6 +4600,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 625,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -3654,6 +4639,13 @@
     "total_dwelling_units": 182,
     "sold_units_by_type": {
       "4room": 182
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 507,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3689,6 +4681,18 @@
       "3room": 52,
       "4room": 52
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 456000,
+        "psf": 672,
+        "sales": 3
+      },
+      "4room": {
+        "price": 572000,
+        "psf": 633,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -3722,6 +4726,18 @@
     "sold_units_by_type": {
       "3room": 53,
       "4room": 52
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 678,
+        "sales": 3
+      },
+      "4room": {
+        "price": 602500,
+        "psf": 651,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3757,6 +4773,18 @@
       "2room": 28,
       "4room": 41,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1130000,
+        "psf": 1129,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1490888,
+        "psf": 1226,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3803,6 +4831,23 @@
       "4room": 28,
       "5room": 30
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 510888,
+        "psf": 1010,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1015000,
+        "psf": 1014,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1540000,
+        "psf": 1266,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -3847,6 +4892,18 @@
       "4room": 30,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 945000,
+        "psf": 944,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1430000,
+        "psf": 1176,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -3889,6 +4946,18 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1028000,
+        "psf": 1027,
+        "sales": 7
+      },
+      "5room": {
+        "price": 1265000,
+        "psf": 1040,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3933,6 +5002,18 @@
       "4room": 32,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 947500,
+        "psf": 947,
+        "sales": 8
+      },
+      "5room": {
+        "price": 1448888,
+        "psf": 1191,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -3975,6 +5056,18 @@
     "sold_units_by_type": {
       "4room": 83,
       "5room": 34
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 975000,
+        "psf": 974,
+        "sales": 15
+      },
+      "5room": {
+        "price": 1350000,
+        "psf": 1110,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4019,6 +5112,18 @@
       "2room": 68,
       "4room": 85
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 420000,
+        "psf": 1027,
+        "sales": 1
+      },
+      "4room": {
+        "price": 964888,
+        "psf": 964,
+        "sales": 14
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4061,6 +5166,13 @@
     "sold_units_by_type": {
       "2room": 68,
       "4room": 83
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1058000,
+        "psf": 1057,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -4105,6 +5217,13 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1113000,
+        "psf": 680,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4148,6 +5267,13 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 653,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4189,6 +5315,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 705,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4233,6 +5366,13 @@
       "3room": 12,
       "4room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 602,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4274,6 +5414,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 557577,
+        "psf": 616,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4317,6 +5464,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1039000,
+        "psf": 661,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4358,6 +5512,13 @@
     "total_dwelling_units": 20,
     "sold_units_by_type": {
       "exec": 20
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 995000,
+        "psf": 612,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4401,6 +5562,7 @@
     "sold_units_by_type": {
       "exec": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4442,6 +5604,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 624444,
+        "psf": 621,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4486,6 +5655,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 548000,
+        "psf": 606,
+        "sales": 1
+      },
+      "5room": {
+        "price": 780000,
+        "psf": 594,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4527,6 +5708,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 620,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -4570,6 +5758,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 607500,
+        "psf": 607,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4611,6 +5806,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1035000,
+        "psf": 659,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4655,6 +5857,7 @@
       "3room": 14,
       "4room": 5
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4696,6 +5899,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 590,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4740,6 +5950,13 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568888,
+        "psf": 629,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4782,6 +5999,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 556500,
+        "psf": 615,
+        "sales": 2
+      },
+      "5room": {
+        "price": 780000,
+        "psf": 594,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4826,6 +6055,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 554500,
+        "psf": 613,
+        "sales": 2
+      },
+      "5room": {
+        "price": 808000,
+        "psf": 615,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -4869,6 +6110,13 @@
       "3room": 264,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 392000,
+        "psf": 557,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -4893,6 +6141,13 @@
     "sold_units_by_type": {
       "4room": 136,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 710888,
+        "psf": 718,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4919,6 +6174,18 @@
       "4room": 76,
       "5room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 730000,
+        "psf": 737,
+        "sales": 6
+      },
+      "5room": {
+        "price": 880000,
+        "psf": 743,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -4944,6 +6211,13 @@
       "4room": 136,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 775000,
+        "psf": 798,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -4968,6 +6242,13 @@
     "sold_units_by_type": {
       "4room": 144
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 786000,
+        "psf": 798,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -4991,6 +6272,13 @@
     "total_dwelling_units": 144,
     "sold_units_by_type": {
       "4room": 144
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 785444,
+        "psf": 802,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -5017,6 +6305,13 @@
       "4room": 90,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 860000,
+        "psf": 859,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -5042,6 +6337,18 @@
       "3room": 36,
       "4room": 90
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 640000,
+        "psf": 874,
+        "sales": 5
+      },
+      "4room": {
+        "price": 845000,
+        "psf": 844,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -5066,6 +6373,18 @@
     "sold_units_by_type": {
       "4room": 108,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 849000,
+        "psf": 848,
+        "sales": 12
+      },
+      "5room": {
+        "price": 1070000,
+        "psf": 880,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5101,6 +6420,18 @@
       "4room": 108,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 863000,
+        "psf": 862,
+        "sales": 14
+      },
+      "5room": {
+        "price": 1029000,
+        "psf": 846,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -5126,6 +6457,18 @@
       "3room": 22,
       "4room": 82
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 621000,
+        "psf": 848,
+        "sales": 3
+      },
+      "4room": {
+        "price": 844500,
+        "psf": 844,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -5150,6 +6493,18 @@
     "sold_units_by_type": {
       "3room": 58,
       "4room": 26
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 628944,
+        "psf": 859,
+        "sales": 8
+      },
+      "4room": {
+        "price": 865000,
+        "psf": 864,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5177,6 +6532,18 @@
       "3room": 30,
       "4room": 30,
       "studio_apartment": 23
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 615000,
+        "psf": 840,
+        "sales": 4
+      },
+      "4room": {
+        "price": 852944,
+        "psf": 852,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5214,6 +6581,18 @@
       "4room": 36,
       "studio_apartment": 51
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 670000,
+        "psf": 915,
+        "sales": 3
+      },
+      "4room": {
+        "price": 872500,
+        "psf": 872,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -5246,6 +6625,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 758000,
+        "psf": 618,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5281,6 +6667,13 @@
       "3room": 135,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 377500,
+        "psf": 512,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -5315,6 +6708,13 @@
       "3room": 206,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 406500,
+        "psf": 581,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5340,6 +6740,13 @@
       "3room": 10,
       "4room": 20,
       "5room": 56
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 738000,
+        "psf": 516,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5374,6 +6781,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 587,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5398,6 +6812,13 @@
     "sold_units_by_type": {
       "3room": 162,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 360000,
+        "psf": 500,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -5433,6 +6854,13 @@
       "3room": 204,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 518000,
+        "psf": 585,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5459,6 +6887,13 @@
       "5room": 3,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 455500,
+        "psf": 614,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5482,6 +6917,13 @@
     "total_dwelling_units": 23,
     "sold_units_by_type": {
       "3room": 23
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 574,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5510,6 +6952,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 635,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5534,6 +6983,7 @@
     "sold_units_by_type": {
       "3room": 39
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5558,6 +7008,7 @@
     "sold_units_by_type": {
       "3room": 42
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5581,6 +7032,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 810000,
+        "psf": 643,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5607,6 +7065,13 @@
       "3room": 162,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 366500,
+        "psf": 516,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5632,6 +7097,13 @@
       "3room": 32,
       "4room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 469000,
+        "psf": 516,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5656,6 +7128,7 @@
     "sold_units_by_type": {
       "3room": 33
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5682,6 +7155,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 652,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5707,6 +7187,13 @@
       "3room": 114,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 488500,
+        "psf": 667,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5730,6 +7217,13 @@
     "total_dwelling_units": 31,
     "sold_units_by_type": {
       "3room": 31
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 464000,
+        "psf": 612,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5756,6 +7250,13 @@
       "3room": 53,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 587,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5780,6 +7281,18 @@
     "sold_units_by_type": {
       "3room": 47,
       "4room": 47
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 662000,
+        "psf": 891,
+        "sales": 1
+      },
+      "4room": {
+        "price": 971000,
+        "psf": 960,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5806,6 +7319,18 @@
       "4room": 66,
       "5room": 31
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 940000,
+        "psf": 950,
+        "sales": 2
+      },
+      "5room": {
+        "price": 980000,
+        "psf": 813,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5830,6 +7355,18 @@
     "sold_units_by_type": {
       "4room": 63,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 940000,
+        "psf": 966,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1060000,
+        "psf": 856,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5856,6 +7393,18 @@
       "3room": 33,
       "4room": 64
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 699000,
+        "psf": 941,
+        "sales": 2
+      },
+      "4room": {
+        "price": 910000,
+        "psf": 899,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5880,6 +7429,18 @@
     "sold_units_by_type": {
       "3room": 130,
       "4room": 26
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 579,
+        "sales": 7
+      },
+      "4room": {
+        "price": 610000,
+        "psf": 578,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5906,6 +7467,7 @@
     "rental_units_by_type": {
       "1room": 264
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5930,6 +7492,18 @@
     "sold_units_by_type": {
       "3room": 63,
       "4room": 32
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 655000,
+        "psf": 981,
+        "sales": 5
+      },
+      "4room": {
+        "price": 872500,
+        "psf": 836,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5956,6 +7530,13 @@
       "4room": 66,
       "5room": 31
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 950000,
+        "psf": 959,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -5980,6 +7561,18 @@
     "sold_units_by_type": {
       "4room": 66,
       "5room": 31
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 960000,
+        "psf": 949,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1073444,
+        "psf": 890,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6006,6 +7599,13 @@
       "4room": 79,
       "5room": 15
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 914000,
+        "psf": 923,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6030,6 +7630,13 @@
     "sold_units_by_type": {
       "3room": 32,
       "4room": 63
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 896944,
+        "psf": 873,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6056,6 +7663,18 @@
       "3room": 33,
       "4room": 64
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 688500,
+        "psf": 927,
+        "sales": 2
+      },
+      "4room": {
+        "price": 918000,
+        "psf": 879,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6079,6 +7698,13 @@
     "total_dwelling_units": 136,
     "sold_units_by_type": {
       "4room": 136
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1165000,
+        "psf": 1176,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -6105,6 +7731,13 @@
       "2room": 28,
       "4room": 134
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1104444,
+        "psf": 1115,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6130,6 +7763,7 @@
       "2room": 172,
       "4room": 30
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6154,6 +7788,13 @@
     "sold_units_by_type": {
       "3room": 130,
       "4room": 26
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 592,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6180,6 +7821,7 @@
     "rental_units_by_type": {
       "1room": 264
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6205,6 +7847,7 @@
     "rental_units_by_type": {
       "1room": 264
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6229,6 +7872,13 @@
     "sold_units_by_type": {
       "3room": 130,
       "4room": 26
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 473000,
+        "psf": 602,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6255,6 +7905,13 @@
       "4room": 34,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 688888,
+        "psf": 615,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6279,6 +7936,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6304,6 +7962,18 @@
       "4room": 27,
       "5room": 55
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 683000,
+        "psf": 610,
+        "sales": 1
+      },
+      "5room": {
+        "price": 854000,
+        "psf": 619,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6328,6 +7998,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6353,6 +8024,7 @@
       "4room": 41,
       "5room": 31
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6377,6 +8049,13 @@
     "sold_units_by_type": {
       "3room": 230,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 423000,
+        "psf": 569,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -6403,6 +8082,13 @@
       "3room": 228,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 404000,
+        "psf": 577,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6427,6 +8113,7 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6452,6 +8139,13 @@
       "3room": 228,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 569,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6475,6 +8169,13 @@
     "total_dwelling_units": 68,
     "sold_units_by_type": {
       "exec": 68
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1153000,
+        "psf": 736,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6501,6 +8202,13 @@
       "3room": 204,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 391000,
+        "psf": 616,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6526,6 +8234,7 @@
     "rental_units_by_type": {
       "1room": 216
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6551,6 +8260,13 @@
       "3room": 226,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 543,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6574,6 +8290,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 810000,
+        "psf": 638,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6609,6 +8332,7 @@
     "rental_units_by_type": {
       "1room": 216
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6632,6 +8356,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 755000,
+        "psf": 594,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6657,6 +8388,13 @@
     "sold_units_by_type": {
       "3room": 254,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 372444,
+        "psf": 527,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -6685,6 +8423,13 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 541,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -6709,6 +8454,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 751444,
+        "psf": 597,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6732,6 +8484,13 @@
     "total_dwelling_units": 210,
     "sold_units_by_type": {
       "4room": 210
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 475000,
+        "psf": 490,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -6775,6 +8534,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 698888,
+        "psf": 570,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6798,6 +8564,13 @@
     "total_dwelling_units": 210,
     "sold_units_by_type": {
       "4room": 210
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 506,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6832,6 +8605,13 @@
     "sold_units_by_type": {
       "4room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 460000,
+        "psf": 521,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6855,6 +8635,13 @@
     "total_dwelling_units": 210,
     "sold_units_by_type": {
       "4room": 210
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 445000,
+        "psf": 492,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6881,6 +8668,18 @@
       "3room": 119,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 376944,
+        "psf": 539,
+        "sales": 4
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 458,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6904,6 +8703,13 @@
     "total_dwelling_units": 210,
     "sold_units_by_type": {
       "4room": 210
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 478000,
+        "psf": 529,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6948,6 +8754,13 @@
       "3room": 119,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 584,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -6975,6 +8788,13 @@
     "rental_units_by_type": {
       "2room": 138
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 314000,
+        "psf": 663,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bayshore",
@@ -7000,6 +8820,7 @@
     "rental_units_by_type": {
       "1room": 189
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7024,6 +8845,18 @@
     "sold_units_by_type": {
       "3room": 140,
       "4room": 28
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 569,
+        "sales": 7
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 525,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7068,6 +8901,7 @@
     "rental_units_by_type": {
       "1room": 189
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7092,6 +8926,13 @@
     "sold_units_by_type": {
       "3room": 204,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 401400,
+        "psf": 557,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -7118,6 +8959,13 @@
       "3room": 138,
       "4room": 28,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 365000,
+        "psf": 506,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7162,6 +9010,13 @@
       "3room": 126,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 543,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7187,6 +9042,18 @@
       "3room": 166,
       "4room": 24,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 569,
+        "sales": 5
+      },
+      "4room": {
+        "price": 535000,
+        "psf": 540,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7223,6 +9090,18 @@
       "4room": 24,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 603,
+        "sales": 3
+      },
+      "4room": {
+        "price": 566388,
+        "psf": 572,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -7255,6 +9134,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 563500,
+        "psf": 569,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7289,6 +9175,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 543000,
+        "psf": 548,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7321,6 +9214,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 752888,
+        "psf": 593,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7355,6 +9255,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 749888,
+        "psf": 590,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7388,6 +9295,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 788888,
+        "psf": 621,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7420,6 +9334,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 528888,
+        "psf": 534,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7456,6 +9377,23 @@
       "4room": 20,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 451000,
+        "psf": 616,
+        "sales": 4
+      },
+      "4room": {
+        "price": 563000,
+        "psf": 569,
+        "sales": 1
+      },
+      "5room": {
+        "price": 860000,
+        "psf": 587,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7488,6 +9426,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 488000,
+        "psf": 540,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7535,6 +9480,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 564,
+        "sales": 2
+      },
+      "4room": {
+        "price": 558000,
+        "psf": 570,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7560,6 +9517,18 @@
       "3room": 136,
       "4room": 20,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 601,
+        "sales": 3
+      },
+      "4room": {
+        "price": 585000,
+        "psf": 591,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7593,6 +9562,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 545,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7628,6 +9604,18 @@
       "3room": 132,
       "4room": 14
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 610,
+        "sales": 3
+      },
+      "4room": {
+        "price": 490000,
+        "psf": 495,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7660,6 +9648,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 561,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7694,6 +9689,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 700500,
+        "psf": 547,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7726,6 +9728,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 670000,
+        "psf": 514,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7763,6 +9772,18 @@
       "5room": 3,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 569,
+        "sales": 1
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 535,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7796,6 +9817,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 835000,
+        "psf": 652,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7821,6 +9849,13 @@
       "3room": 142,
       "4room": 14,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 596,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7858,6 +9893,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 615,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7881,6 +9923,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 460000,
+        "psf": 509,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7927,6 +9976,18 @@
       "5room": 1,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 436500,
+        "psf": 605,
+        "sales": 6
+      },
+      "exec": {
+        "price": 930000,
+        "psf": 580,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7953,6 +10014,18 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 451000,
+        "psf": 591,
+        "sales": 10
+      },
+      "4room": {
+        "price": 510000,
+        "psf": 515,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -7976,6 +10049,13 @@
     "total_dwelling_units": 156,
     "sold_units_by_type": {
       "4room": 156
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 576,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -8009,6 +10089,13 @@
     "total_dwelling_units": 156,
     "sold_units_by_type": {
       "4room": 156
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 586,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8046,6 +10133,18 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420500,
+        "psf": 571,
+        "sales": 8
+      },
+      "4room": {
+        "price": 576500,
+        "psf": 589,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -8076,6 +10175,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 603,
+        "sales": 5
+      },
+      "4room": {
+        "price": 505000,
+        "psf": 516,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -8101,6 +10212,13 @@
       "3room": 130,
       "4room": 22,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 610,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -8140,6 +10258,13 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 610,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -8173,6 +10298,13 @@
     "sold_units_by_type": {
       "4room": 154
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 547500,
+        "psf": 553,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -8205,6 +10337,13 @@
     "total_dwelling_units": 154,
     "sold_units_by_type": {
       "4room": 154
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 556944,
+        "psf": 562,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -8241,6 +10380,7 @@
       "1room": 128,
       "2room": 175
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -8275,6 +10415,18 @@
       "3room": 48,
       "4room": 43
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 688888,
+        "psf": 928,
+        "sales": 5
+      },
+      "4room": {
+        "price": 915000,
+        "psf": 904,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -8307,6 +10459,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 457500,
+        "psf": 506,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8350,6 +10509,13 @@
     "sold_units_by_type": {
       "4room": 176
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 557,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -8383,6 +10549,18 @@
     "sold_units_by_type": {
       "3room": 31,
       "4room": 108
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 708000,
+        "psf": 953,
+        "sales": 9
+      },
+      "4room": {
+        "price": 930000,
+        "psf": 919,
+        "sales": 14
+      }
     },
     "nearest_stations": [
       {
@@ -8418,6 +10596,18 @@
       "3room": 31,
       "4room": 96
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 685000,
+        "psf": 922,
+        "sales": 5
+      },
+      "4room": {
+        "price": 932500,
+        "psf": 922,
+        "sales": 20
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -8450,6 +10640,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 490634,
+        "psf": 543,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8499,6 +10696,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 398000,
+        "psf": 544,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -8534,6 +10738,18 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 567,
+        "sales": 8
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 526,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -8567,6 +10783,13 @@
     "sold_units_by_type": {
       "4room": 104
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 486000,
+        "psf": 551,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -8592,6 +10815,18 @@
       "3room": 218,
       "4room": 44,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 537,
+        "sales": 9
+      },
+      "4room": {
+        "price": 500088,
+        "psf": 511,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8627,6 +10862,13 @@
       "3room": 232,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 374000,
+        "psf": 589,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -8659,6 +10901,13 @@
     "total_dwelling_units": 234,
     "sold_units_by_type": {
       "3room": 234
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 389000,
+        "psf": 571,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8694,6 +10943,13 @@
       "3room": 228,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 374000,
+        "psf": 580,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -8728,6 +10984,13 @@
       "3room": 230,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 375000,
+        "psf": 563,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -8760,6 +11023,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 706500,
+        "psf": 552,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8794,6 +11064,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 709000,
+        "psf": 554,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -8827,6 +11104,13 @@
     "sold_units_by_type": {
       "4room": 156
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 536444,
+        "psf": 542,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -8850,6 +11134,13 @@
     "total_dwelling_units": 156,
     "sold_units_by_type": {
       "4room": 156
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 522500,
+        "psf": 528,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8876,6 +11167,13 @@
       "3room": 54,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 375000,
+        "psf": 520,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -8901,6 +11199,7 @@
       "2room": 54,
       "studio_apartment": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -8925,6 +11224,13 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 106
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 537,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8958,6 +11264,13 @@
     "total_dwelling_units": 240,
     "sold_units_by_type": {
       "4room": 240
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 487500,
+        "psf": 539,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -8994,6 +11307,18 @@
       "4room": 6,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 603,
+        "sales": 2
+      },
+      "4room": {
+        "price": 531500,
+        "psf": 549,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9027,6 +11352,13 @@
     "sold_units_by_type": {
       "4room": 140
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 505000,
+        "psf": 510,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9050,6 +11382,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "4room": 140
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 505,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -9087,6 +11426,13 @@
     "rental_units_by_type": {
       "2room": 91
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 303000,
+        "psf": 626,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9121,6 +11467,18 @@
       "3room": 35,
       "4room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 541,
+        "sales": 1
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 555,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9153,6 +11511,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 546,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -9187,6 +11552,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 576,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9219,6 +11591,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 523,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -9255,6 +11634,18 @@
       "4room": 22,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 389000,
+        "psf": 539,
+        "sales": 10
+      },
+      "4room": {
+        "price": 515000,
+        "psf": 520,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -9289,6 +11680,13 @@
       "4room": 18,
       "5room": 86
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 682500,
+        "psf": 524,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -9312,6 +11710,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 475000,
+        "psf": 525,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -9349,6 +11754,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 569,
+        "sales": 5
+      },
+      "4room": {
+        "price": 525000,
+        "psf": 530,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -9383,6 +11800,18 @@
       "3room": 130,
       "4room": 22,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 5
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 525,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9428,6 +11857,13 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 422500,
+        "psf": 586,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -9470,6 +11906,13 @@
     "sold_units_by_type": {
       "4room": 168
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 520,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9493,6 +11936,13 @@
     "total_dwelling_units": 168,
     "sold_units_by_type": {
       "4room": 168
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 515,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9521,6 +11971,18 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 562,
+        "sales": 15
+      },
+      "4room": {
+        "price": 495000,
+        "psf": 500,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9546,6 +12008,13 @@
       "3room": 238,
       "4room": 24,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 548,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9573,6 +12042,7 @@
       "4room": 6,
       "5room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9597,6 +12067,13 @@
     "sold_units_by_type": {
       "3room": 128,
       "4room": 64
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 421500,
+        "psf": 560,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -9634,6 +12111,13 @@
       "5room": 5,
       "exec": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 546,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9668,6 +12152,13 @@
       "4room": 18,
       "5room": 86
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 660000,
+        "psf": 507,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -9691,6 +12182,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 455000,
+        "psf": 503,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9728,6 +12226,18 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 393500,
+        "psf": 528,
+        "sales": 12
+      },
+      "4room": {
+        "price": 515000,
+        "psf": 520,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -9761,6 +12271,13 @@
     "sold_units_by_type": {
       "3room": 25,
       "4room": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 347500,
+        "psf": 475,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9796,6 +12313,18 @@
       "3room": 124,
       "4room": 64,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 542,
+        "sales": 8
+      },
+      "4room": {
+        "price": 539000,
+        "psf": 544,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9833,6 +12362,23 @@
       "5room": 4,
       "exec": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 409444,
+        "psf": 559,
+        "sales": 6
+      },
+      "4room": {
+        "price": 555000,
+        "psf": 560,
+        "sales": 1
+      },
+      "5room": {
+        "price": 848888,
+        "psf": 580,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -9862,6 +12408,18 @@
     },
     "rental_units_by_type": {
       "2room": 3
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 333000,
+        "psf": 687,
+        "sales": 9
+      },
+      "3room": {
+        "price": 389000,
+        "psf": 602,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -9901,6 +12459,18 @@
     "rental_units_by_type": {
       "2room": 3
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 330000,
+        "psf": 681,
+        "sales": 6
+      },
+      "3room": {
+        "price": 395000,
+        "psf": 612,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -9930,6 +12500,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 533,
+        "sales": 7
+      },
+      "4room": {
+        "price": 512000,
+        "psf": 501,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -9953,6 +12535,13 @@
     "total_dwelling_units": 82,
     "sold_units_by_type": {
       "3room": 82
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 421000,
+        "psf": 575,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9980,6 +12569,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 386000,
+        "psf": 527,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10016,6 +12612,18 @@
       "4room": 75,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 419444,
+        "psf": 566,
+        "sales": 4
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 515,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10039,6 +12647,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 557,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -10076,6 +12691,13 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 533,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10103,6 +12725,13 @@
     "rental_units_by_type": {
       "2room": 113
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 310000,
+        "psf": 640,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10129,6 +12758,18 @@
       "4room": 20,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425500,
+        "psf": 576,
+        "sales": 14
+      },
+      "4room": {
+        "price": 495000,
+        "psf": 494,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10152,6 +12793,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 530,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -10187,6 +12835,7 @@
     "rental_units_by_type": {
       "1room": 286
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10225,6 +12874,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 398888,
+        "psf": 545,
+        "sales": 9
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 526,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10260,6 +12921,18 @@
       "4room": 24,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 587,
+        "sales": 4
+      },
+      "4room": {
+        "price": 529000,
+        "psf": 528,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10292,6 +12965,13 @@
     "total_dwelling_units": 240,
     "sold_units_by_type": {
       "4room": 240
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 530,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -10327,6 +13007,13 @@
       "2room": 54,
       "3room": 54
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 635000,
+        "psf": 868,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -10360,6 +13047,18 @@
     "sold_units_by_type": {
       "2room": 67,
       "3room": 40
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 415000,
+        "psf": 1015,
+        "sales": 1
+      },
+      "3room": {
+        "price": 625000,
+        "psf": 854,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -10397,6 +13096,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425500,
+        "psf": 581,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -10442,6 +13148,13 @@
       "4room": 22,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 421000,
+        "psf": 584,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -10486,6 +13199,18 @@
       "4room": 60,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 526,
+        "sales": 10
+      },
+      "4room": {
+        "price": 525000,
+        "psf": 469,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10519,6 +13244,7 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -10545,6 +13271,13 @@
       "4room": 22,
       "5room": 2,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 413500,
+        "psf": 562,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -10587,6 +13320,13 @@
     "total_dwelling_units": 20,
     "sold_units_by_type": {
       "3room": 20
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 467500,
+        "psf": 523,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10631,6 +13371,13 @@
       "4room": 12,
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 645000,
+        "psf": 495,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -10674,6 +13421,13 @@
       "4room": 12,
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 636500,
+        "psf": 489,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -10710,6 +13464,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 426500,
+        "psf": 577,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -10745,6 +13506,7 @@
       "1room": 126,
       "2room": 140
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10771,6 +13533,7 @@
       "1room": 154,
       "2room": 126
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -10794,6 +13557,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 546,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10828,6 +13598,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -10852,6 +13623,18 @@
     "sold_units_by_type": {
       "3room": 16,
       "4room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 545,
+        "sales": 1
+      },
+      "4room": {
+        "price": 510888,
+        "psf": 452,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10886,6 +13669,13 @@
     "sold_units_by_type": {
       "3room": 238
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 615,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -10911,6 +13701,18 @@
       "3room": 91,
       "4room": 45,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 540,
+        "sales": 5
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 460,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10947,6 +13749,18 @@
       "4room": 51,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 530,
+        "sales": 13
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 462,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kembangan",
@@ -10971,6 +13785,13 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 371000,
+        "psf": 522,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -10994,6 +13815,13 @@
     "total_dwelling_units": 104,
     "sold_units_by_type": {
       "4room": 104
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 435000,
+        "psf": 493,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11020,6 +13848,7 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -11043,6 +13872,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 705000,
+        "psf": 555,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11087,6 +13923,18 @@
       "4room": 20,
       "5room": 112
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 521,
+        "sales": 2
+      },
+      "5room": {
+        "price": 635000,
+        "psf": 488,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -11120,6 +13968,18 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 550,
+        "sales": 1
+      },
+      "5room": {
+        "price": 637000,
+        "psf": 489,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11164,6 +14024,13 @@
       "4room": 12,
       "5room": 68
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 628888,
+        "psf": 487,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -11207,6 +14074,18 @@
       "4room": 16,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 540,
+        "sales": 1
+      },
+      "5room": {
+        "price": 645000,
+        "psf": 495,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -11240,6 +14119,13 @@
     "sold_units_by_type": {
       "4room": 20,
       "5room": 100
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 646500,
+        "psf": 496,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11277,6 +14163,18 @@
       "5room": 2,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 379000,
+        "psf": 526,
+        "sales": 2
+      },
+      "4room": {
+        "price": 540000,
+        "psf": 545,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -11310,6 +14208,13 @@
     "sold_units_by_type": {
       "4room": 16,
       "5room": 94
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 499,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11347,6 +14252,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 569,
+        "sales": 5
+      },
+      "4room": {
+        "price": 570000,
+        "psf": 582,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -11382,6 +14299,18 @@
       "4room": 36,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 582,
+        "sales": 11
+      },
+      "4room": {
+        "price": 522500,
+        "psf": 517,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -11416,6 +14345,7 @@
       "2room": 39,
       "studio_apartment": 90
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -11449,6 +14379,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 521944,
+        "psf": 533,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -11481,6 +14418,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 770000,
+        "psf": 606,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -11516,6 +14460,13 @@
       "3room": 20,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -11549,6 +14500,18 @@
     "sold_units_by_type": {
       "4room": 18,
       "5room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 608000,
+        "psf": 582,
+        "sales": 1
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 536,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11584,6 +14547,13 @@
       "4room": 12,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 529,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -11617,6 +14587,13 @@
     "sold_units_by_type": {
       "4room": 20,
       "5room": 100
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 630000,
+        "psf": 480,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11652,6 +14629,13 @@
       "4room": 28,
       "5room": 56
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 810000,
+        "psf": 612,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -11686,6 +14670,18 @@
       "4room": 92,
       "5room": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 688888,
+        "psf": 636,
+        "sales": 11
+      },
+      "5room": {
+        "price": 866888,
+        "psf": 666,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -11710,6 +14706,13 @@
     "sold_units_by_type": {
       "3room": 96,
       "4room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 407500,
+        "psf": 565,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11747,6 +14750,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 577,
+        "sales": 6
+      },
+      "4room": {
+        "price": 570500,
+        "psf": 570,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -11782,6 +14797,18 @@
       "4room": 20,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 581,
+        "sales": 7
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 548,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -11816,6 +14843,18 @@
       "2room": 31,
       "3room": 63,
       "4room": 1
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 341500,
+        "psf": 705,
+        "sales": 2
+      },
+      "3room": {
+        "price": 381500,
+        "psf": 591,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11855,6 +14894,18 @@
     "rental_units_by_type": {
       "2room": 1
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 325000,
+        "psf": 671,
+        "sales": 1
+      },
+      "3room": {
+        "price": 428000,
+        "psf": 576,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -11890,6 +14941,13 @@
       "4room": 20,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 409444,
+        "psf": 550,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -11924,6 +14982,18 @@
       "4room": 10,
       "5room": 70
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 474,
+        "sales": 1
+      },
+      "5room": {
+        "price": 731500,
+        "psf": 511,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -11947,6 +15017,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 576,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11977,6 +15054,18 @@
     },
     "rental_units_by_type": {
       "2room": 6
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 330000,
+        "psf": 681,
+        "sales": 5
+      },
+      "3room": {
+        "price": 434000,
+        "psf": 619,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -12012,6 +15101,18 @@
       "4room": 16,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 557,
+        "sales": 1
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 545,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -12045,6 +15146,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 549444,
+        "psf": 561,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -12077,6 +15185,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 578000,
+        "psf": 590,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12112,6 +15227,13 @@
       "3room": 12,
       "4room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 527,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -12146,6 +15268,7 @@
       "3room": 12,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -12179,6 +15302,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 577500,
+        "psf": 586,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -12211,6 +15341,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 520944,
+        "psf": 532,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -12246,6 +15383,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 582,
+        "sales": 3
+      },
+      "4room": {
+        "price": 545000,
+        "psf": 533,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -12279,6 +15428,18 @@
     "sold_units_by_type": {
       "5room": 58,
       "exec": 52
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 917500,
+        "psf": 613,
+        "sales": 4
+      },
+      "exec": {
+        "price": 1029000,
+        "psf": 553,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12314,6 +15475,18 @@
       "4room": 10,
       "5room": 70
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 469,
+        "sales": 1
+      },
+      "5room": {
+        "price": 715000,
+        "psf": 499,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -12347,6 +15520,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 534000,
+        "psf": 539,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -12371,6 +15551,18 @@
     "sold_units_by_type": {
       "3room": 52,
       "4room": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 589,
+        "sales": 1
+      },
+      "4room": {
+        "price": 570000,
+        "psf": 546,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12409,6 +15601,13 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 569,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -12441,6 +15640,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "exec": 56
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 945000,
+        "psf": 618,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12475,6 +15681,13 @@
     "sold_units_by_type": {
       "exec": 65
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1068000,
+        "psf": 689,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ubi",
@@ -12507,6 +15720,13 @@
     "total_dwelling_units": 53,
     "sold_units_by_type": {
       "exec": 53
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1060000,
+        "psf": 694,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12541,6 +15761,13 @@
     "sold_units_by_type": {
       "exec": 53
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1080000,
+        "psf": 707,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ubi",
@@ -12574,6 +15801,7 @@
     "sold_units_by_type": {
       "exec": 65
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ubi",
@@ -12607,6 +15835,7 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ubi",
@@ -12639,6 +15868,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "exec": 56
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 987500,
+        "psf": 626,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12673,6 +15909,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 515,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -12696,6 +15939,13 @@
     "total_dwelling_units": 62,
     "sold_units_by_type": {
       "exec": 62
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 985000,
+        "psf": 635,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -12730,6 +15980,7 @@
     "sold_units_by_type": {
       "exec": 52
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -12762,6 +16013,13 @@
     "total_dwelling_units": 50,
     "sold_units_by_type": {
       "exec": 50
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 982500,
+        "psf": 627,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12796,6 +16054,13 @@
     "sold_units_by_type": {
       "exec": 58
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 967500,
+        "psf": 626,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -12829,6 +16094,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1015000,
+        "psf": 655,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -12861,6 +16133,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 863000,
+        "psf": 644,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -12896,6 +16175,13 @@
       "4room": 14,
       "5room": 54
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 857000,
+        "psf": 651,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -12929,6 +16215,18 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 65
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 648000,
+        "psf": 579,
+        "sales": 1
+      },
+      "5room": {
+        "price": 788000,
+        "psf": 595,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12964,6 +16262,13 @@
       "4room": 16,
       "5room": 74
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 858000,
+        "psf": 648,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -12996,6 +16301,13 @@
     "total_dwelling_units": 82,
     "sold_units_by_type": {
       "5room": 82
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 893888,
+        "psf": 675,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13030,6 +16342,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 525,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -13054,6 +16373,18 @@
     "sold_units_by_type": {
       "4room": 76,
       "5room": 16
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 559,
+        "sales": 5
+      },
+      "5room": {
+        "price": 870000,
+        "psf": 617,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13089,6 +16420,18 @@
       "4room": 66,
       "5room": 19
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 701500,
+        "psf": 609,
+        "sales": 2
+      },
+      "5room": {
+        "price": 858444,
+        "psf": 633,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13122,6 +16465,13 @@
     "sold_units_by_type": {
       "5room": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 869444,
+        "psf": 644,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13154,6 +16504,13 @@
     "total_dwelling_units": 79,
     "sold_units_by_type": {
       "5room": 79
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 872500,
+        "psf": 643,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -13189,6 +16546,13 @@
       "4room": 68,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 728000,
+        "psf": 626,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13222,6 +16586,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 18
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 715000,
+        "psf": 615,
+        "sales": 3
+      },
+      "5room": {
+        "price": 852500,
+        "psf": 609,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13257,6 +16633,13 @@
       "4room": 14,
       "5room": 66
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 844944,
+        "psf": 628,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13290,6 +16673,13 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 703000,
+        "psf": 613,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13325,6 +16715,18 @@
       "4room": 38,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 735000,
+        "psf": 644,
+        "sales": 1
+      },
+      "5room": {
+        "price": 839000,
+        "psf": 621,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13359,6 +16761,18 @@
       "4room": 42,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 619,
+        "sales": 3
+      },
+      "5room": {
+        "price": 900000,
+        "psf": 636,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13391,6 +16805,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 869000,
+        "psf": 656,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -13435,6 +16856,18 @@
       "4room": 42,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 703000,
+        "psf": 610,
+        "sales": 3
+      },
+      "5room": {
+        "price": 810000,
+        "psf": 622,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13468,6 +16901,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1004000,
+        "psf": 648,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13491,6 +16931,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 997500,
+        "psf": 644,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13516,6 +16963,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 930000,
+        "psf": 608,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13539,6 +16993,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1067944,
+        "psf": 694,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13573,6 +17034,13 @@
     "sold_units_by_type": {
       "exec": 50
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1115000,
+        "psf": 709,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13597,6 +17065,18 @@
     "sold_units_by_type": {
       "4room": 14,
       "5room": 66
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 733000,
+        "psf": 655,
+        "sales": 2
+      },
+      "5room": {
+        "price": 879000,
+        "psf": 653,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13632,6 +17112,18 @@
       "4room": 57,
       "5room": 19
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 701500,
+        "psf": 603,
+        "sales": 2
+      },
+      "5room": {
+        "price": 850000,
+        "psf": 622,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13666,6 +17158,13 @@
       "4room": 48,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 721594,
+        "psf": 621,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13699,6 +17198,13 @@
     "sold_units_by_type": {
       "5room": 79
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 880000,
+        "psf": 654,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13722,6 +17228,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 905000,
+        "psf": 684,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13765,6 +17278,13 @@
     "sold_units_by_type": {
       "5room": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 836500,
+        "psf": 617,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13799,6 +17319,13 @@
       "4room": 48,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 740000,
+        "psf": 637,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13824,6 +17351,18 @@
       "4room": 76,
       "5room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 602,
+        "sales": 3
+      },
+      "5room": {
+        "price": 870000,
+        "psf": 608,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kaki-bukit",
@@ -13847,6 +17386,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 767500,
+        "psf": 575,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13892,6 +17438,13 @@
       "4room": 16,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-south",
@@ -13934,6 +17487,13 @@
     "sold_units_by_type": {
       "4room": 104
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 480000,
+        "psf": 544,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -13959,6 +17519,18 @@
       "3room": 114,
       "4room": 30,
       "exec": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 424500,
+        "psf": 589,
+        "sales": 2
+      },
+      "4room": {
+        "price": 545000,
+        "psf": 550,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14003,6 +17575,18 @@
       "3room": 110,
       "4room": 22
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 432500,
+        "psf": 537,
+        "sales": 2
+      },
+      "4room": {
+        "price": 574000,
+        "psf": 573,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14029,6 +17613,13 @@
       "4room": 22,
       "5room": 1,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 574,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -14057,6 +17648,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 581,
+        "sales": 5
+      },
+      "4room": {
+        "price": 518888,
+        "psf": 518,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14082,6 +17685,18 @@
       "3room": 117,
       "4room": 40
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 447444,
+        "psf": 596,
+        "sales": 8
+      },
+      "4room": {
+        "price": 565000,
+        "psf": 556,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14105,6 +17720,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 583000,
+        "psf": 595,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -14130,6 +17752,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 572,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14154,6 +17783,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 566500,
+        "psf": 575,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14177,6 +17813,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 587,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -14204,6 +17847,18 @@
       "4room": 36,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 452500,
+        "psf": 607,
+        "sales": 4
+      },
+      "4room": {
+        "price": 590000,
+        "psf": 563,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14229,6 +17884,13 @@
       "3room": 118,
       "4room": 30,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 541,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -14273,6 +17935,13 @@
       "4room": 12,
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 710000,
+        "psf": 545,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14297,6 +17966,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 690000,
+        "psf": 522,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -14324,6 +18000,18 @@
       "4room": 22,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 553,
+        "sales": 7
+      },
+      "5room": {
+        "price": 830000,
+        "psf": 567,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14350,6 +18038,18 @@
       "4room": 16,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 608,
+        "sales": 2
+      },
+      "4room": {
+        "price": 545000,
+        "psf": 544,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14374,6 +18074,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 569,
+        "sales": 1
+      },
+      "5room": {
+        "price": 690888,
+        "psf": 530,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -14400,6 +18112,13 @@
       "4room": 12,
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 722500,
+        "psf": 555,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14423,6 +18142,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "exec": 80
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 970000,
+        "psf": 612,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -14458,6 +18184,18 @@
       "4room": 40,
       "5room": 93
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 699000,
+        "psf": 585,
+        "sales": 2
+      },
+      "5room": {
+        "price": 875000,
+        "psf": 587,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14492,6 +18230,18 @@
       "4room": 200,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 500,
+        "sales": 11
+      },
+      "5room": {
+        "price": 864000,
+        "psf": 578,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14525,6 +18275,13 @@
     "sold_units_by_type": {
       "exec": 80
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 995000,
+        "psf": 625,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14557,6 +18314,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 610000,
+        "psf": 453,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14601,6 +18365,18 @@
       "4room": 80,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605500,
+        "psf": 541,
+        "sales": 4
+      },
+      "5room": {
+        "price": 799000,
+        "psf": 562,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14633,6 +18409,13 @@
     "total_dwelling_units": 86,
     "sold_units_by_type": {
       "exec": 86
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 924000,
+        "psf": 579,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -14668,6 +18451,18 @@
       "4room": 52,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 597500,
+        "psf": 521,
+        "sales": 2
+      },
+      "5room": {
+        "price": 908000,
+        "psf": 607,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -14693,6 +18488,18 @@
       "4room": 64,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 531,
+        "sales": 5
+      },
+      "5room": {
+        "price": 852500,
+        "psf": 571,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -14717,6 +18524,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 612500,
+        "psf": 547,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -14740,6 +18554,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "exec": 96
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000888,
+        "psf": 616,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -14769,6 +18590,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 598,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -14793,6 +18621,7 @@
     "sold_units_by_type": {
       "3room": 51
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14817,6 +18646,13 @@
     "sold_units_by_type": {
       "3room": 54
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 492500,
+        "psf": 616,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14840,6 +18676,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "3room": 54
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 474000,
+        "psf": 593,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -14867,6 +18710,23 @@
       "4room": 27,
       "5room": 40
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 658000,
+        "psf": 912,
+        "sales": 3
+      },
+      "4room": {
+        "price": 860000,
+        "psf": 918,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1090000,
+        "psf": 964,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14892,6 +18752,18 @@
       "4room": 41,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 940500,
+        "psf": 1022,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1102500,
+        "psf": 975,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14916,6 +18788,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 26
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 898000,
+        "psf": 959,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1217500,
+        "psf": 1077,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -14943,6 +18827,23 @@
       "4room": 29,
       "5room": 28
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 651250,
+        "psf": 917,
+        "sales": 2
+      },
+      "4room": {
+        "price": 860000,
+        "psf": 918,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1039000,
+        "psf": 919,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -14968,6 +18869,23 @@
       "3room": 30,
       "4room": 29,
       "5room": 14
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 663000,
+        "psf": 919,
+        "sales": 3
+      },
+      "4room": {
+        "price": 850000,
+        "psf": 908,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1060000,
+        "psf": 938,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14995,6 +18913,23 @@
       "4room": 29,
       "5room": 29
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 660000,
+        "psf": 929,
+        "sales": 3
+      },
+      "4room": {
+        "price": 830000,
+        "psf": 886,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1250000,
+        "psf": 1106,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-north",
@@ -15019,6 +18954,13 @@
     "sold_units_by_type": {
       "3room": 204,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 374500,
+        "psf": 578,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -15045,6 +18987,13 @@
       "3room": 206,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 369000,
+        "psf": 581,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -15069,6 +19018,18 @@
     "sold_units_by_type": {
       "4room": 87,
       "5room": 68
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 765000,
+        "psf": 677,
+        "sales": 3
+      },
+      "5room": {
+        "price": 840000,
+        "psf": 667,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -15095,6 +19056,18 @@
       "4room": 87,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 783000,
+        "psf": 693,
+        "sales": 7
+      },
+      "5room": {
+        "price": 832500,
+        "psf": 673,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15120,6 +19093,18 @@
       "4room": 85,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 781944,
+        "psf": 685,
+        "sales": 4
+      },
+      "5room": {
+        "price": 834500,
+        "psf": 674,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15143,6 +19128,13 @@
     "total_dwelling_units": 58,
     "sold_units_by_type": {
       "4room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 815000,
+        "psf": 721,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -15169,6 +19161,18 @@
       "4room": 83,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 799444,
+        "psf": 707,
+        "sales": 6
+      },
+      "5room": {
+        "price": 812500,
+        "psf": 656,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15193,6 +19197,18 @@
     "sold_units_by_type": {
       "4room": 87,
       "5room": 68
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 777500,
+        "psf": 684,
+        "sales": 8
+      },
+      "5room": {
+        "price": 750000,
+        "psf": 606,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -15219,6 +19235,18 @@
       "4room": 87,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 755000,
+        "psf": 668,
+        "sales": 5
+      },
+      "5room": {
+        "price": 779500,
+        "psf": 630,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15242,6 +19270,13 @@
     "total_dwelling_units": 58,
     "sold_units_by_type": {
       "4room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 765000,
+        "psf": 683,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -15268,6 +19303,18 @@
       "4room": 92,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 728000,
+        "psf": 644,
+        "sales": 9
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 622,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15292,6 +19339,13 @@
     "sold_units_by_type": {
       "3room": 204,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 611,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -15318,6 +19372,18 @@
       "4room": 78,
       "5room": 64
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 760888,
+        "psf": 661,
+        "sales": 1
+      },
+      "5room": {
+        "price": 772500,
+        "psf": 624,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15343,6 +19409,18 @@
       "4room": 78,
       "5room": 64
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 681,
+        "sales": 4
+      },
+      "5room": {
+        "price": 803000,
+        "psf": 649,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15367,6 +19445,18 @@
     "sold_units_by_type": {
       "4room": 88,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 725000,
+        "psf": 641,
+        "sales": 4
+      },
+      "5room": {
+        "price": 730000,
+        "psf": 590,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -15402,6 +19492,18 @@
       "4room": 92,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 735000,
+        "psf": 650,
+        "sales": 7
+      },
+      "5room": {
+        "price": 846888,
+        "psf": 684,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15436,6 +19538,13 @@
       "4room": 92,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 730000,
+        "psf": 646,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15469,6 +19578,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 536,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -15492,6 +19608,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 496000,
+        "psf": 506,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -15517,6 +19640,13 @@
     "sold_units_by_type": {
       "4room": 104
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 465000,
+        "psf": 527,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -15540,6 +19670,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538888,
+        "psf": 544,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -15565,6 +19702,7 @@
     "sold_units_by_type": {
       "5room": 80
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok",
@@ -15588,6 +19726,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "5room": 80
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 830000,
+        "psf": 602,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -15613,6 +19758,13 @@
     "sold_units_by_type": {
       "5room": 80
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 845500,
+        "psf": 618,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -15637,6 +19789,18 @@
     "sold_units_by_type": {
       "3room": 42,
       "4room": 84
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 592000,
+        "psf": 809,
+        "sales": 3
+      },
+      "4room": {
+        "price": 826000,
+        "psf": 825,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -15673,6 +19837,23 @@
       "3room": 14,
       "4room": 42
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 372500,
+        "psf": 736,
+        "sales": 2
+      },
+      "3room": {
+        "price": 575000,
+        "psf": 786,
+        "sales": 1
+      },
+      "4room": {
+        "price": 782250,
+        "psf": 781,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -15708,6 +19889,23 @@
       "4room": 70,
       "5room": 28
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 600000,
+        "psf": 820,
+        "sales": 5
+      },
+      "4room": {
+        "price": 810000,
+        "psf": 809,
+        "sales": 7
+      },
+      "5room": {
+        "price": 990000,
+        "psf": 814,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -15741,6 +19939,18 @@
     "sold_units_by_type": {
       "3room": 28,
       "4room": 110
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 582000,
+        "psf": 795,
+        "sales": 1
+      },
+      "4room": {
+        "price": 815500,
+        "psf": 815,
+        "sales": 14
+      }
     },
     "nearest_stations": [
       {
@@ -15777,6 +19987,23 @@
       "3room": 14,
       "4room": 42
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 398500,
+        "psf": 788,
+        "sales": 2
+      },
+      "3room": {
+        "price": 581000,
+        "psf": 794,
+        "sales": 2
+      },
+      "4room": {
+        "price": 800800,
+        "psf": 800,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -15811,6 +20038,18 @@
       "3room": 42,
       "4room": 98
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 620000,
+        "psf": 847,
+        "sales": 4
+      },
+      "4room": {
+        "price": 825000,
+        "psf": 834,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok",
@@ -15844,6 +20083,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 514000,
+        "psf": 522,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -15867,6 +20113,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 506000,
+        "psf": 511,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -15893,6 +20146,13 @@
       "3room": 62,
       "4room": 8,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -15928,6 +20188,13 @@
       "3room": 13,
       "4room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 492,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15962,6 +20229,7 @@
       "3room": 11,
       "4room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -15996,6 +20264,7 @@
       "3room": 40,
       "4room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -16030,6 +20299,18 @@
       "3room": 40,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400888,
+        "psf": 556,
+        "sales": 1
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 553,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -16053,6 +20334,13 @@
     "total_dwelling_units": 92,
     "sold_units_by_type": {
       "5room": 92
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1050000,
+        "psf": 733,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -16078,6 +20366,13 @@
     "sold_units_by_type": {
       "4room": 18,
       "5room": 86
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 620000,
+        "psf": 492,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -16113,6 +20408,18 @@
       "4room": 18,
       "5room": 86
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 510,
+        "sales": 1
+      },
+      "5room": {
+        "price": 625000,
+        "psf": 496,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -16147,6 +20454,18 @@
       "3room": 104,
       "4room": 26
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 422500,
+        "psf": 548,
+        "sales": 6
+      },
+      "4room": {
+        "price": 500000,
+        "psf": 494,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -16179,6 +20498,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 530,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -16213,6 +20539,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 938000,
+        "psf": 618,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -16236,6 +20569,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000000,
+        "psf": 650,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -16261,6 +20601,7 @@
     "sold_units_by_type": {
       "5room": 80
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -16293,6 +20634,13 @@
     "total_dwelling_units": 85,
     "sold_units_by_type": {
       "5room": 85
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 895000,
+        "psf": 655,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -16327,6 +20675,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 488000,
+        "psf": 493,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tanah-merah",
@@ -16359,6 +20714,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 675000,
+        "psf": 510,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -16393,6 +20755,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 707000,
+        "psf": 534,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -16426,6 +20795,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 736500,
+        "psf": 556,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bedok-reservoir",
@@ -16449,6 +20825,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 770944,
+        "psf": 582,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
