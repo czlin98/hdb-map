@@ -67,6 +67,8 @@ jobs:
               SUBJECT="chore(data): $RUN_TYPE check, station data changed ($DATE)"
             elif [ "$KIND" = "failures" ]; then
               SUBJECT="chore(data): $RUN_TYPE check, failed blocks changed ($DATE)"
+            elif [ "$KIND" = "prices" ]; then
+              SUBJECT="chore(data): $RUN_TYPE check, resale prices changed ($DATE)"
             else
               SUBJECT="chore(data): $RUN_TYPE HDB data refresh ($DATE)"
             fi

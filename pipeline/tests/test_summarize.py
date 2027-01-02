@@ -135,6 +135,7 @@ def test_load_snapshot_reads_what_export_writes(tmp_path):
         **_block(),
         "id": "123-amk",
         "town_slug": "ang-mo-kio",
+        "resale_by_type": {},
         "station_distance": 350,
         "nearest_stations": [station],
     }
@@ -317,3 +318,30 @@ def test_load_snapshot_reads_the_stations_file(tmp_path):
     snap = load_snapshot(tmp_path, tmp_path / "failed.csv")
     assert snap.stations == AMK
     assert snap.exits == {("ang-mo-kio", "Exit A"): [(103.84, 1.36), (103.849, 1.369)]}
+
+
+def _priced(blk_no="123", price=500000, **over):
+    resale = {"4room": {"price": price, "psf": 500, "sales": 2}}
+    return _block(blk_no, resale_by_type=resale, **over)
+
+
+def test_price_changes_are_only_counted():
+    s = summarize(
+        _snap(_priced(), _priced("124"), _priced("125")),
+        _snap(_priced(price=510000), _priced("124", price=1), _priced("125")),
+    )
+    assert (s.kind, s.changed) == ("prices", 0)
+    assert "Resale prices: changed on 2 blocks\n" in s.text
+
+
+def test_block_and_failure_changes_come_before_prices():
+    after = _priced(price=510000, year_completed=1979)
+    assert summarize(_snap(_priced()), _snap(after)).kind == "refresh"
+    after = _snap(_priced(price=510000), failures=[_failure("9")])
+    assert summarize(_snap(_priced()), after).kind == "failures"
+
+
+def test_a_first_run_with_prices_has_no_price_line():
+    s = summarize(_snap(_block()), _snap(_priced()))
+    assert s.kind == "none"
+    assert "Resale prices" not in s.text

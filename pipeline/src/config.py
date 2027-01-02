@@ -36,6 +36,15 @@ STATION_NAME_OVERRIDES = {
 # Up to 1% of ~185 stations may go (one or two closures); a truncated exits download can't.
 MIN_STATION_RATIO = 0.99
 
+# HDB Resale Flat Prices, by registration date from January 2017
+RESALE_DATASET_ID = "d_8b84c4ee58e3cfc0ece0d773c8ca6abc"
+# Twelve months leave about a fifth of the blocks with sold flats without a sale.
+RESALE_WINDOW_MONTHS = 24
+# All of the window's sales matched in January 2027; the margin is for demolished blocks.
+MIN_RESALE_MATCH_RATIO = 0.99
+# The window moves one month a run, about 4% of its sales, so a slow month stays well inside.
+MIN_RESALE_SALES_RATIO = 0.9
+
 ONEMAP_TOKEN_URL = "https://www.onemap.gov.sg/api/auth/post/getToken"
 ONEMAP_SEARCH_URL = "https://www.onemap.gov.sg/api/common/elastic/search"
 

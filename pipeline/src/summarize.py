@@ -34,7 +34,8 @@ class Snapshot:
 @dataclass
 class RunSummary:
     # "refresh" (blocks differ), "stations" (only station data, maybe failures too), "failures"
-    # (only the failure list), or "none"; the first that applies.
+    # (only the failure list, maybe prices too), "prices" (only resale prices), or "none"; the
+    # first that applies.
     kind: str
     added: int
     removed: int
@@ -160,6 +161,15 @@ def _station_lines(before: Snapshot, after: Snapshot) -> list[str]:
     return lines
 
 
+def _price_changes(before: Snapshot, after: Snapshot) -> int:
+    if not any("resale_by_type" in b for b in before.blocks.values()):
+        return 0  # first run with prices: every block would read as changed
+    return sum(
+        before.blocks[i].get("resale_by_type") != after.blocks[i].get("resale_by_type")
+        for i in before.blocks.keys() & after.blocks.keys()
+    )
+
+
 def summarize(before: Snapshot, after: Snapshot) -> RunSummary:
     added = sorted(after.blocks.keys() - before.blocks.keys())
     removed = sorted(before.blocks.keys() - after.blocks.keys())
@@ -178,6 +188,7 @@ def summarize(before: Snapshot, after: Snapshot) -> RunSummary:
     )
     failures_differ = bool(newly_failing or fixed or failure_changed)
     station_lines = _station_lines(before, after)
+    prices_changed = _price_changes(before, after)
 
     if added or removed or changed:
         kind = "refresh"
@@ -185,6 +196,8 @@ def summarize(before: Snapshot, after: Snapshot) -> RunSummary:
         kind = "stations"
     elif failures_differ:
         kind = "failures"
+    elif prices_changed:
+        kind = "prices"
     else:
         kind = "none"
 
@@ -198,6 +211,9 @@ def summarize(before: Snapshot, after: Snapshot) -> RunSummary:
         "Changed", [f"{_label(after.blocks[i])}: {'; '.join(c)}" for i, c in changed.items()]
     )
     lines += station_lines
+    # Only a count: the window moves every month, so prices change on thousands of blocks.
+    if prices_changed:
+        lines += ["", f"Resale prices: changed on {prices_changed:,} blocks"]
 
     if failures_differ:
         lines += ["", f"Failed blocks: {len(after.failures)} (was {len(before.failures)})"]

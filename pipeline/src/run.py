@@ -11,6 +11,14 @@ import config
 from export import write_meta, write_outputs, write_stations
 from fetch import fetch_blocks
 from geocode import geocode_all, get_token
+from resale import (
+    check_matched,
+    check_sales_count,
+    fetch_sales,
+    in_window,
+    load_live_sales_count,
+    median_prices,
+)
 from stations import fetch_stations, load_live_codes, load_live_stations
 from summarize import Snapshot, load_snapshot, summarize, write_summary
 from towns import load_towns
@@ -97,11 +105,16 @@ def run() -> None:
     # Before the hour-long geocode, so a truncated exits download fails in a couple of minutes.
     check_station_count(len(stations), stations_path)
 
+    sales = in_window(fetch_sales(session))
+    log.info("Found %d resale sales in the window", len(sales))
+    check_matched(sales, {config.make_id(b["blk_no"], b["street"]) for b in blocks})
+    check_sales_count(len(sales), load_live_sales_count(config.APP_DATA_DIR))
+
     successes, failures = geocode_all(session, token, blocks)
     log.info("Geocoded %d, failed %d", len(successes), len(failures))
 
     # An unknown town code raises here, before any write.
-    records, skipped = transform(successes, towns, stations)
+    records, skipped = transform(successes, towns, stations, median_prices(sales))
     log.info("Skipped %d blocks with missing values", len(skipped))
     check_block_count(len(records), Path(config.APP_DATA_DIR) / "index.geojson")
 

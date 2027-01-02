@@ -46,7 +46,7 @@ REQUIRED_VALUES = [
 
 
 def transform(
-    geocoded: list[dict], towns: list[dict], stations: list[dict]
+    geocoded: list[dict], towns: list[dict], stations: list[dict], resale: dict[str, dict]
 ) -> tuple[list[dict], list[dict]]:
     """Return (records, skipped); skipped rows match geocode failures for the failures CSV."""
     code_index = {t["town_code"]: t for t in towns}
@@ -73,9 +73,10 @@ def transform(
             continue
         lat, lon = float(block["lat"]), float(block["lon"])
         nearby = nearest_stations(lon, lat, stations)
+        block_id = make_id(block["blk_no"], block["street"])
         records.append(
             {
-                "id": make_id(block["blk_no"], block["street"]),
+                "id": block_id,
                 "blk_no": block["blk_no"],
                 "street": block["street"],
                 "street_full": block["street_full"],
@@ -87,6 +88,7 @@ def transform(
                 **values,
                 "sold_units_by_type": _units_by_type(block, FLAT_TYPES_SOLD),
                 "rental_units_by_type": _units_by_type(block, FLAT_TYPES_RENTAL),
+                "resale_by_type": resale.get(block_id, {}),
                 "station_distance": nearby[0]["distance"],
                 "nearest_stations": nearby,
             }

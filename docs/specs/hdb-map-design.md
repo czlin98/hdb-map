@@ -1260,7 +1260,9 @@ The details panel shows what flats in the block have sold for (§3.7).
   - no block changed but the station data did (a station or its codes, or an
     exit added, removed, or moved): `chore(data): monthly check, station data
     changed (2026-11-01)`, with the summary;
-  - only the failure list changed: `chore(data): monthly check, failed blocks
+  - the failure list changed: `chore(data): monthly check, failed blocks
+    changed (2026-11-01)`, with the summary;
+  - only resale prices changed: `chore(data): monthly check, resale prices
     changed (2026-11-01)`, with the summary.
 
   The first that applies wins; the body still lists every kind of change.
@@ -1277,7 +1279,9 @@ The details panel shows what flats in the block have sold for (§3.7).
   block whose nearest station or distance moved shows as a changed block like
   any other, as does one whose list of nearest stations (§3.3) changed; for
   the list only the names count, since the distances shift by a metre with
-  every small geocode move.
+  every small geocode move. Resale prices (§3.7) get one line with the number
+  of blocks whose prices changed, and don't make a block count as changed: the
+  window moves every month, so they change on thousands of blocks.
   It only describes the run, so any failure in it logs a warning and the data
   is committed with the plain message.
 - **Steps:** checkout → setup Python → install → run the pipeline. The run
@@ -1289,7 +1293,7 @@ The details panel shows what flats in the block have sold for (§3.7).
 - **Failure = safe:** if the OneMap token request, a data.gov.sg fetch, the
   station lookup (a station with no open-line code on OneMap or in the live
   data, or a OneMap error), or town decoding fails, or the
-  block- or station-count guard trips (§3.2, §3.6), the run stops before any
+  block-count, station-count, or resale guard trips (§3.2, §3.6, §3.7), the run stops before any
   write, so nothing is committed and the last good data stays live. The failed
   run shows in Actions, and GitHub notifies the user who created the workflow
   or last changed its cron schedule.

@@ -26,6 +26,7 @@ def _rec(**over):
         "total_dwelling_units": 200,
         "sold_units_by_type": {"3room": 40},
         "rental_units_by_type": {},
+        "resale_by_type": {"3room": {"price": 400000, "psf": 555, "sales": 2}},
         "station_distance": 350,
         "nearest_stations": [
             {
@@ -144,6 +145,7 @@ def test_written_fields_follow_logical_order(tmp_path):
         "max_floor_lvl",
         "total_dwelling_units",
         "sold_units_by_type",
+        "resale_by_type",
         "nearest_stations",
     ]
 
@@ -240,10 +242,14 @@ def test_index_with_no_blocks_is_valid_geojson(tmp_path):
     assert index == {"type": "FeatureCollection", "features": []}
 
 
-def test_detail_entry_puts_the_nearest_stations_after_the_units():
+def test_detail_entry_puts_prices_then_the_nearest_stations_after_the_units():
     entry = to_detail_entry(_rec(rental_units_by_type={"1room": 5}))
-    assert list(entry)[-2:] == ["rental_units_by_type", "nearest_stations"]
+    assert list(entry)[-3:] == ["rental_units_by_type", "resale_by_type", "nearest_stations"]
     assert entry["nearest_stations"] == _rec()["nearest_stations"]
+
+
+def test_detail_entry_keeps_an_empty_resale_map():
+    assert to_detail_entry(_rec(resale_by_type={}))["resale_by_type"] == {}
 
 
 def test_write_stations_writes_stations_then_exits(tmp_path):
