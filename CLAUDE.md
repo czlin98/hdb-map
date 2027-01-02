@@ -11,9 +11,9 @@ JSON files, the data contract** (`app/public/data/`). Each half depends only on 
 change internally without breaking the other:
 
 - **`pipeline/`**: Python. Fetches HDB Property Information from data.gov.sg, geocodes each block
-  via the OneMap API, finds each block's nearest MRT or LRT station from LTA's station exits, and
-  _writes_ the contract JSON into `app/public/data/`. Runs monthly in GitHub Actions, never at
-  request time.
+  via the OneMap API, finds each block's nearest MRT or LRT station from LTA's station exits, works
+  out median resale prices from HDB's resale transactions, and _writes_ the contract JSON into
+  `app/public/data/`. Runs monthly in GitHub Actions, never at request time.
 - **`app/`**: React 19 + Vite + TypeScript static SPA. At runtime _reads_ only those static files
   from the CDN. No backend, no serverless functions, no third-party API calls from the browser.
 
@@ -59,11 +59,13 @@ types it. **Keep these two in sync when changing any field.** Files:
   and `station_distance` (whole metres to the nearest station exit, the distance of the shard's
   first `nearest_stations` entry). Loaded whole at startup; drives the map and the search index.
   Written compact, one block per line, coordinates rounded to 6 decimals (`export.py`).
-- `block-details/{town_slug}.json`: heavy per-block detail (unit counts, year, floors, and
-  `nearest_stations`: the nearest station, then up to two more within 1 km, MRT before LRT, each
-  with id, name, line codes, exit, distance) **sharded by town** and keyed by block `id`.
-  Lazy-loaded one shard at a time and cached (`createGetBlockDetail` in `app/src/lib/data.ts`). A
-  shard is written for _every_ town, even empty ones.
+- `block-details/{town_slug}.json`: heavy per-block detail (unit counts, year, floors,
+  `resale_by_type`: median price, median price per square foot, and number of sales over the last 24
+  months by sold flat type, always present, possibly empty, and `nearest_stations`: the nearest
+  station, then up to two more within 1 km, MRT before LRT, each with id, name, line codes, exit,
+  distance) **sharded by town** and keyed by block `id`. Lazy-loaded one shard at a time and cached
+  (`createGetBlockDetail` in `app/src/lib/data.ts`). A shard is written for _every_ town, even empty
+  ones.
 - `stations.geojson`: one Point per station (`kind: "station"`: id, name, line codes; placed at the
   mean of its exits) and one per exit point (`kind: "exit"`: station id, exit name). An exit name
   can have several points, one per entrance. Loaded at startup beside the index but not required by
@@ -80,18 +82,18 @@ diffs stay minimal.
 
 ## Pipeline internals
 
-`run.py` orchestrates five stages: `fetch → stations → geocode → transform → export`. It is
-**fail-fast**: token auth, town loading, fetching, and the stations stage all happen _before_ any
-file is written, and an unknown town code in `transform` raises rather than writing partial output,
-so a failed run never corrupts the committed contract. Per-block problems are non-fatal instead: a
-geocode failure (including a match with unusable coordinates), or a block that `transform` skips for
-a missing year, floor count, or unit total, is left out and written to `pipeline/failed_blocks.csv`
-(committed alongside the data) with its reason. The block-count guard caps them: a full run that
-would write fewer than `MIN_BLOCK_RATIO` (99%) of the live blocks aborts before any write. After the
-write, `summarize.py` compares the data with what was there before; the workflow (which sets
-`RUN_SUMMARY_PATH`) puts that summary in the data commit's message and on the run page. A summary
-failure only logs a warning. Street abbreviations (`AVE`→`AVENUE`, etc.) are expanded via
-whole-token matching in `config.py`.
+`run.py` orchestrates six stages: `fetch → stations → resale → geocode → transform → export`. It is
+**fail-fast**: token auth, town loading, fetching, and the stations and resale stages all happen
+_before_ any file is written, and an unknown town code in `transform` raises rather than writing
+partial output, so a failed run never corrupts the committed contract. Per-block problems are
+non-fatal instead: a geocode failure (including a match with unusable coordinates), or a block that
+`transform` skips for a missing year, floor count, or unit total, is left out and written to
+`pipeline/failed_blocks.csv` (committed alongside the data) with its reason. The block-count guard
+caps them: a full run that would write fewer than `MIN_BLOCK_RATIO` (99%) of the live blocks aborts
+before any write. After the write, `summarize.py` compares the data with what was there before; the
+workflow (which sets `RUN_SUMMARY_PATH`) puts that summary in the data commit's message and on the
+run page. A summary failure only logs a warning. Street abbreviations (`AVE`→`AVENUE`, etc.) are
+expanded via whole-token matching in `config.py`.
 
 The stations stage (`stations.py`) reads LTA's exit dataset from data.gov.sg, merges shared MRT/LRT
 stops into one station, and looks up each station's line codes on OneMap, keeping only codes whose
@@ -102,6 +104,14 @@ its station list (`nearest_stations` in `stations.py`): each station is measured
 by straight-line (haversine) distance; the nearest comes first, then up to `MAX_STATIONS - 1` more
 within `NEARBY_RADIUS_M`, MRT before LRT. `LRT_LINES` (`config.py`) decides which stations are
 LRT-only and must agree with `isLrtOnly` in `app/src/lib/lines.ts`.
+
+The resale stage (`resale.py`) reads HDB's Resale Flat Prices dataset from data.gov.sg and joins it
+to blocks by `make_id`, with no geocoding. It keeps the `RESALE_WINDOW_MONTHS` ending at the
+dataset's newest month (not the run date, so the same input gives the same output) and takes medians
+per block and flat type, never per block: most blocks mix types that sell for very different
+amounts. Two guards run before geocoding: `MIN_RESALE_MATCH_RATIO` (sales that match a block) and
+`MIN_RESALE_SALES_RATIO` (sales against the live shards' counts). The run summary only counts the
+blocks whose prices changed, since the window moves every month.
 
 ## Frontend internals
 
@@ -122,6 +132,10 @@ each shard's promise, so the panel and the highlight share one request. The pane
 toggle buttons that choose which station `App` highlights, or none; the choice resets to the nearest
 on each new selection, while "off" lasts for the visit. None of the station layers are hover or tap
 targets.
+
+Resale prices: the panel's `UnitsTable` (in `DetailsPanel.tsx`) draws both the Sold table, with
+prices from the shard, and the Rental table, with units only. Their column widths are tied so the
+units line up.
 
 Marker coloring: `lib/coloring.ts` is the single definition of the bands (edges, labels, colors) and
 derives the MapLibre `step` expression, the band lookup, and the legend counts from it. The active

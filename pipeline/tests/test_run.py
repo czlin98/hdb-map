@@ -16,6 +16,20 @@ _POLL_URL = f"{config.DATASETS_API_BASE}/{config.RESOURCE_ID}/poll-download"
 _CSV_URL = "https://download.example.com/hdb.csv"
 _EXITS_BASE = f"{config.DATASETS_API_BASE}/{config.EXITS_DATASET_ID}"
 _EXITS_URL = "https://download.example.com/exits.geojson"
+_RESALE_BASE = f"{config.DATASETS_API_BASE}/{config.RESALE_DATASET_ID}"
+_RESALE_URL = "https://download.example.com/resale.csv"
+
+
+def _mock_resale():
+    responses.add(responses.GET, f"{_RESALE_BASE}/initiate-download", json={}, status=201)
+    responses.add(
+        responses.GET, f"{_RESALE_BASE}/poll-download", json={"data": {"url": _RESALE_URL}}
+    )
+    body = (
+        "month,flat_type,block,street_name,floor_area_sqm,resale_price\n"
+        "2026-09,3 ROOM,123,ANG MO KIO AVE 3,67,400000\n"
+    )
+    responses.add(responses.GET, _RESALE_URL, body=body)
 
 
 def _mock_stations():
@@ -87,6 +101,7 @@ def test_run_end_to_end(tmp_path, monkeypatch):
     )
     responses.add(responses.GET, _CSV_URL, body=_csv_body, status=200)
     _mock_stations()
+    _mock_resale()
     # Block 123 matches; 999 has no results; 555 geocodes but has no year, so transform skips it.
     responses.add(
         responses.GET,
@@ -132,6 +147,11 @@ def test_run_end_to_end(tmp_path, monkeypatch):
     assert len(index["features"]) == 1
     assert index["features"][0]["properties"]["id"] == "123-ang-mo-kio-ave-3"
     assert index["features"][0]["properties"]["station_distance"] > 0
+
+    shard = json.loads((tmp_path / "data" / "block-details" / "ang-mo-kio.json").read_text())
+    assert shard["123-ang-mo-kio-ave-3"]["resale_by_type"] == {
+        "3room": {"price": 400000, "psf": 555, "sales": 1}
+    }
 
     station_file = json.loads((tmp_path / "data" / "stations.geojson").read_text())
     assert [f["properties"] for f in station_file["features"]] == [
@@ -253,7 +273,11 @@ def _stub_stages(monkeypatch, tmp_path, n_records, n_skipped=0, n_stations=100):
     monkeypatch.setattr(config, "APP_DATA_DIR", tmp_path / "data")
     monkeypatch.setattr(config, "FAILED_BLOCKS_PATH", tmp_path / "failed_blocks.csv")
     monkeypatch.setattr(run_module, "get_token", lambda *a, **k: "tok")
-    monkeypatch.setattr(run_module, "fetch_blocks", lambda *a, **k: [{}] * 1000)
+    monkeypatch.setattr(
+        run_module, "fetch_blocks", lambda *a, **k: [{"blk_no": "1", "street": "A RD"}] * 1000
+    )
+    sale = {"month": "2026-12", "id": "1-a-rd", "flat_type": "4room", "price": 5e5, "sqm": 90.0}
+    monkeypatch.setattr(run_module, "fetch_sales", lambda *a: [sale] * 100)
     calls = []
 
     def geocode_all(session, token, blocks, **kw):
@@ -334,6 +358,26 @@ def test_station_guard_trips_before_geocoding(tmp_path, monkeypatch):
     calls = _stub_stages(monkeypatch, tmp_path, n_records=995, n_stations=50)
 
     with pytest.raises(RuntimeError, match="50 stations"):
+        run_module.run()
+
+    assert calls == []
+
+
+def test_run_writes_nothing_when_the_resale_join_breaks(tmp_path, monkeypatch):
+    calls = _stub_stages(monkeypatch, tmp_path, n_records=995)
+    monkeypatch.setattr(run_module, "fetch_blocks", lambda *a: [{"blk_no": "2", "street": "A RD"}])
+
+    with pytest.raises(RuntimeError, match="0 of 100 resale sales match"):
+        run_module.run()
+
+    assert calls == []
+
+
+def test_resale_guard_trips_before_geocoding(tmp_path, monkeypatch):
+    calls = _stub_stages(monkeypatch, tmp_path, n_records=995)
+    monkeypatch.setattr(run_module, "load_live_sales_count", lambda *a: 200)
+
+    with pytest.raises(RuntimeError, match="100 resale sales over the 200 live ones"):
         run_module.run()
 
     assert calls == []

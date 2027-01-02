@@ -37,7 +37,15 @@ export interface BlockDetail {
   total_dwelling_units: number;
   sold_units_by_type: FlatTypeCounts;
   rental_units_by_type?: FlatTypeCounts;
+  // By sold flat type; a type with no sale in the window is absent, so this can be empty.
+  resale_by_type: Record<string, ResalePrice>;
   nearest_stations: NearestStation[]; // 1 to 3, nearest first
+}
+
+export interface ResalePrice {
+  price: number; // median over the last 24 months, whole dollars
+  psf: number; // median per square foot, whole dollars
+  sales: number; // how many sales the medians rest on, at least 1
 }
 
 export interface NearestStation {

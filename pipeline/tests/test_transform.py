@@ -43,7 +43,7 @@ def _block(**over):
 
 
 def test_transform_builds_clean_record():
-    (rec,), skipped = transform([_block()], TOWNS, STATIONS)
+    (rec,), skipped = transform([_block()], TOWNS, STATIONS, {})
     assert skipped == []
     assert rec["id"] == "123-ang-mo-kio-ave-3"
     assert rec["town"] == "ANG MO KIO"
@@ -55,7 +55,7 @@ def test_transform_builds_clean_record():
 
 
 def test_units_by_type_keeps_only_positive_and_drops_suffix():
-    (rec,), _ = transform([_block()], TOWNS, STATIONS)
+    (rec,), _ = transform([_block()], TOWNS, STATIONS, {})
     assert rec["sold_units_by_type"] == {"3room": 40, "4room": 60}  # 5room=0 dropped
     assert rec["rental_units_by_type"] == {"other_room": 5}
 
@@ -72,7 +72,7 @@ def test_units_by_type_follow_display_order_not_column_order():
             "1room_rental": "3",
         }
     )
-    (rec,), _ = transform([block], TOWNS, STATIONS)
+    (rec,), _ = transform([block], TOWNS, STATIONS, {})
     assert list(rec["sold_units_by_type"]) == ["2room", "4room", "exec"]
     assert list(rec["rental_units_by_type"]) == ["1room", "other_room"]
 
@@ -80,13 +80,13 @@ def test_units_by_type_follow_display_order_not_column_order():
 def test_missing_flat_columns_default_to_zero():
     block = _block()
     del block["3room_sold"]
-    (rec,), _ = transform([block], TOWNS, STATIONS)
+    (rec,), _ = transform([block], TOWNS, STATIONS, {})
     assert "3room" not in rec["sold_units_by_type"]
 
 
 def test_unknown_town_code_raises():
     with pytest.raises(ValueError, match="Unknown town code"):
-        transform([_block(bldg_contract_town="ZZZ")], TOWNS, STATIONS)
+        transform([_block(bldg_contract_town="ZZZ")], TOWNS, STATIONS, {})
 
 
 @pytest.mark.parametrize(
@@ -102,7 +102,9 @@ def test_unknown_town_code_raises():
     ],
 )
 def test_block_missing_a_required_value_is_skipped_and_recorded(field, value, reason):
-    records, skipped = transform([_block(**{field: value}), _block(blk_no="124")], TOWNS, STATIONS)
+    records, skipped = transform(
+        [_block(**{field: value}), _block(blk_no="124")], TOWNS, STATIONS, {}
+    )
     assert [r["blk_no"] for r in records] == ["124"]
     assert skipped == [
         {"blk_no": "123", "street_full": "ANG MO KIO AVENUE 3", "reason": reason, "found": ""}
@@ -110,13 +112,15 @@ def test_block_missing_a_required_value_is_skipped_and_recorded(field, value, re
 
 
 def test_block_missing_several_values_names_the_first_in_order():
-    _, skipped = transform([_block(year_completed="", total_dwelling_units="")], TOWNS, STATIONS)
+    _, skipped = transform(
+        [_block(year_completed="", total_dwelling_units="")], TOWNS, STATIONS, {}
+    )
     assert [s["reason"] for s in skipped] == ["missing_year"]
 
 
 def test_unknown_town_still_raises_when_values_are_missing():
     with pytest.raises(ValueError, match="Unknown town code"):
-        transform([_block(bldg_contract_town="ZZZ", year_completed="")], TOWNS, STATIONS)
+        transform([_block(bldg_contract_town="ZZZ", year_completed="")], TOWNS, STATIONS, {})
 
 
 def _station(station_id, name, code, exit_name, lon, lat):
@@ -134,7 +138,7 @@ def test_transform_adds_the_nearest_stations():
     # Ang Mo Kio's exit is about 1.4 km away, past the radius once a nearer station exists.
     mayflower = _station("mayflower", "Mayflower", "TE6", "Exit 2", 103.836, 1.364)
     bishan = _station("bishan", "Bishan", "NS17", "Exit C", 103.84, 1.368)
-    (rec,), _ = transform([_block()], TOWNS, [*STATIONS, bishan, mayflower])
+    (rec,), _ = transform([_block()], TOWNS, [*STATIONS, bishan, mayflower], {})
     near = round(haversine_m(103.84, 1.36, 103.836, 1.364))
     assert rec["station_distance"] == near
     assert rec["nearest_stations"] == [
@@ -153,3 +157,10 @@ def test_transform_adds_the_nearest_stations():
             "distance": round(haversine_m(103.84, 1.36, 103.84, 1.368)),
         },
     ]
+
+
+def test_resale_prices_join_by_block_id():
+    prices = {"4room": {"price": 540000, "psf": 557, "sales": 3}}
+    blocks = [_block(), _block(blk_no="124")]
+    recs, _ = transform(blocks, TOWNS, STATIONS, {"123-ang-mo-kio-ave-3": prices})
+    assert [r["resale_by_type"] for r in recs] == [prices, {}]

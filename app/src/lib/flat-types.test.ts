@@ -22,8 +22,8 @@ test("rental has other_room labelled Other", () => {
 test("orderedUnits keeps only present keys, in display order", () => {
   const out = orderedUnits({ "5room": 20, "3room": 40 }, SOLD_FLAT_TYPES);
   expect(out).toEqual([
-    { label: "3-Room", count: 40 },
-    { label: "5-Room", count: 20 },
+    { key: "3room", label: "3-Room", count: 40 },
+    { key: "5room", label: "5-Room", count: 20 },
   ]);
 });
 

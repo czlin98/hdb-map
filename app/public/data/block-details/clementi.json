@@ -12,6 +12,13 @@
       "4room": 18,
       "5room": 94
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 868000,
+        "psf": 658,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -36,6 +43,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -61,6 +69,13 @@
       "4room": 18,
       "5room": 86
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 900000,
+        "psf": 691,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -85,6 +100,7 @@
     "sold_units_by_type": {
       "exec": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -112,6 +128,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 500000,
+        "psf": 566,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -135,6 +158,13 @@
     "total_dwelling_units": 47,
     "sold_units_by_type": {
       "3room": 47
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 549,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -160,6 +190,13 @@
     "sold_units_by_type": {
       "exec": 24
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1114000,
+        "psf": 665,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -183,6 +220,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1043000,
+        "psf": 661,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -208,6 +252,7 @@
     "sold_units_by_type": {
       "exec": 24
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -231,6 +276,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 760000,
+        "psf": 679,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -256,6 +308,13 @@
     "sold_units_by_type": {
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1070000,
+        "psf": 700,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -279,6 +338,13 @@
     "total_dwelling_units": 98,
     "sold_units_by_type": {
       "exec": 98
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1030000,
+        "psf": 646,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -304,6 +370,13 @@
     "sold_units_by_type": {
       "exec": 98
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1050000,
+        "psf": 651,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -327,6 +400,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "4room": 140
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 775900,
+        "psf": 680,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -352,6 +432,13 @@
     "sold_units_by_type": {
       "4room": 140
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 775000,
+        "psf": 692,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -375,6 +462,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "exec": 88
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1010000,
+        "psf": 626,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -400,6 +494,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 574,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -424,6 +525,7 @@
     "sold_units_by_type": {
       "5room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -449,6 +551,13 @@
       "4room": 12,
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 760000,
+        "psf": 584,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -473,6 +582,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 555000,
+        "psf": 567,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -496,6 +612,13 @@
     "total_dwelling_units": 85,
     "sold_units_by_type": {
       "exec": 85
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1041500,
+        "psf": 642,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -522,6 +645,18 @@
       "3room": 67,
       "4room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 734500,
+        "psf": 1003,
+        "sales": 2
+      },
+      "4room": {
+        "price": 975888,
+        "psf": 975,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -546,6 +681,18 @@
     "sold_units_by_type": {
       "3room": 67,
       "4room": 72
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 665000,
+        "psf": 909,
+        "sales": 1
+      },
+      "4room": {
+        "price": 980000,
+        "psf": 979,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -572,6 +719,7 @@
       "4room": 76,
       "5room": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -597,6 +745,7 @@
       "4room": 76,
       "5room": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -622,6 +771,7 @@
       "4room": 131,
       "5room": 124
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -648,6 +798,7 @@
       "4room": 168,
       "5room": 62
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -673,6 +824,7 @@
       "4room": 38,
       "5room": 115
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -699,6 +851,7 @@
       "4room": 40,
       "5room": 49
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -723,6 +876,13 @@
     "sold_units_by_type": {
       "4room": 112
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 616,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -746,6 +906,13 @@
     "total_dwelling_units": 112,
     "sold_units_by_type": {
       "4room": 112
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 572500,
+        "psf": 578,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -774,6 +941,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 441500,
+        "psf": 612,
+        "sales": 2
+      },
+      "4room": {
+        "price": 610000,
+        "psf": 616,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -799,6 +978,18 @@
       "3room": 172,
       "4room": 22,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420500,
+        "psf": 566,
+        "sales": 8
+      },
+      "4room": {
+        "price": 629888,
+        "psf": 636,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -827,6 +1018,18 @@
       "5room": 3,
       "exec": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 596,
+        "sales": 7
+      },
+      "4room": {
+        "price": 608000,
+        "psf": 614,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -852,6 +1055,18 @@
       "3room": 172,
       "4room": 22,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 460250,
+        "psf": 579,
+        "sales": 4
+      },
+      "4room": {
+        "price": 548888,
+        "psf": 554,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -880,6 +1095,13 @@
       "5room": 3,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 446500,
+        "psf": 598,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -907,6 +1129,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 604,
+        "sales": 4
+      },
+      "4room": {
+        "price": 612500,
+        "psf": 619,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -932,6 +1166,18 @@
       "3room": 174,
       "4room": 22,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 580,
+        "sales": 7
+      },
+      "4room": {
+        "price": 628888,
+        "psf": 635,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -960,6 +1206,18 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 421500,
+        "psf": 584,
+        "sales": 4
+      },
+      "4room": {
+        "price": 610000,
+        "psf": 616,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -985,6 +1243,23 @@
       "3room": 74,
       "4room": 185,
       "5room": 37
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 665000,
+        "psf": 1030,
+        "sales": 5
+      },
+      "4room": {
+        "price": 960000,
+        "psf": 1115,
+        "sales": 11
+      },
+      "5room": {
+        "price": 1240000,
+        "psf": 1097,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1012,6 +1287,23 @@
       "4room": 185,
       "5room": 37
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 676500,
+        "psf": 1047,
+        "sales": 8
+      },
+      "4room": {
+        "price": 982500,
+        "psf": 1133,
+        "sales": 18
+      },
+      "5room": {
+        "price": 1259000,
+        "psf": 1114,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1037,6 +1329,23 @@
       "3room": 74,
       "4room": 148,
       "5room": 74
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 689944,
+        "psf": 1068,
+        "sales": 6
+      },
+      "4room": {
+        "price": 975000,
+        "psf": 1107,
+        "sales": 14
+      },
+      "5room": {
+        "price": 1308888,
+        "psf": 1158,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1064,6 +1373,23 @@
       "4room": 78,
       "5room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 742000,
+        "psf": 999,
+        "sales": 7
+      },
+      "4room": {
+        "price": 1120000,
+        "psf": 1119,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1297500,
+        "psf": 1067,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1090,6 +1416,23 @@
       "4room": 78,
       "5room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 700000,
+        "psf": 942,
+        "sales": 3
+      },
+      "4room": {
+        "price": 1125000,
+        "psf": 1124,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1360000,
+        "psf": 1118,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1115,6 +1458,18 @@
       "4room": 156,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1100000,
+        "psf": 1099,
+        "sales": 14
+      },
+      "5room": {
+        "price": 1200000,
+        "psf": 987,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1138,6 +1493,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 648,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1163,6 +1525,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 637500,
+        "psf": 651,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1187,6 +1556,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 648,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1210,6 +1586,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 651888,
+        "psf": 666,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1236,6 +1619,13 @@
       "3room": 138,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 593,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1261,6 +1651,13 @@
       "3room": 176,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 624,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1284,6 +1681,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 702500,
+        "psf": 713,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1310,6 +1714,13 @@
       "3room": 24,
       "4room": 8,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 638,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1338,6 +1749,13 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 631,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1363,6 +1781,13 @@
       "3room": 105,
       "4room": 45
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 652,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1387,6 +1812,18 @@
     "sold_units_by_type": {
       "3room": 31,
       "4room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 652,
+        "sales": 1
+      },
+      "4room": {
+        "price": 609000,
+        "psf": 615,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1415,6 +1852,18 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438944,
+        "psf": 607,
+        "sales": 6
+      },
+      "4room": {
+        "price": 595000,
+        "psf": 601,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1441,6 +1890,18 @@
       "4room": 33,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 610,
+        "sales": 8
+      },
+      "4room": {
+        "price": 646000,
+        "psf": 654,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1466,6 +1927,13 @@
       "3room": 121,
       "4room": 33
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 624,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1490,6 +1958,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 666,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1513,6 +1988,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 668000,
+        "psf": 675,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1539,6 +2021,13 @@
       "3room": 117,
       "4room": 33,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 385000,
+        "psf": 534,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1567,6 +2056,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 432000,
+        "psf": 599,
+        "sales": 3
+      },
+      "4room": {
+        "price": 610000,
+        "psf": 616,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1590,6 +2091,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 796900,
+        "psf": 622,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1615,6 +2123,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 872500,
+        "psf": 681,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1638,6 +2153,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 750000,
+        "psf": 586,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1666,6 +2188,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 598,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1690,6 +2219,18 @@
     "sold_units_by_type": {
       "4room": 16,
       "5room": 94
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 512,
+        "sales": 1
+      },
+      "5room": {
+        "price": 766988,
+        "psf": 589,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1718,6 +2259,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 575,
+        "sales": 3
+      },
+      "4room": {
+        "price": 575888,
+        "psf": 582,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1742,6 +2295,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 578,
+        "sales": 1
+      },
+      "5room": {
+        "price": 715000,
+        "psf": 549,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1773,6 +2338,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 548,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1799,6 +2371,13 @@
     },
     "rental_units_by_type": {
       "2room": 180
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 305000,
+        "psf": 644,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1827,6 +2406,18 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 436500,
+        "psf": 595,
+        "sales": 8
+      },
+      "4room": {
+        "price": 635000,
+        "psf": 641,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1853,6 +2444,18 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 582,
+        "sales": 11
+      },
+      "4room": {
+        "price": 609000,
+        "psf": 615,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1876,6 +2479,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 596,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1901,6 +2511,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 515,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1924,6 +2541,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 603000,
+        "psf": 609,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1958,6 +2582,7 @@
     "sold_units_by_type": {
       "4room": 90
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -1987,6 +2612,18 @@
     },
     "rental_units_by_type": {
       "3room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 566,
+        "sales": 5
+      },
+      "4room": {
+        "price": 590000,
+        "psf": 596,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2023,6 +2660,13 @@
       "4room": 10,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400888,
+        "psf": 556,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2057,6 +2701,13 @@
       "3room": 97,
       "4room": 10
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 437500,
+        "psf": 533,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2090,6 +2741,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 814500,
+        "psf": 647,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2113,6 +2771,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 800000,
+        "psf": 635,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2147,6 +2812,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 852500,
+        "psf": 677,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2171,6 +2843,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 616,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2194,6 +2873,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 604444,
+        "psf": 610,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2234,6 +2920,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 422500,
+        "psf": 552,
+        "sales": 4
+      },
+      "4room": {
+        "price": 570000,
+        "psf": 588,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2269,6 +2967,23 @@
       "4room": 22,
       "exec": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 603,
+        "sales": 5
+      },
+      "4room": {
+        "price": 584000,
+        "psf": 603,
+        "sales": 2
+      },
+      "exec": {
+        "price": 1148000,
+        "psf": 654,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2295,6 +3010,18 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 576,
+        "sales": 7
+      },
+      "4room": {
+        "price": 623000,
+        "psf": 643,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2319,6 +3046,18 @@
     "sold_units_by_type": {
       "3room": 132,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430444,
+        "psf": 582,
+        "sales": 6
+      },
+      "4room": {
+        "price": 615000,
+        "psf": 635,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2356,6 +3095,13 @@
     "rental_units_by_type": {
       "1room": 84,
       "2room": 42
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 520000,
+        "psf": 792,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2395,6 +3141,7 @@
       "1room": 84,
       "2room": 41
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2431,6 +3178,13 @@
       "5room": 1,
       "exec": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 601,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2456,6 +3210,13 @@
       "4room": 16,
       "5room": 94
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 828000,
+        "psf": 636,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2479,6 +3240,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 602,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2505,6 +3273,13 @@
       "3room": 146,
       "4room": 22,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 452000,
+        "psf": 615,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -2533,6 +3308,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 448000,
+        "psf": 614,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2558,6 +3340,13 @@
       "3room": 128,
       "4room": 22,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 447500,
+        "psf": 621,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2586,6 +3375,18 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440589,
+        "psf": 611,
+        "sales": 2
+      },
+      "4room": {
+        "price": 556000,
+        "psf": 568,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2611,6 +3412,7 @@
       "3room": 14,
       "4room": 5
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2637,6 +3439,18 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 561,
+        "sales": 7
+      },
+      "4room": {
+        "price": 620000,
+        "psf": 633,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2662,6 +3476,13 @@
       "3room": 10,
       "4room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 478000,
+        "psf": 653,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2686,6 +3507,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 593,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2709,6 +3537,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630444,
+        "psf": 604,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2743,6 +3578,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 633000,
+        "psf": 606,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2775,6 +3617,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 643888,
+        "psf": 617,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2809,6 +3658,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 824000,
+        "psf": 612,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2842,6 +3698,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 826000,
+        "psf": 614,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2874,6 +3737,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 750000,
+        "psf": 509,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2909,6 +3779,18 @@
       "4room": 74,
       "5room": 148
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 958888,
+        "psf": 891,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1182888,
+        "psf": 929,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -2942,6 +3824,18 @@
     "sold_units_by_type": {
       "3room": 68,
       "4room": 68
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 700000,
+        "psf": 878,
+        "sales": 3
+      },
+      "4room": {
+        "price": 935000,
+        "psf": 877,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2978,6 +3872,23 @@
       "3room": 50,
       "4room": 50
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 425000,
+        "psf": 790,
+        "sales": 5
+      },
+      "3room": {
+        "price": 702000,
+        "psf": 932,
+        "sales": 1
+      },
+      "4room": {
+        "price": 926000,
+        "psf": 865,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3013,6 +3924,7 @@
       "1room": 136,
       "2room": 85
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3047,6 +3959,18 @@
       "3room": 76,
       "4room": 224
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 650000,
+        "psf": 816,
+        "sales": 5
+      },
+      "4room": {
+        "price": 938000,
+        "psf": 910,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3071,6 +3995,18 @@
     "sold_units_by_type": {
       "3room": 76,
       "4room": 224
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 724000,
+        "psf": 915,
+        "sales": 4
+      },
+      "4room": {
+        "price": 967500,
+        "psf": 935,
+        "sales": 16
+      }
     },
     "nearest_stations": [
       {
@@ -3098,6 +4034,7 @@
       "1room": 170,
       "2room": 119
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3123,6 +4060,23 @@
       "2room": 104,
       "3room": 50,
       "4room": 50
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 458000,
+        "psf": 868,
+        "sales": 3
+      },
+      "3room": {
+        "price": 710000,
+        "psf": 879,
+        "sales": 1
+      },
+      "4room": {
+        "price": 962000,
+        "psf": 903,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3158,6 +4112,18 @@
       "3room": 68,
       "4room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 735000,
+        "psf": 910,
+        "sales": 3
+      },
+      "4room": {
+        "price": 924000,
+        "psf": 894,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3191,6 +4157,18 @@
     "sold_units_by_type": {
       "4room": 74,
       "5room": 148
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 965000,
+        "psf": 897,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1150000,
+        "psf": 905,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -3231,6 +4209,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 429000,
+        "psf": 595,
+        "sales": 4
+      },
+      "4room": {
+        "price": 578388,
+        "psf": 590,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3256,6 +4246,18 @@
       "3room": 130,
       "4room": 22,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 454000,
+        "psf": 630,
+        "sales": 6
+      },
+      "4room": {
+        "price": 622000,
+        "psf": 635,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3286,6 +4288,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 666,
+        "sales": 3
+      },
+      "4room": {
+        "price": 646000,
+        "psf": 660,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3312,6 +4326,13 @@
       "4room": 22,
       "5room": 1,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 607,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3341,6 +4362,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 455444,
+        "psf": 632,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3372,6 +4400,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 537500,
+        "psf": 609,
+        "sales": 2
+      },
+      "4room": {
+        "price": 595000,
+        "psf": 582,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3397,6 +4437,18 @@
       "3room": 107,
       "4room": 22,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 550000,
+        "psf": 631,
+        "sales": 1
+      },
+      "4room": {
+        "price": 620000,
+        "psf": 633,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3425,6 +4477,7 @@
       "5room": 1,
       "exec": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3450,6 +4503,18 @@
       "3room": 116,
       "4room": 24,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 453000,
+        "psf": 628,
+        "sales": 5
+      },
+      "4room": {
+        "price": 585000,
+        "psf": 597,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3479,6 +4544,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 624,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3505,6 +4577,18 @@
       "3room": 102,
       "4room": 52
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 890000,
+        "psf": 1198,
+        "sales": 1
+      },
+      "4room": {
+        "price": 1025000,
+        "psf": 1095,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3529,6 +4613,18 @@
     "sold_units_by_type": {
       "3room": 72,
       "4room": 72
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 829000,
+        "psf": 1116,
+        "sales": 4
+      },
+      "4room": {
+        "price": 1150000,
+        "psf": 1137,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3555,6 +4651,18 @@
       "4room": 75,
       "5room": 75
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1185000,
+        "psf": 1171,
+        "sales": 2
+      },
+      "5room": {
+        "price": 1400000,
+        "psf": 1161,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3580,6 +4688,13 @@
       "4room": 66,
       "5room": 66
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1359444,
+        "psf": 1075,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3604,6 +4719,18 @@
     "sold_units_by_type": {
       "3room": 64,
       "4room": 192
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 818000,
+        "psf": 1041,
+        "sales": 3
+      },
+      "4room": {
+        "price": 1160000,
+        "psf": 1146,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3631,6 +4758,13 @@
       "4room": 6,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 556,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3655,6 +4789,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3679,6 +4814,18 @@
     "sold_units_by_type": {
       "4room": 114,
       "5room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 1206888,
+        "psf": 1206,
+        "sales": 25
+      },
+      "5room": {
+        "price": 1480000,
+        "psf": 1217,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -3705,6 +4852,18 @@
       "4room": 115,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1250000,
+        "psf": 1249,
+        "sales": 21
+      },
+      "5room": {
+        "price": 1448000,
+        "psf": 1190,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3729,6 +4888,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3755,6 +4915,13 @@
       "4room": 4,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 520000,
+        "psf": 608,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3778,6 +4945,13 @@
     "total_dwelling_units": 42,
     "sold_units_by_type": {
       "3room": 42
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 487000,
+        "psf": 603,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3803,6 +4977,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 877000,
+        "psf": 905,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3826,6 +5007,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "4room": 80
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 900000,
+        "psf": 929,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3851,6 +5039,13 @@
     "sold_units_by_type": {
       "4room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 870000,
+        "psf": 898,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3874,6 +5069,13 @@
     "total_dwelling_units": 94,
     "sold_units_by_type": {
       "4room": 94
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 854944,
+        "psf": 903,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3899,6 +5101,13 @@
     "sold_units_by_type": {
       "5room": 74
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 989000,
+        "psf": 835,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3923,6 +5132,13 @@
     "sold_units_by_type": {
       "5room": 95
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1025000,
+        "psf": 866,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3946,6 +5162,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 787400,
+        "psf": 847,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3972,6 +5195,18 @@
       "4room": 137,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 832500,
+        "psf": 859,
+        "sales": 4
+      },
+      "5room": {
+        "price": 960000,
+        "psf": 811,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -3995,6 +5230,13 @@
     "total_dwelling_units": 183,
     "sold_units_by_type": {
       "4room": 183
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 892000,
+        "psf": 921,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4021,6 +5263,7 @@
       "4room": 272,
       "5room": 78
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4048,6 +5291,13 @@
       "4room": 78,
       "5room": 76
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 896000,
+        "psf": 1172,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4073,6 +5323,7 @@
       "4room": 195,
       "5room": 117
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4098,6 +5349,7 @@
       "3room": 70,
       "4room": 42
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4125,6 +5377,7 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4149,6 +5402,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4175,6 +5429,13 @@
       "4room": 33,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 375000,
+        "psf": 520,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4200,6 +5461,18 @@
       "3room": 73,
       "4room": 33,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 3
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 535,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4230,6 +5503,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 362000,
+        "psf": 502,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4255,6 +5535,18 @@
       "3room": 111,
       "4room": 39,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 485,
+        "sales": 5
+      },
+      "4room": {
+        "price": 495000,
+        "psf": 515,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4282,6 +5574,18 @@
       "4room": 39,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 388000,
+        "psf": 531,
+        "sales": 8
+      },
+      "4room": {
+        "price": 482500,
+        "psf": 513,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4305,6 +5609,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 505000,
+        "psf": 513,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -4330,6 +5641,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 493344,
+        "psf": 501,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4353,6 +5671,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 576,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4381,6 +5706,13 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4406,6 +5738,13 @@
       "3room": 21,
       "4room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 527,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4429,6 +5768,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 678800,
+        "psf": 530,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4454,6 +5800,13 @@
     "sold_units_by_type": {
       "5room": 84
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 660000,
+        "psf": 515,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4477,6 +5830,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 637500,
+        "psf": 498,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4502,6 +5862,18 @@
     "sold_units_by_type": {
       "3room": 132,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 521,
+        "sales": 9
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 535,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4533,6 +5905,23 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 396944,
+        "psf": 533,
+        "sales": 6
+      },
+      "4room": {
+        "price": 570000,
+        "psf": 576,
+        "sales": 1
+      },
+      "5room": {
+        "price": 998000,
+        "psf": 692,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4556,6 +5945,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 515,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4582,6 +5978,18 @@
       "3room": 132,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 409000,
+        "psf": 513,
+        "sales": 4
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 478,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4606,6 +6014,18 @@
     "sold_units_by_type": {
       "3room": 136,
       "4room": 72
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 527,
+        "sales": 10
+      },
+      "4room": {
+        "price": 587000,
+        "psf": 524,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4632,6 +6052,18 @@
       "3room": 129,
       "4room": 85
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 422888,
+        "psf": 525,
+        "sales": 7
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 496,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4656,6 +6088,13 @@
     "sold_units_by_type": {
       "4room": 20,
       "5room": 108
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 813000,
+        "psf": 568,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4684,6 +6123,18 @@
       "5room": 3,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 390444,
+        "psf": 541,
+        "sales": 4
+      },
+      "5room": {
+        "price": 868888,
+        "psf": 602,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4709,6 +6160,18 @@
       "3room": 166,
       "4room": 24,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 358000,
+        "psf": 496,
+        "sales": 5
+      },
+      "4room": {
+        "price": 538000,
+        "psf": 537,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4737,6 +6200,13 @@
       "5room": 1,
       "exec": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 375000,
+        "psf": 520,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4763,6 +6233,23 @@
       "4room": 24,
       "5room": 1,
       "exec": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 377500,
+        "psf": 523,
+        "sales": 10
+      },
+      "4room": {
+        "price": 532000,
+        "psf": 531,
+        "sales": 2
+      },
+      "exec": {
+        "price": 1100000,
+        "psf": 631,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4791,6 +6278,18 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 416500,
+        "psf": 475,
+        "sales": 4
+      },
+      "4room": {
+        "price": 532000,
+        "psf": 537,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4817,6 +6316,18 @@
       "4room": 22,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 370000,
+        "psf": 506,
+        "sales": 9
+      },
+      "4room": {
+        "price": 540000,
+        "psf": 539,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4840,6 +6351,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 495000,
+        "psf": 505,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -4865,6 +6383,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 515500,
+        "psf": 523,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4888,6 +6413,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 570,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4916,6 +6448,13 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 546,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4943,6 +6482,18 @@
       "5room": 1,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 370000,
+        "psf": 513,
+        "sales": 5
+      },
+      "4room": {
+        "price": 517400,
+        "psf": 522,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -4966,6 +6517,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 500,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4994,6 +6552,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 399000,
+        "psf": 510,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5021,6 +6586,18 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 389000,
+        "psf": 523,
+        "sales": 6
+      },
+      "4room": {
+        "price": 532500,
+        "psf": 538,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5047,6 +6624,23 @@
       "4room": 73,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 519,
+        "sales": 7
+      },
+      "4room": {
+        "price": 506000,
+        "psf": 517,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1050000,
+        "psf": 638,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5071,6 +6665,13 @@
     "sold_units_by_type": {
       "4room": 244
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 541,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5094,6 +6695,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 737500,
+        "psf": 581,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5122,6 +6730,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5146,6 +6755,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5170,6 +6780,7 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5193,6 +6804,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 764444,
+        "psf": 602,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5221,6 +6839,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 519,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5248,6 +6873,7 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5273,6 +6899,23 @@
       "3room": 210,
       "4room": 22,
       "exec": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 540,
+        "sales": 10
+      },
+      "4room": {
+        "price": 590000,
+        "psf": 589,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1060000,
+        "psf": 604,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5301,6 +6944,13 @@
       "5room": 3,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 408000,
+        "psf": 532,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5328,6 +6978,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 391500,
+        "psf": 535,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5353,6 +7010,13 @@
       "3room": 106,
       "4room": 18,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 519,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5381,6 +7045,7 @@
       "4room": 59,
       "5room": 28
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5408,6 +7073,7 @@
       "4room": 59,
       "5room": 28
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",
@@ -5434,6 +7100,7 @@
       "4room": 124,
       "5room": 62
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "clementi",

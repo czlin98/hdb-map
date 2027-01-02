@@ -1,9 +1,10 @@
 import { useEffect, useId, useImperativeHandle, useRef, useState, type Ref } from "react";
-import type { BlockDetail, NearestStation } from "../types/contract";
+import type { BlockDetail, NearestStation, ResalePrice } from "../types/contract";
 import type { GetBlockDetail } from "../lib/data";
 import { orderedUnits, RENTAL_FLAT_TYPES, SOLD_FLAT_TYPES } from "../lib/flat-types";
 import { bandIndex, COLOR_SCALES, formatDistance, type ScaleMode } from "../lib/coloring";
 import { lineChipColors } from "../lib/lines";
+import { formatPrice } from "../lib/prices";
 import { sheetBodyClass } from "../lib/sheet";
 import { useColorMode } from "../store/color";
 import { XIcon } from "lucide-react";
@@ -89,6 +90,87 @@ function NearestStations({
   );
 }
 
+// Rental flats can't be resold, so only the Sold table gets `resale` and its columns.
+function UnitsTable({
+  title,
+  units,
+  resale,
+}: {
+  title: string;
+  units: ReturnType<typeof orderedUnits>;
+  resale?: Record<string, ResalePrice>;
+}) {
+  const headingId = useId();
+  return (
+    <section className="text-sm">
+      <h3 id={headingId} className="text-base font-medium">
+        {title}
+      </h3>
+      {/* Without prices the table is as wide as the first two columns (26% + 14%) of the one
+          with them, so the units of both line up. */}
+      <table
+        aria-labelledby={headingId}
+        className={`table-fixed text-right tabular-nums ${resale ? "w-full" : "w-[40%]"}`}
+      >
+        <colgroup>
+          <col className={resale ? "w-[26%]" : "w-[calc(100%*26/40)]"} />
+          <col className={resale ? "w-[14%]" : undefined} />
+          {resale && (
+            <>
+              <col className="w-[22%]" />
+              <col className="w-[19%]" />
+              <col className="w-[19%]" />
+            </>
+          )}
+        </colgroup>
+        <thead className="text-xs text-muted-foreground">
+          <tr className="[&>th]:py-1 [&>th]:font-normal">
+            <th scope="col" className="text-left">
+              Flat type
+            </th>
+            <th scope="col">Units</th>
+            {resale && (
+              <>
+                <th scope="col">Resale</th>
+                <th scope="col">$ psf</th>
+                <th scope="col">Sales</th>
+              </>
+            )}
+          </tr>
+        </thead>
+        <tbody>
+          {units.map(({ key, label, count }) => {
+            const sold = resale?.[key];
+            const muted = sold ? "" : "text-muted-foreground";
+            return (
+              <tr key={key} className="[&>*]:py-0.5">
+                <th scope="row" className="text-left font-normal">
+                  {label}
+                </th>
+                <td>{count}</td>
+                {resale && (
+                  <>
+                    <td className={sold ? "font-medium" : muted}>
+                      {sold ? formatPrice(sold.price) : "–"}
+                    </td>
+                    <td className={muted}>{sold?.psf ?? "–"}</td>
+                    <td className={muted}>{sold?.sales ?? 0}</td>
+                  </>
+                )}
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      {resale && (
+        <p className="mt-1 text-xs text-muted-foreground">
+          Median resale prices over the last 24 months
+        </p>
+      )}
+    </section>
+  );
+}
+
 interface HighlightProps {
   // The row whose station the map highlights, or null when the highlight is off.
   highlighted?: number | null;
@@ -138,30 +220,8 @@ export function DetailsContent({
         highlighted={highlighted}
         onHighlight={onHighlight}
       />
-      {sold.length > 0 && (
-        <section>
-          <h3 className="font-medium">Sold</h3>
-          <ul className="text-sm">
-            {sold.map((u) => (
-              <li key={u.label}>
-                {u.label}: {u.count}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-      {rental.length > 0 && (
-        <section>
-          <h3 className="font-medium">Rental</h3>
-          <ul className="text-sm">
-            {rental.map((u) => (
-              <li key={u.label}>
-                {u.label}: {u.count}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      {sold.length > 0 && <UnitsTable title="Sold" units={sold} resale={detail.resale_by_type} />}
+      {rental.length > 0 && <UnitsTable title="Rental" units={rental} />}
     </div>
   );
 }

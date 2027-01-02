@@ -12,6 +12,13 @@
       "3room": 54,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 345000,
+        "psf": 482,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "changi-airport",
@@ -35,6 +42,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "exec": 96
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 931000,
+        "psf": 590,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -61,6 +75,18 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 555,
+        "sales": 3
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 541,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -85,6 +111,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 555,
+        "sales": 3
+      },
+      "5room": {
+        "price": 745000,
+        "psf": 567,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -111,6 +149,18 @@
       "4room": 78,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 544,
+        "sales": 4
+      },
+      "5room": {
+        "price": 737500,
+        "psf": 548,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -135,6 +185,18 @@
     "sold_units_by_type": {
       "4room": 68,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 619000,
+        "psf": 551,
+        "sales": 3
+      },
+      "5room": {
+        "price": 781000,
+        "psf": 581,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -161,6 +223,18 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 608000,
+        "psf": 543,
+        "sales": 1
+      },
+      "5room": {
+        "price": 779000,
+        "psf": 565,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -186,6 +260,13 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 680000,
+        "psf": 518,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -209,6 +290,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 892500,
+        "psf": 568,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -235,6 +323,18 @@
       "4room": 48,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 530,
+        "sales": 5
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 529,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -260,6 +360,13 @@
       "4room": 70,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 613089,
+        "psf": 525,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -283,6 +390,13 @@
     "total_dwelling_units": 18,
     "sold_units_by_type": {
       "exec": 18
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 920000,
+        "psf": 580,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -309,6 +423,18 @@
       "4room": 90,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 543,
+        "sales": 3
+      },
+      "5room": {
+        "price": 735000,
+        "psf": 555,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -333,6 +459,13 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 24
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 525,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -359,6 +492,18 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 557,
+        "sales": 4
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 518,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -384,6 +529,13 @@
       "4room": 80,
       "5room": 20
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 685000,
+        "psf": 497,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -408,6 +560,7 @@
     "sold_units_by_type": {
       "exec": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -432,6 +585,18 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 527,
+        "sales": 1
+      },
+      "5room": {
+        "price": 699444,
+        "psf": 512,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -458,6 +623,13 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 546,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -483,6 +655,18 @@
       "4room": 70,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 606000,
+        "psf": 534,
+        "sales": 4
+      },
+      "5room": {
+        "price": 699000,
+        "psf": 527,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -506,6 +690,13 @@
     "total_dwelling_units": 12,
     "sold_units_by_type": {
       "exec": 12
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 940000,
+        "psf": 602,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -532,6 +723,18 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 613888,
+        "psf": 548,
+        "sales": 3
+      },
+      "5room": {
+        "price": 708000,
+        "psf": 498,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -557,6 +760,18 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 545,
+        "sales": 1
+      },
+      "5room": {
+        "price": 688800,
+        "psf": 485,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -580,6 +795,13 @@
     "total_dwelling_units": 12,
     "sold_units_by_type": {
       "exec": 12
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 970000,
+        "psf": 613,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -605,6 +827,13 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 559000,
+        "psf": 499,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -640,6 +869,18 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 547,
+        "sales": 2
+      },
+      "5room": {
+        "price": 725000,
+        "psf": 548,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -664,6 +905,18 @@
     "sold_units_by_type": {
       "4room": 80,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 646444,
+        "psf": 572,
+        "sales": 2
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 465,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -690,6 +943,18 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 634000,
+        "psf": 541,
+        "sales": 2
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 514,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -713,6 +978,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 900000,
+        "psf": 563,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -738,6 +1010,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 910000,
+        "psf": 579,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -762,6 +1041,7 @@
     "sold_units_by_type": {
       "exec": 32
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -785,6 +1065,13 @@
     "total_dwelling_units": 32,
     "sold_units_by_type": {
       "exec": 32
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 820000,
+        "psf": 511,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -810,6 +1097,7 @@
     "sold_units_by_type": {
       "exec": 30
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -833,6 +1121,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "exec": 24
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 875000,
+        "psf": 553,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -858,6 +1153,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 835000,
+        "psf": 514,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -881,6 +1183,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "exec": 44
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 850000,
+        "psf": 520,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -906,6 +1215,13 @@
     "sold_units_by_type": {
       "exec": 50
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1050500,
+        "psf": 581,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -929,6 +1245,13 @@
     "total_dwelling_units": 32,
     "sold_units_by_type": {
       "exec": 32
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 829500,
+        "psf": 517,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -955,6 +1278,13 @@
       "4room": 12,
       "5room": 38
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 712500,
+        "psf": 496,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -979,6 +1309,18 @@
     "sold_units_by_type": {
       "4room": 19,
       "5room": 53
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 526,
+        "sales": 1
+      },
+      "5room": {
+        "price": 702444,
+        "psf": 516,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1005,6 +1347,13 @@
       "4room": 19,
       "5room": 53
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 746888,
+        "psf": 538,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1029,6 +1378,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 38
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 755000,
+        "psf": 530,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1056,6 +1412,23 @@
       "4room": 90,
       "5room": 18
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 340000,
+        "psf": 574,
+        "sales": 4
+      },
+      "4room": {
+        "price": 600000,
+        "psf": 516,
+        "sales": 3
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 508,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1080,6 +1453,18 @@
     "sold_units_by_type": {
       "4room": 41,
       "5room": 37
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 539,
+        "sales": 1
+      },
+      "5room": {
+        "price": 725000,
+        "psf": 535,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1106,6 +1491,18 @@
       "4room": 36,
       "5room": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 606000,
+        "psf": 531,
+        "sales": 1
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 506,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1130,6 +1527,18 @@
     "sold_units_by_type": {
       "4room": 10,
       "5room": 38
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 527,
+        "sales": 1
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 512,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1156,6 +1565,18 @@
       "4room": 30,
       "5room": 47
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 531,
+        "sales": 1
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 497,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1180,6 +1601,18 @@
     "sold_units_by_type": {
       "4room": 42,
       "5room": 49
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 596500,
+        "psf": 518,
+        "sales": 2
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 527,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1206,6 +1639,18 @@
       "4room": 42,
       "5room": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 507,
+        "sales": 3
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 512,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1230,6 +1675,13 @@
     "sold_units_by_type": {
       "4room": 31,
       "5room": 35
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 680000,
+        "psf": 501,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1256,6 +1708,7 @@
       "4room": 38,
       "5room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1281,6 +1734,18 @@
       "4room": 22,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 480,
+        "sales": 1
+      },
+      "5room": {
+        "price": 705000,
+        "psf": 516,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1305,6 +1770,7 @@
     "sold_units_by_type": {
       "exec": 30
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1328,6 +1794,13 @@
     "total_dwelling_units": 28,
     "sold_units_by_type": {
       "exec": 28
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 858000,
+        "psf": 554,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1353,6 +1826,7 @@
     "sold_units_by_type": {
       "exec": 28
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1376,6 +1850,13 @@
     "total_dwelling_units": 46,
     "sold_units_by_type": {
       "exec": 46
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 842500,
+        "psf": 525,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1401,6 +1882,7 @@
     "sold_units_by_type": {
       "exec": 28
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1425,6 +1907,7 @@
     "sold_units_by_type": {
       "exec": 29
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1448,6 +1931,13 @@
     "total_dwelling_units": 37,
     "sold_units_by_type": {
       "exec": 37
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 880000,
+        "psf": 549,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1473,6 +1963,7 @@
     "sold_units_by_type": {
       "exec": 28
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1496,6 +1987,13 @@
     "total_dwelling_units": 51,
     "sold_units_by_type": {
       "exec": 51
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 870000,
+        "psf": 544,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1521,6 +2019,13 @@
     "sold_units_by_type": {
       "exec": 30
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 821500,
+        "psf": 510,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1544,6 +2049,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 708000,
+        "psf": 527,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1570,6 +2082,18 @@
       "4room": 24,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615888,
+        "psf": 550,
+        "sales": 3
+      },
+      "5room": {
+        "price": 692500,
+        "psf": 506,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1594,6 +2118,13 @@
     "sold_units_by_type": {
       "5room": 55
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 728000,
+        "psf": 547,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1617,6 +2148,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "5room": 44
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 745000,
+        "psf": 554,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1643,6 +2181,13 @@
       "4room": 11,
       "5room": 44
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 735000,
+        "psf": 544,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1668,6 +2213,18 @@
       "4room": 11,
       "5room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 628000,
+        "psf": 550,
+        "sales": 1
+      },
+      "5room": {
+        "price": 723500,
+        "psf": 533,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1692,6 +2249,13 @@
     "sold_units_by_type": {
       "5room": 71
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 539,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1715,6 +2279,13 @@
     "total_dwelling_units": 71,
     "sold_units_by_type": {
       "5room": 71
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 770000,
+        "psf": 512,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1741,6 +2312,18 @@
       "4room": 12,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 623000,
+        "psf": 557,
+        "sales": 1
+      },
+      "5room": {
+        "price": 725000,
+        "psf": 543,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1764,6 +2347,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "5room": 48
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 710000,
+        "psf": 524,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1790,6 +2380,18 @@
       "4room": 62,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 535,
+        "sales": 5
+      },
+      "5room": {
+        "price": 725000,
+        "psf": 521,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1815,6 +2417,13 @@
       "4room": 24,
       "5room": 36
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 713680,
+        "psf": 506,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1839,6 +2448,13 @@
     "sold_units_by_type": {
       "5room": 80
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 750000,
+        "psf": 562,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1862,6 +2478,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "5room": 48
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 722500,
+        "psf": 533,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1888,6 +2511,18 @@
       "4room": 34,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 619000,
+        "psf": 545,
+        "sales": 2
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 533,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1912,6 +2547,7 @@
     "sold_units_by_type": {
       "5room": 44
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1936,6 +2572,13 @@
     "sold_units_by_type": {
       "4room": 11,
       "5room": 44
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 750000,
+        "psf": 540,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1962,6 +2605,13 @@
       "4room": 33,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 520,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -1985,6 +2635,13 @@
     "total_dwelling_units": 77,
     "sold_units_by_type": {
       "5room": 77
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 717500,
+        "psf": 528,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2010,6 +2667,13 @@
     "sold_units_by_type": {
       "5room": 80
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 710000,
+        "psf": 528,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -2033,6 +2697,13 @@
     "total_dwelling_units": 55,
     "sold_units_by_type": {
       "exec": 55
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 930000,
+        "psf": 592,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2058,6 +2729,13 @@
     "sold_units_by_type": {
       "exec": 66
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 912500,
+        "psf": 577,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -2081,6 +2759,13 @@
     "total_dwelling_units": 66,
     "sold_units_by_type": {
       "exec": 66
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 938000,
+        "psf": 591,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2106,6 +2791,13 @@
     "sold_units_by_type": {
       "exec": 55
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 870500,
+        "psf": 552,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -2129,6 +2821,13 @@
     "total_dwelling_units": 55,
     "sold_units_by_type": {
       "exec": 55
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 918000,
+        "psf": 572,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2154,6 +2853,13 @@
     "sold_units_by_type": {
       "exec": 66
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 835000,
+        "psf": 521,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -2178,6 +2884,7 @@
     "sold_units_by_type": {
       "exec": 55
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -2201,6 +2908,13 @@
     "total_dwelling_units": 68,
     "sold_units_by_type": {
       "exec": 68
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 830000,
+        "psf": 523,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2227,6 +2941,13 @@
       "4room": 33,
       "5room": 66
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 788000,
+        "psf": 542,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -2251,6 +2972,18 @@
     "sold_units_by_type": {
       "4room": 55,
       "5room": 55
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 597944,
+        "psf": 517,
+        "sales": 2
+      },
+      "5room": {
+        "price": 705000,
+        "psf": 504,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2277,6 +3010,7 @@
       "2room": 40,
       "studio_apartment": 145
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2301,6 +3035,18 @@
     "sold_units_by_type": {
       "4room": 55,
       "5room": 33
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 543,
+        "sales": 3
+      },
+      "5room": {
+        "price": 739444,
+        "psf": 545,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2327,6 +3073,18 @@
       "4room": 46,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 548,
+        "sales": 1
+      },
+      "5room": {
+        "price": 733000,
+        "psf": 524,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -2351,6 +3109,13 @@
     "sold_units_by_type": {
       "4room": 77,
       "5room": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 528,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2377,6 +3142,13 @@
       "4room": 77,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 602500,
+        "psf": 526,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2400,6 +3172,13 @@
     "total_dwelling_units": 57,
     "sold_units_by_type": {
       "exec": 57
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 875000,
+        "psf": 549,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2425,6 +3204,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 879444,
+        "psf": 548,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2448,6 +3234,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "exec": 44
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 845000,
+        "psf": 527,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2473,6 +3266,13 @@
     "sold_units_by_type": {
       "exec": 66
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 869000,
+        "psf": 545,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2496,6 +3296,13 @@
     "total_dwelling_units": 66,
     "sold_units_by_type": {
       "exec": 66
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 855000,
+        "psf": 540,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2521,6 +3328,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 835000,
+        "psf": 517,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2545,6 +3359,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 838000,
+        "psf": 526,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2568,6 +3389,13 @@
     "total_dwelling_units": 55,
     "sold_units_by_type": {
       "exec": 55
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 800000,
+        "psf": 499,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2594,6 +3422,13 @@
       "4room": 24,
       "5room": 48
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 725500,
+        "psf": 527,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2618,6 +3453,18 @@
     "sold_units_by_type": {
       "4room": 61,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 517,
+        "sales": 3
+      },
+      "5room": {
+        "price": 758000,
+        "psf": 559,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2644,6 +3491,18 @@
       "4room": 25,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 500,
+        "sales": 1
+      },
+      "5room": {
+        "price": 728000,
+        "psf": 533,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2668,6 +3527,13 @@
     "sold_units_by_type": {
       "4room": 25,
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 735000,
+        "psf": 523,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2694,6 +3560,18 @@
       "4room": 61,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 547,
+        "sales": 3
+      },
+      "5room": {
+        "price": 730000,
+        "psf": 495,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2718,6 +3596,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 612000,
+        "psf": 531,
+        "sales": 1
+      },
+      "5room": {
+        "price": 708000,
+        "psf": 522,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2744,6 +3634,18 @@
       "4room": 36,
       "5room": 62
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 607500,
+        "psf": 530,
+        "sales": 2
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 524,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2768,6 +3670,18 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 62
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 556,
+        "sales": 1
+      },
+      "5room": {
+        "price": 694000,
+        "psf": 508,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2794,6 +3708,13 @@
       "4room": 24,
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 712500,
+        "psf": 523,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2819,6 +3740,13 @@
       "4room": 48,
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 705000,
+        "psf": 495,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2842,6 +3770,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 804000,
+        "psf": 510,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -2867,6 +3802,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 872000,
+        "psf": 555,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2890,6 +3832,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 850000,
+        "psf": 524,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2915,6 +3864,13 @@
     "sold_units_by_type": {
       "exec": 62
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 839000,
+        "psf": 528,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2938,6 +3894,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 901500,
+        "psf": 550,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2963,6 +3926,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 830000,
+        "psf": 528,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -2986,6 +3956,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 842000,
+        "psf": 536,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3011,6 +3988,13 @@
     "sold_units_by_type": {
       "exec": 46
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 888888,
+        "psf": 570,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3034,6 +4018,13 @@
     "total_dwelling_units": 47,
     "sold_units_by_type": {
       "exec": 47
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 900000,
+        "psf": 565,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3059,6 +4050,13 @@
     "sold_units_by_type": {
       "exec": 47
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 870000,
+        "psf": 546,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3082,6 +4080,13 @@
     "total_dwelling_units": 46,
     "sold_units_by_type": {
       "exec": 46
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 888000,
+        "psf": 557,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3107,6 +4112,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 899844,
+        "psf": 561,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3130,6 +4142,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "exec": 44
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000500,
+        "psf": 583,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3155,6 +4174,13 @@
     "sold_units_by_type": {
       "exec": 46
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 855444,
+        "psf": 537,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3178,6 +4204,13 @@
     "total_dwelling_units": 47,
     "sold_units_by_type": {
       "exec": 47
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 920000,
+        "psf": 574,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3203,6 +4236,13 @@
     "sold_units_by_type": {
       "exec": 49
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 831500,
+        "psf": 524,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3226,6 +4266,13 @@
     "total_dwelling_units": 46,
     "sold_units_by_type": {
       "exec": 46
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 875000,
+        "psf": 542,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3253,6 +4300,18 @@
       "5room": 23,
       "exec": 1
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 517,
+        "sales": 2
+      },
+      "5room": {
+        "price": 690000,
+        "psf": 501,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -3278,6 +4337,18 @@
       "4room": 47,
       "5room": 22,
       "exec": 3
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600444,
+        "psf": 521,
+        "sales": 2
+      },
+      "5room": {
+        "price": 728888,
+        "psf": 564,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3305,6 +4376,18 @@
       "5room": 22,
       "exec": 3
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 732000,
+        "psf": 540,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1006000,
+        "psf": 584,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -3330,6 +4413,18 @@
       "4room": 28,
       "5room": 23,
       "exec": 1
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 538,
+        "sales": 1
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 537,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3357,6 +4452,18 @@
       "5room": 27,
       "exec": 3
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 606250,
+        "psf": 524,
+        "sales": 2
+      },
+      "5room": {
+        "price": 635000,
+        "psf": 437,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -3383,6 +4490,18 @@
       "5room": 21,
       "exec": 3
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 482,
+        "sales": 1
+      },
+      "5room": {
+        "price": 742500,
+        "psf": 518,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -3407,6 +4526,7 @@
     "sold_units_by_type": {
       "exec": 37
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -3430,6 +4550,13 @@
     "total_dwelling_units": 37,
     "sold_units_by_type": {
       "exec": 37
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 855000,
+        "psf": 552,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3455,6 +4582,7 @@
     "sold_units_by_type": {
       "exec": 42
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -3478,6 +4606,13 @@
     "total_dwelling_units": 42,
     "sold_units_by_type": {
       "exec": 42
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 837500,
+        "psf": 540,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3503,6 +4638,7 @@
     "sold_units_by_type": {
       "exec": 42
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -3526,6 +4662,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "exec": 44
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 855000,
+        "psf": 548,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3552,6 +4695,13 @@
       "4room": 30,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 521,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -3576,6 +4726,18 @@
     "sold_units_by_type": {
       "4room": 41,
       "5room": 49
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 535,
+        "sales": 1
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 519,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3602,6 +4764,13 @@
       "4room": 36,
       "5room": 24
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 662400,
+        "psf": 492,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tampines-east",
@@ -3626,6 +4795,13 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 592500,
+        "psf": 503,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3654,6 +4830,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 324500,
+        "psf": 457,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "changi-airport",
@@ -3678,6 +4861,18 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 561,
+        "sales": 5
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 509,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3704,6 +4899,18 @@
       "4room": 60,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 718000,
+        "psf": 590,
+        "sales": 1
+      },
+      "5room": {
+        "price": 762000,
+        "psf": 580,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3729,6 +4936,18 @@
       "4room": 60,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610888,
+        "psf": 551,
+        "sales": 1
+      },
+      "5room": {
+        "price": 725000,
+        "psf": 552,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3752,6 +4971,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 975000,
+        "psf": 616,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3778,6 +5004,18 @@
       "4room": 60,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 575,
+        "sales": 3
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 563,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3802,6 +5040,7 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3826,6 +5065,13 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 624444,
+        "psf": 555,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3852,6 +5098,18 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 654400,
+        "psf": 558,
+        "sales": 4
+      },
+      "5room": {
+        "price": 754400,
+        "psf": 574,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3875,6 +5133,13 @@
     "total_dwelling_units": 28,
     "sold_units_by_type": {
       "exec": 28
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 959000,
+        "psf": 610,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3901,6 +5166,18 @@
       "4room": 48,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 655000,
+        "psf": 536,
+        "sales": 2
+      },
+      "5room": {
+        "price": 698000,
+        "psf": 532,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3925,6 +5202,13 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 655000,
+        "psf": 539,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3951,6 +5235,13 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 584,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3976,6 +5267,18 @@
       "4room": 96,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 636000,
+        "psf": 569,
+        "sales": 6
+      },
+      "5room": {
+        "price": 738000,
+        "psf": 562,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -3999,6 +5302,13 @@
     "total_dwelling_units": 78,
     "sold_units_by_type": {
       "exec": 78
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 935000,
+        "psf": 589,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4025,6 +5335,18 @@
       "4room": 60,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 618000,
+        "psf": 552,
+        "sales": 1
+      },
+      "5room": {
+        "price": 769000,
+        "psf": 543,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4049,6 +5371,7 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4074,6 +5397,13 @@
       "4room": 70,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 689000,
+        "psf": 597,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4097,6 +5427,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 975000,
+        "psf": 620,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4123,6 +5460,18 @@
       "4room": 60,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 549,
+        "sales": 3
+      },
+      "5room": {
+        "price": 755000,
+        "psf": 535,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4147,6 +5496,7 @@
     "sold_units_by_type": {
       "exec": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4172,6 +5522,13 @@
       "4room": 80,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 536,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4196,6 +5553,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 597,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4219,6 +5583,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 592000,
+        "psf": 585,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4245,6 +5616,13 @@
       "4room": 80,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 627500,
+        "psf": 561,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4269,6 +5647,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 632500,
+        "psf": 570,
+        "sales": 4
+      },
+      "5room": {
+        "price": 731500,
+        "psf": 553,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4295,6 +5685,13 @@
       "4room": 52,
       "5room": 9
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630888,
+        "psf": 555,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4319,6 +5716,13 @@
     "sold_units_by_type": {
       "4room": 27,
       "5room": 3
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 537,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4345,6 +5749,13 @@
       "4room": 64,
       "5room": 35
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 540,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4368,6 +5779,13 @@
     "total_dwelling_units": 8,
     "sold_units_by_type": {
       "exec": 8
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1055000,
+        "psf": 632,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4393,6 +5811,13 @@
     "sold_units_by_type": {
       "exec": 40
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1030000,
+        "psf": 625,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4416,6 +5841,13 @@
     "total_dwelling_units": 8,
     "sold_units_by_type": {
       "exec": 8
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000000,
+        "psf": 636,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4441,6 +5873,13 @@
     "sold_units_by_type": {
       "4room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 638888,
+        "psf": 566,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4464,6 +5903,13 @@
     "total_dwelling_units": 74,
     "sold_units_by_type": {
       "4room": 74
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 665000,
+        "psf": 565,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4489,6 +5935,13 @@
     "sold_units_by_type": {
       "4room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 690944,
+        "psf": 563,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4512,6 +5965,13 @@
     "total_dwelling_units": 77,
     "sold_units_by_type": {
       "4room": 77
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 566,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4537,6 +5997,13 @@
     "sold_units_by_type": {
       "exec": 40
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 970000,
+        "psf": 617,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4561,6 +6028,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4584,6 +6052,13 @@
     "total_dwelling_units": 66,
     "sold_units_by_type": {
       "exec": 66
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 905000,
+        "psf": 580,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4609,6 +6084,7 @@
     "sold_units_by_type": {
       "exec": 66
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4634,6 +6110,18 @@
       "4room": 64,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 549,
+        "sales": 1
+      },
+      "5room": {
+        "price": 630000,
+        "psf": 480,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4658,6 +6146,13 @@
     "sold_units_by_type": {
       "exec": 66
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 909000,
+        "psf": 583,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4681,6 +6176,13 @@
     "total_dwelling_units": 66,
     "sold_units_by_type": {
       "exec": 66
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 900000,
+        "psf": 581,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4707,6 +6209,18 @@
       "4room": 57,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 601500,
+        "psf": 535,
+        "sales": 2
+      },
+      "5room": {
+        "price": 730000,
+        "psf": 556,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4730,6 +6244,13 @@
     "total_dwelling_units": 36,
     "sold_units_by_type": {
       "exec": 36
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 860000,
+        "psf": 555,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4755,6 +6276,13 @@
     "sold_units_by_type": {
       "exec": 52
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 891500,
+        "psf": 547,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4779,6 +6307,7 @@
     "sold_units_by_type": {
       "exec": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4802,6 +6331,13 @@
     "total_dwelling_units": 62,
     "sold_units_by_type": {
       "exec": 62
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 925888,
+        "psf": 591,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4828,6 +6364,13 @@
       "4room": 66,
       "5room": 11
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 629000,
+        "psf": 557,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4852,6 +6395,13 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 11
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 540,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4878,6 +6428,13 @@
       "4room": 68,
       "5room": 11
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 629000,
+        "psf": 557,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4903,6 +6460,13 @@
       "4room": 56,
       "5room": 11
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 607444,
+        "psf": 543,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4926,6 +6490,13 @@
     "total_dwelling_units": 12,
     "sold_units_by_type": {
       "exec": 12
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 946000,
+        "psf": 598,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4952,6 +6523,18 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 577,
+        "sales": 5
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 548,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -4976,6 +6559,13 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 621944,
+        "psf": 561,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5002,6 +6592,18 @@
       "4room": 83,
       "5room": 9
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 644000,
+        "psf": 575,
+        "sales": 2
+      },
+      "5room": {
+        "price": 708000,
+        "psf": 539,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5026,6 +6628,13 @@
     "sold_units_by_type": {
       "4room": 100
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 562,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5049,6 +6658,13 @@
     "total_dwelling_units": 81,
     "sold_units_by_type": {
       "4room": 81
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 535,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5076,6 +6692,7 @@
       "1room": 176,
       "2room": 44
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5099,6 +6716,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 632994,
+        "psf": 560,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5124,6 +6748,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 557,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5147,6 +6778,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 628444,
+        "psf": 548,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5172,6 +6810,13 @@
     "sold_units_by_type": {
       "4room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 625944,
+        "psf": 519,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5195,6 +6840,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 544,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5221,6 +6873,18 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 601500,
+        "psf": 543,
+        "sales": 4
+      },
+      "5room": {
+        "price": 677500,
+        "psf": 516,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5245,6 +6909,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 612500,
+        "psf": 552,
+        "sales": 2
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 533,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5271,6 +6947,18 @@
       "4room": 66,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 596500,
+        "psf": 528,
+        "sales": 6
+      },
+      "5room": {
+        "price": 692500,
+        "psf": 519,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5295,6 +6983,13 @@
     "sold_units_by_type": {
       "4room": 4,
       "5room": 12
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 524,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5321,6 +7016,18 @@
       "4room": 70,
       "5room": 44
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 545,
+        "sales": 1
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 537,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5345,6 +7052,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 536,
+        "sales": 4
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 550,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5371,6 +7090,18 @@
       "3room": 74,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 500,
+        "sales": 5
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 521,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "changi-airport",
@@ -5394,6 +7125,13 @@
     "total_dwelling_units": 65,
     "sold_units_by_type": {
       "exec": 65
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 948000,
+        "psf": 599,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5419,6 +7157,13 @@
     "sold_units_by_type": {
       "exec": 52
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 980000,
+        "psf": 624,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5442,6 +7187,13 @@
     "total_dwelling_units": 65,
     "sold_units_by_type": {
       "exec": 65
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 940000,
+        "psf": 600,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5467,6 +7219,13 @@
     "sold_units_by_type": {
       "exec": 62
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000000,
+        "psf": 632,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5490,6 +7249,13 @@
     "total_dwelling_units": 82,
     "sold_units_by_type": {
       "exec": 82
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 908000,
+        "psf": 582,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5515,6 +7281,13 @@
     "sold_units_by_type": {
       "exec": 65
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 927500,
+        "psf": 591,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5538,6 +7311,13 @@
     "total_dwelling_units": 51,
     "sold_units_by_type": {
       "exec": 51
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 922500,
+        "psf": 591,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5563,6 +7343,7 @@
     "sold_units_by_type": {
       "exec": 47
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5586,6 +7367,13 @@
     "total_dwelling_units": 47,
     "sold_units_by_type": {
       "exec": 47
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 950000,
+        "psf": 609,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5611,6 +7399,13 @@
     "sold_units_by_type": {
       "exec": 51
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 990888,
+        "psf": 622,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5634,6 +7429,13 @@
     "total_dwelling_units": 61,
     "sold_units_by_type": {
       "exec": 61
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 975000,
+        "psf": 620,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5660,6 +7462,13 @@
       "4room": 27,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 578,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5684,6 +7493,13 @@
     "sold_units_by_type": {
       "4room": 13,
       "5room": 38
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 830000,
+        "psf": 607,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5710,6 +7526,18 @@
       "4room": 35,
       "5room": 34
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 679500,
+        "psf": 596,
+        "sales": 2
+      },
+      "5room": {
+        "price": 787500,
+        "psf": 569,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5734,6 +7562,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 34
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 578,
+        "sales": 3
+      },
+      "5room": {
+        "price": 775000,
+        "psf": 581,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5760,6 +7600,13 @@
       "4room": 26,
       "5room": 38
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 814444,
+        "psf": 596,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5784,6 +7631,18 @@
     "sold_units_by_type": {
       "4room": 65,
       "5room": 38
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 657500,
+        "psf": 582,
+        "sales": 2
+      },
+      "5room": {
+        "price": 795000,
+        "psf": 573,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5810,6 +7669,18 @@
       "4room": 53,
       "5room": 46
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 668000,
+        "psf": 580,
+        "sales": 3
+      },
+      "5room": {
+        "price": 822000,
+        "psf": 601,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5834,6 +7705,13 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 35
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 836900,
+        "psf": 591,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5860,6 +7738,18 @@
       "4room": 39,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 680000,
+        "psf": 596,
+        "sales": 3
+      },
+      "5room": {
+        "price": 831500,
+        "psf": 608,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5884,6 +7774,13 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 38
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 659000,
+        "psf": 586,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5910,6 +7807,18 @@
       "4room": 39,
       "5room": 38
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 688000,
+        "psf": 597,
+        "sales": 2
+      },
+      "5room": {
+        "price": 760000,
+        "psf": 560,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5934,6 +7843,18 @@
     "sold_units_by_type": {
       "4room": 46,
       "5room": 23
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 790888,
+        "psf": 790,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1018000,
+        "psf": 837,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5960,6 +7881,18 @@
       "4room": 45,
       "5room": 23
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 776000,
+        "psf": 775,
+        "sales": 4
+      },
+      "5room": {
+        "price": 916500,
+        "psf": 754,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -5984,6 +7917,18 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 778000,
+        "psf": 777,
+        "sales": 4
+      },
+      "5room": {
+        "price": 930000,
+        "psf": 765,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6010,6 +7955,18 @@
       "4room": 57,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 717500,
+        "psf": 717,
+        "sales": 4
+      },
+      "5room": {
+        "price": 965000,
+        "psf": 793,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6034,6 +7991,18 @@
     "sold_units_by_type": {
       "4room": 44,
       "5room": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 750000,
+        "psf": 749,
+        "sales": 1
+      },
+      "5room": {
+        "price": 938000,
+        "psf": 771,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6060,6 +8029,18 @@
       "4room": 57,
       "5room": 35
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 769,
+        "sales": 6
+      },
+      "5room": {
+        "price": 918888,
+        "psf": 755,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6083,6 +8064,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "4room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 705000,
+        "psf": 704,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -6108,6 +8096,13 @@
     "sold_units_by_type": {
       "4room": 57
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 752000,
+        "psf": 751,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6131,6 +8126,13 @@
     "total_dwelling_units": 53,
     "sold_units_by_type": {
       "4room": 53
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 760000,
+        "psf": 759,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6157,6 +8159,18 @@
       "4room": 57,
       "5room": 35
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 760000,
+        "psf": 759,
+        "sales": 8
+      },
+      "5room": {
+        "price": 810000,
+        "psf": 666,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6180,6 +8194,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "4room": 64
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 756888,
+        "psf": 756,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6206,6 +8227,18 @@
       "2room": 59,
       "3room": 57
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 405000,
+        "psf": 801,
+        "sales": 5
+      },
+      "3room": {
+        "price": 594000,
+        "psf": 812,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6230,6 +8263,18 @@
     "sold_units_by_type": {
       "2room": 57,
       "3room": 55
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 426500,
+        "psf": 843,
+        "sales": 2
+      },
+      "3room": {
+        "price": 605000,
+        "psf": 827,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6256,6 +8301,18 @@
       "2room": 57,
       "3room": 55
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 418000,
+        "psf": 826,
+        "sales": 5
+      },
+      "3room": {
+        "price": 592500,
+        "psf": 809,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6280,6 +8337,18 @@
     "sold_units_by_type": {
       "2room": 84,
       "3room": 57
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 420000,
+        "psf": 830,
+        "sales": 5
+      },
+      "3room": {
+        "price": 605000,
+        "psf": 827,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6306,6 +8375,18 @@
       "4room": 46,
       "5room": 23
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 780000,
+        "psf": 779,
+        "sales": 1
+      },
+      "5room": {
+        "price": 970000,
+        "psf": 797,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6330,6 +8411,13 @@
     "sold_units_by_type": {
       "4room": 46,
       "5room": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 699,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6357,6 +8445,18 @@
       "4room": 76,
       "5room": 26
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 620000,
+        "psf": 886,
+        "sales": 3
+      },
+      "4room": {
+        "price": 820000,
+        "psf": 886,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6382,6 +8482,23 @@
       "3room": 27,
       "4room": 38,
       "5room": 14
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 652500,
+        "psf": 933,
+        "sales": 2
+      },
+      "4room": {
+        "price": 834444,
+        "psf": 901,
+        "sales": 4
+      },
+      "5room": {
+        "price": 974944,
+        "psf": 863,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6409,6 +8526,18 @@
       "4room": 85,
       "5room": 25
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 833800,
+        "psf": 901,
+        "sales": 11
+      },
+      "5room": {
+        "price": 945000,
+        "psf": 836,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6435,6 +8564,23 @@
       "4room": 38,
       "5room": 42
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 644000,
+        "psf": 920,
+        "sales": 2
+      },
+      "4room": {
+        "price": 828000,
+        "psf": 894,
+        "sales": 3
+      },
+      "5room": {
+        "price": 959138,
+        "psf": 849,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6458,6 +8604,13 @@
     "total_dwelling_units": 63,
     "sold_units_by_type": {
       "exec": 63
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1013000,
+        "psf": 640,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6483,6 +8636,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1022500,
+        "psf": 638,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6506,6 +8666,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 931500,
+        "psf": 601,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6531,6 +8698,13 @@
     "sold_units_by_type": {
       "exec": 73
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1245000,
+        "psf": 751,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6554,6 +8728,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 935000,
+        "psf": 585,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6579,6 +8760,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 985000,
+        "psf": 610,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6602,6 +8790,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "exec": 64
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 967500,
+        "psf": 612,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6627,6 +8822,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 986500,
+        "psf": 641,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6651,6 +8853,7 @@
     "sold_units_by_type": {
       "exec": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6675,6 +8878,7 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6698,6 +8902,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 955000,
+        "psf": 616,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6723,6 +8934,7 @@
     "sold_units_by_type": {
       "exec": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6746,6 +8958,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 950000,
+        "psf": 613,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6771,6 +8990,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 930000,
+        "psf": 602,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6795,6 +9021,7 @@
     "sold_units_by_type": {
       "exec": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6818,6 +9045,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 945000,
+        "psf": 610,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6843,6 +9077,13 @@
     "sold_units_by_type": {
       "exec": 78
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 979000,
+        "psf": 619,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6867,6 +9108,7 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6891,6 +9133,13 @@
     "sold_units_by_type": {
       "exec": 30
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 986000,
+        "psf": 613,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6914,6 +9163,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 950000,
+        "psf": 613,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6940,6 +9196,18 @@
       "4room": 25,
       "5room": 62
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 645000,
+        "psf": 576,
+        "sales": 2
+      },
+      "5room": {
+        "price": 739944,
+        "psf": 559,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6964,6 +9232,13 @@
     "sold_units_by_type": {
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 730000,
+        "psf": 558,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -6987,6 +9262,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 727900,
+        "psf": 550,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7013,6 +9295,18 @@
       "4room": 12,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 690000,
+        "psf": 616,
+        "sales": 1
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 551,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7036,6 +9330,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 749750,
+        "psf": 566,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7062,6 +9363,13 @@
       "4room": 12,
       "5room": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 755000,
+        "psf": 580,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7085,6 +9393,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 768000,
+        "psf": 580,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -7111,6 +9426,18 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605444,
+        "psf": 541,
+        "sales": 2
+      },
+      "5room": {
+        "price": 760888,
+        "psf": 575,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7135,6 +9462,13 @@
     "sold_units_by_type": {
       "4room": 65,
       "5room": 14
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 561000,
+        "psf": 501,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7161,6 +9495,18 @@
       "4room": 60,
       "5room": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 572000,
+        "psf": 498,
+        "sales": 3
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 522,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7185,6 +9531,13 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 60
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 529,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7211,6 +9564,7 @@
       "4room": 24,
       "5room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7234,6 +9588,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 785000,
+        "psf": 598,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7260,6 +9621,18 @@
       "4room": 12,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 590,
+        "sales": 2
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 537,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7285,6 +9658,18 @@
       "4room": 12,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 710000,
+        "psf": 634,
+        "sales": 1
+      },
+      "5room": {
+        "price": 784000,
+        "psf": 595,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7308,6 +9693,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 802500,
+        "psf": 611,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7334,6 +9726,18 @@
       "4room": 48,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 658000,
+        "psf": 588,
+        "sales": 1
+      },
+      "5room": {
+        "price": 808500,
+        "psf": 613,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7358,6 +9762,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 710000,
+        "psf": 634,
+        "sales": 3
+      },
+      "5room": {
+        "price": 809000,
+        "psf": 611,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7384,6 +9800,18 @@
       "4room": 55,
       "5room": 21
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 712500,
+        "psf": 613,
+        "sales": 2
+      },
+      "5room": {
+        "price": 818000,
+        "psf": 603,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7409,6 +9837,13 @@
       "4room": 63,
       "5room": 25
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 695000,
+        "psf": 592,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7432,6 +9867,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "4room": 64
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 725000,
+        "psf": 604,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7457,6 +9899,13 @@
     "sold_units_by_type": {
       "4room": 64
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 747000,
+        "psf": 631,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7480,6 +9929,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "4room": 64
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 728888,
+        "psf": 599,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7506,6 +9962,13 @@
       "4room": 44,
       "5room": 55
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 803000,
+        "psf": 583,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7530,6 +9993,13 @@
     "sold_units_by_type": {
       "4room": 3,
       "5room": 43
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 802500,
+        "psf": 592,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7556,6 +10026,13 @@
       "4room": 3,
       "5room": 56
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 878000,
+        "psf": 658,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7579,6 +10056,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "exec": 44
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1121500,
+        "psf": 715,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7604,6 +10088,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 975000,
+        "psf": 622,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7627,6 +10118,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 976000,
+        "psf": 625,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7652,6 +10150,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1115000,
+        "psf": 698,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7675,6 +10180,13 @@
     "total_dwelling_units": 50,
     "sold_units_by_type": {
       "exec": 50
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 972500,
+        "psf": 610,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7700,6 +10212,13 @@
     "sold_units_by_type": {
       "exec": 48
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 978944,
+        "psf": 615,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7723,6 +10242,13 @@
     "total_dwelling_units": 41,
     "sold_units_by_type": {
       "exec": 41
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 996888,
+        "psf": 630,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7748,6 +10274,13 @@
     "sold_units_by_type": {
       "exec": 45
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1070000,
+        "psf": 677,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7771,6 +10304,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 959444,
+        "psf": 607,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7797,6 +10337,7 @@
       "4room": 32,
       "5room": 61
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7822,6 +10363,7 @@
       "4room": 62,
       "5room": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7848,6 +10390,7 @@
       "4room": 64,
       "5room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7874,6 +10417,7 @@
       "4room": 66,
       "5room": 45
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7899,6 +10443,7 @@
       "4room": 62,
       "5room": 28
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7927,6 +10472,7 @@
     "rental_units_by_type": {
       "2room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7952,6 +10498,7 @@
       "4room": 60,
       "5room": 67
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -7978,6 +10525,7 @@
       "1room": 58,
       "2room": 86
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8006,6 +10554,7 @@
     "rental_units_by_type": {
       "2room": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8032,6 +10581,7 @@
       "3room": 40,
       "4room": 27
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8055,6 +10605,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "exec": 56
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 975000,
+        "psf": 596,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8080,6 +10637,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 965000,
+        "psf": 602,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8103,6 +10667,13 @@
     "total_dwelling_units": 54,
     "sold_units_by_type": {
       "exec": 54
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 995000,
+        "psf": 614,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8128,6 +10699,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 975000,
+        "psf": 604,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8151,6 +10729,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 970000,
+        "psf": 585,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8176,6 +10761,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 910000,
+        "psf": 564,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8199,6 +10791,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "exec": 56
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 936500,
+        "psf": 580,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8224,6 +10823,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 980000,
+        "psf": 605,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8247,6 +10853,13 @@
     "total_dwelling_units": 48,
     "sold_units_by_type": {
       "exec": 48
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1035000,
+        "psf": 632,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8273,6 +10886,18 @@
       "4room": 26,
       "5room": 63
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 652944,
+        "psf": 546,
+        "sales": 2
+      },
+      "5room": {
+        "price": 802000,
+        "psf": 556,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8297,6 +10922,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 48
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 785944,
+        "psf": 558,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8323,6 +10955,18 @@
       "4room": 24,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 524,
+        "sales": 1
+      },
+      "5room": {
+        "price": 780000,
+        "psf": 560,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8347,6 +10991,18 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 638000,
+        "psf": 536,
+        "sales": 3
+      },
+      "5room": {
+        "price": 776944,
+        "psf": 564,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8373,6 +11029,18 @@
       "4room": 24,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 490,
+        "sales": 1
+      },
+      "5room": {
+        "price": 800000,
+        "psf": 555,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8397,6 +11065,13 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 58
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 767500,
+        "psf": 551,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8423,6 +11098,18 @@
       "4room": 100,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 638000,
+        "psf": 570,
+        "sales": 3
+      },
+      "5room": {
+        "price": 708000,
+        "psf": 544,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8448,6 +11135,13 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 629000,
+        "psf": 562,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8471,6 +11165,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 680000,
+        "psf": 523,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8497,6 +11198,13 @@
       "4room": 12,
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 719444,
+        "psf": 550,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8520,6 +11228,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 548,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -8546,6 +11261,13 @@
       "4room": 100,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630444,
+        "psf": 563,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8570,6 +11292,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 628000,
+        "psf": 561,
+        "sales": 3
+      },
+      "5room": {
+        "price": 756000,
+        "psf": 576,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8596,6 +11330,18 @@
       "4room": 104,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 545,
+        "sales": 3
+      },
+      "5room": {
+        "price": 752500,
+        "psf": 578,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8620,6 +11366,18 @@
     "sold_units_by_type": {
       "4room": 100,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 648000,
+        "psf": 579,
+        "sales": 3
+      },
+      "5room": {
+        "price": 745000,
+        "psf": 567,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8646,6 +11404,18 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 554,
+        "sales": 3
+      },
+      "5room": {
+        "price": 702000,
+        "psf": 530,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8669,6 +11439,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 705000,
+        "psf": 532,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -8695,6 +11472,18 @@
       "4room": 12,
       "5room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 591500,
+        "psf": 528,
+        "sales": 2
+      },
+      "5room": {
+        "price": 734000,
+        "psf": 561,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8718,6 +11507,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 761500,
+        "psf": 585,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8744,6 +11540,18 @@
       "4room": 100,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 567,
+        "sales": 9
+      },
+      "5room": {
+        "price": 732500,
+        "psf": 558,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8768,6 +11576,13 @@
     "sold_units_by_type": {
       "4room": 104,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 638000,
+        "psf": 565,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -8794,6 +11609,13 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 603000,
+        "psf": 539,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8817,6 +11639,13 @@
     "total_dwelling_units": 47,
     "sold_units_by_type": {
       "exec": 47
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 860000,
+        "psf": 536,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8842,6 +11671,13 @@
     "sold_units_by_type": {
       "exec": 49
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 940000,
+        "psf": 588,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8865,6 +11701,13 @@
     "total_dwelling_units": 46,
     "sold_units_by_type": {
       "exec": 46
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 870000,
+        "psf": 554,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8890,6 +11733,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 938500,
+        "psf": 585,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8913,6 +11763,13 @@
     "total_dwelling_units": 46,
     "sold_units_by_type": {
       "exec": 46
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 930000,
+        "psf": 578,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8938,6 +11795,13 @@
     "sold_units_by_type": {
       "exec": 47
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 890000,
+        "psf": 551,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -8961,6 +11825,13 @@
     "total_dwelling_units": 47,
     "sold_units_by_type": {
       "exec": 47
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 872000,
+        "psf": 544,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8986,6 +11857,13 @@
     "sold_units_by_type": {
       "exec": 46
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 880000,
+        "psf": 562,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9009,6 +11887,13 @@
     "total_dwelling_units": 44,
     "sold_units_by_type": {
       "exec": 44
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 895000,
+        "psf": 564,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9034,6 +11919,13 @@
     "sold_units_by_type": {
       "exec": 46
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 896000,
+        "psf": 582,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9057,6 +11949,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "4room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 655000,
+        "psf": 543,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9082,6 +11981,13 @@
     "sold_units_by_type": {
       "4room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 653888,
+        "psf": 542,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9105,6 +12011,13 @@
     "total_dwelling_units": 40,
     "sold_units_by_type": {
       "4room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650888,
+        "psf": 540,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9130,6 +12043,13 @@
     "sold_units_by_type": {
       "4room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 638444,
+        "psf": 530,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9154,6 +12074,7 @@
     "sold_units_by_type": {
       "4room": 39
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9177,6 +12098,13 @@
     "total_dwelling_units": 37,
     "sold_units_by_type": {
       "4room": 37
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 539,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9203,6 +12131,13 @@
       "4room": 7,
       "5room": 44
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 696500,
+        "psf": 518,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9227,6 +12162,13 @@
     "sold_units_by_type": {
       "4room": 7,
       "5room": 44
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 736444,
+        "psf": 554,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9253,6 +12195,13 @@
       "4room": 10,
       "5room": 62
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 740000,
+        "psf": 541,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9278,6 +12227,7 @@
       "4room": 7,
       "5room": 59
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9301,6 +12251,13 @@
     "total_dwelling_units": 55,
     "sold_units_by_type": {
       "exec": 55
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 924000,
+        "psf": 584,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9326,6 +12283,13 @@
     "sold_units_by_type": {
       "exec": 50
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 945000,
+        "psf": 603,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9349,6 +12313,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "exec": 52
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 860000,
+        "psf": 547,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9374,6 +12345,13 @@
     "sold_units_by_type": {
       "exec": 53
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 950000,
+        "psf": 605,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9397,6 +12375,13 @@
     "total_dwelling_units": 53,
     "sold_units_by_type": {
       "exec": 53
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000000,
+        "psf": 616,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9422,6 +12407,7 @@
     "sold_units_by_type": {
       "exec": 52
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9445,6 +12431,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "exec": 52
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 919000,
+        "psf": 581,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -9470,6 +12463,13 @@
     "sold_units_by_type": {
       "exec": 52
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 880000,
+        "psf": 560,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9493,6 +12493,13 @@
     "total_dwelling_units": 40,
     "sold_units_by_type": {
       "4room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 658000,
+        "psf": 551,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9519,6 +12526,13 @@
       "4room": 7,
       "5room": 44
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 694000,
+        "psf": 514,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9543,6 +12557,13 @@
     "sold_units_by_type": {
       "4room": 7,
       "5room": 44
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 708000,
+        "psf": 522,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9569,6 +12590,13 @@
       "4room": 7,
       "5room": 44
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 690000,
+        "psf": 509,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9592,6 +12620,13 @@
     "total_dwelling_units": 39,
     "sold_units_by_type": {
       "4room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 515,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9617,6 +12652,7 @@
     "sold_units_by_type": {
       "4room": 58
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9641,6 +12677,13 @@
     "sold_units_by_type": {
       "4room": 7,
       "5room": 47
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 524,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9667,6 +12710,18 @@
       "4room": 10,
       "5room": 62
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 572,
+        "sales": 1
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 516,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9691,6 +12746,13 @@
     "sold_units_by_type": {
       "4room": 37,
       "5room": 56
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 628000,
+        "psf": 561,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9717,6 +12779,13 @@
       "4room": 35,
       "5room": 55
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 724000,
+        "psf": 538,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9741,6 +12810,18 @@
     "sold_units_by_type": {
       "4room": 35,
       "5room": 55
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 541,
+        "sales": 1
+      },
+      "5room": {
+        "price": 719000,
+        "psf": 528,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9767,6 +12848,18 @@
       "4room": 35,
       "5room": 55
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 559,
+        "sales": 1
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 529,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9791,6 +12884,13 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 56
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 743000,
+        "psf": 544,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9817,6 +12917,13 @@
       "4room": 37,
       "5room": 56
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 729000,
+        "psf": 538,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9841,6 +12948,18 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 57
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 568,
+        "sales": 1
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 563,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9867,6 +12986,18 @@
       "4room": 27,
       "5room": 57
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 623000,
+        "psf": 562,
+        "sales": 1
+      },
+      "5room": {
+        "price": 762500,
+        "psf": 565,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9891,6 +13022,18 @@
     "sold_units_by_type": {
       "4room": 15,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 615888,
+        "psf": 556,
+        "sales": 1
+      },
+      "5room": {
+        "price": 715000,
+        "psf": 523,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9917,6 +13060,18 @@
       "4room": 15,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 532,
+        "sales": 1
+      },
+      "5room": {
+        "price": 729000,
+        "psf": 538,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9941,6 +13096,18 @@
     "sold_units_by_type": {
       "4room": 33,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650444,
+        "psf": 567,
+        "sales": 4
+      },
+      "5room": {
+        "price": 757500,
+        "psf": 556,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9967,6 +13134,18 @@
       "4room": 54,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 628000,
+        "psf": 556,
+        "sales": 5
+      },
+      "5room": {
+        "price": 716888,
+        "psf": 550,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -9991,6 +13170,18 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 37
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600750,
+        "psf": 532,
+        "sales": 2
+      },
+      "5room": {
+        "price": 728888,
+        "psf": 537,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -10017,6 +13208,18 @@
       "4room": 54,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 563,
+        "sales": 7
+      },
+      "5room": {
+        "price": 745000,
+        "psf": 551,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10041,6 +13244,13 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 37
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 531,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10067,6 +13277,18 @@
       "4room": 52,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 575,
+        "sales": 1
+      },
+      "5room": {
+        "price": 666000,
+        "psf": 511,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10091,6 +13313,13 @@
     "sold_units_by_type": {
       "4room": 33,
       "5room": 30
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 529,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10117,6 +13346,18 @@
       "4room": 39,
       "5room": 37
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 552,
+        "sales": 2
+      },
+      "5room": {
+        "price": 723888,
+        "psf": 525,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10141,6 +13382,18 @@
     "sold_units_by_type": {
       "4room": 37,
       "5room": 37
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 646500,
+        "psf": 572,
+        "sales": 2
+      },
+      "5room": {
+        "price": 726000,
+        "psf": 531,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -10167,6 +13420,18 @@
       "4room": 39,
       "5room": 37
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 632000,
+        "psf": 559,
+        "sales": 1
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 523,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10191,6 +13456,18 @@
     "sold_units_by_type": {
       "4room": 37,
       "5room": 37
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 570,
+        "sales": 3
+      },
+      "5room": {
+        "price": 790000,
+        "psf": 578,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10217,6 +13494,18 @@
       "4room": 39,
       "5room": 37
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 551,
+        "sales": 2
+      },
+      "5room": {
+        "price": 717500,
+        "psf": 523,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10241,6 +13530,13 @@
     "sold_units_by_type": {
       "4room": 37,
       "5room": 37
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 545,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10267,6 +13563,18 @@
       "4room": 37,
       "5room": 37
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 631000,
+        "psf": 558,
+        "sales": 2
+      },
+      "5room": {
+        "price": 725000,
+        "psf": 530,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10291,6 +13599,18 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 37
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 529,
+        "sales": 2
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 494,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10317,6 +13637,18 @@
       "4room": 39,
       "5room": 37
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 608888,
+        "psf": 544,
+        "sales": 1
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 535,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10341,6 +13673,13 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 557,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -10367,6 +13706,13 @@
       "4room": 36,
       "5room": 36
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 705000,
+        "psf": 520,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10392,6 +13738,7 @@
       "4room": 36,
       "5room": 36
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10416,6 +13763,18 @@
     "sold_units_by_type": {
       "4room": 33,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 641500,
+        "psf": 557,
+        "sales": 2
+      },
+      "5room": {
+        "price": 730000,
+        "psf": 543,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10442,6 +13801,18 @@
       "4room": 39,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 637500,
+        "psf": 567,
+        "sales": 4
+      },
+      "5room": {
+        "price": 716194,
+        "psf": 528,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10466,6 +13837,18 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 531,
+        "sales": 2
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 528,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10492,6 +13875,18 @@
       "4room": 41,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 536,
+        "sales": 1
+      },
+      "5room": {
+        "price": 750000,
+        "psf": 544,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10516,6 +13911,18 @@
     "sold_units_by_type": {
       "4room": 41,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 575,
+        "sales": 1
+      },
+      "5room": {
+        "price": 741000,
+        "psf": 544,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -10542,6 +13949,18 @@
       "4room": 39,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 641944,
+        "psf": 557,
+        "sales": 2
+      },
+      "5room": {
+        "price": 737500,
+        "psf": 535,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10566,6 +13985,13 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 646000,
+        "psf": 574,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10592,6 +14018,18 @@
       "4room": 39,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600444,
+        "psf": 526,
+        "sales": 2
+      },
+      "5room": {
+        "price": 730000,
+        "psf": 543,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10616,6 +14054,18 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 550,
+        "sales": 4
+      },
+      "5room": {
+        "price": 795000,
+        "psf": 583,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10642,6 +14092,18 @@
       "4room": 41,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 596944,
+        "psf": 533,
+        "sales": 2
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 535,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10666,6 +14128,18 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 556,
+        "sales": 1
+      },
+      "5room": {
+        "price": 760000,
+        "psf": 565,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10692,6 +14166,18 @@
       "4room": 39,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 617944,
+        "psf": 544,
+        "sales": 4
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 541,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10717,6 +14203,18 @@
       "4room": 39,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630888,
+        "psf": 553,
+        "sales": 1
+      },
+      "5room": {
+        "price": 742500,
+        "psf": 539,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10740,6 +14238,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 860000,
+        "psf": 559,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10765,6 +14270,7 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10788,6 +14294,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 979444,
+        "psf": 634,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10813,6 +14326,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 960000,
+        "psf": 624,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "pasir-ris",
@@ -10836,6 +14356,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 945444,
+        "psf": 614,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {

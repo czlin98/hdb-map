@@ -5,14 +5,15 @@ individually rendered marker (no clustering). Hover (desktop) to see a block's a
 open its details, search by address to fly to a specific block, color the blocks by year completed,
 number of floors, or distance to the nearest MRT, and filter them by town, year completed, floors,
 and flat type. Each block's details name its nearest MRT or LRT station and exit, and the map shows
-the stations, their exits, and a line from the selected block to its nearest exit.
+the stations, their exits, and a line from the selected block to its nearest exit. They also show
+the median resale price of each flat type over the last 24 months.
 
 **Live:** [hdb-map.vercel.app](https://hdb-map.vercel.app)
 
-> **Status:** v1 is live, plus marker coloring, filtering, and the nearest MRT station. Block data
-> refreshes automatically on the 1st of each month. The [design spec](docs/specs/hdb-map-design.md)
-> describes the app as shipped, and lists the planned next iterations (more coloring modes, a
-> flat-type filter, resale prices, and more).
+> **Status:** v1 is live, plus marker coloring, filtering, the nearest MRT station, and resale
+> prices. Block data refreshes automatically on the 1st of each month. The
+> [design spec](docs/specs/hdb-map-design.md) describes the app as shipped, and lists the planned
+> next iterations (coloring and filtering by resale price, and more).
 
 ## How it works
 
@@ -22,8 +23,9 @@ other.
 
 - **Python data pipeline**: fetches HDB Property Information from
   [data.gov.sg](https://data.gov.sg), geocodes each block via the OneMap Search API, finds each
-  block's nearest MRT or LRT station from LTA's station exits, and writes generated JSON into the
-  repo. Runs monthly in GitHub Actions; never at request time.
+  block's nearest MRT or LRT station from LTA's station exits, works out median resale prices from
+  HDB's resale transactions, and writes generated JSON into the repo. Runs monthly in GitHub
+  Actions; never at request time.
 - **React static SPA** (Vite + TypeScript): at runtime fetches only its own static data files from
   the CDN. No backend, no serverless functions, no third-party API calls from the browser.
 
@@ -49,7 +51,7 @@ hdb-map/
 ├─ app/                 # React + Vite + TS static SPA (Vercel project root)
 │  ├─ src/              # components, lib, store, types
 │  └─ public/data/      # generated data contract, committed by the pipeline
-├─ pipeline/            # Python data pipeline (fetch → geocode → transform → export)
+├─ pipeline/            # Python data pipeline (fetch → stations → resale → geocode → transform → export)
 ├─ .github/workflows/   # pipeline.yml (monthly cron) + ci.yml (lint/typecheck/test)
 └─ docs/
    ├─ specs/            # design spec
@@ -92,7 +94,7 @@ repository secrets. See [`CLAUDE.md`](CLAUDE.md) for the full command list.
 ## Data & attribution
 
 - **Basemap:** © OpenStreetMap contributors, via OpenFreeMap.
-- **Block data:** HDB / data.gov.sg, under the Singapore Open Data Licence.
+- **Block data and resale prices:** HDB / data.gov.sg, under the Singapore Open Data Licence.
 - **Geocoding and station line codes:** OneMap / SLA.
 - **MRT and LRT station exits:** LTA / data.gov.sg, under the Singapore Open Data Licence.
 

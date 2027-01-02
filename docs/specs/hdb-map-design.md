@@ -3,12 +3,13 @@
 **Date:** 2026-08-25 (revised 2026-10-01 to match the shipped v1; marker
 coloring added 2026-10-11; filtering added 2026-10-15; flat-type filter added
 2026-10-16; nearest MRT/LRT station added 2026-10-20; nearby stations in the
-panel added 2026-10-22)
+panel added 2026-10-22; resale prices added 2027-01-03)
 **Status:** Implemented. This spec describes the app as shipped. The plans in
 `docs/plans/` are the original execution record; the two v1 plans list their
 later deviations under "Post-implementation deltas".
 **Scope:** v1 (core map + block details + search), plus marker coloring (§5.10),
-filtering (§5.11), and the nearest MRT/LRT station (§5.12)
+filtering (§5.11), the nearest MRT/LRT station (§5.12), and resale prices
+(§5.13)
 
 ## 1. Overview
 
@@ -74,11 +75,12 @@ contract and can change internally without breaking the other.
 
 **Added since v1:** marker coloring by year completed or number of floors
 (§5.10), filtering by town, year completed, floors, and flat type (§5.11),
-and each block's nearest MRT or LRT station, with the stations and their exits
-on the map and coloring and filtering by the distance to them (§5.12).
+each block's nearest MRT or LRT station, with the stations and their exits
+on the map and coloring and filtering by the distance to them (§5.12), and
+median resale prices per flat type in the details panel (§5.13).
 
 **Deferred (see §7):** further coloring modes, a collapsible sidebar, basemap
-selector, resale prices & transactions, nearby amenities, geocode-speed
+selector, resale price coloring and filter, nearby amenities, geocode-speed
 optimizations (persistent cache, token-bucket limiter), and an About page
 with the full data-licence notice.
 
@@ -102,6 +104,7 @@ hdb-map/
 │  ├─ src/
 │  │  ├─ fetch.py                # pull Property Information from data.gov.sg
 │  │  ├─ stations.py             # station exits (data.gov.sg) + line codes (OneMap)
+│  │  ├─ resale.py               # median resale prices per block and flat type
 │  │  ├─ geocode.py              # OneMap geocoding + hard match gate
 │  │  ├─ transform.py            # join + derive per-block records
 │  │  ├─ export.py               # write index.geojson + detail shards + towns.json
@@ -133,10 +136,10 @@ hdb-map/
 
 ## 3. Data Pipeline
 
-Five small, independently testable stages: **fetch → stations → geocode →
-transform → export**, orchestrated by `run.py`. The stations stage (§3.6) runs
-before geocoding, so a station problem fails the run in a couple of minutes
-rather than after the hour-long geocode.
+Six small, independently testable stages: **fetch → stations → resale →
+geocode → transform → export**, orchestrated by `run.py`. The stations (§3.6)
+and resale (§3.7) stages run before geocoding, so a problem in either fails the
+run in a couple of minutes rather than after the hour-long geocode.
 
 ### 3.1 fetch.py
 
@@ -366,6 +369,42 @@ Steps:
   not its exits. A single closure stays inside the margin.
   The guard is skipped only when no `stations.geojson` exists yet.
 
+### 3.7 resale.py
+
+Turns HDB's resale transactions into a median price per block and flat type.
+
+- **Source:** the data.gov.sg Resale Flat Prices dataset (registrations from
+  January 2017 on), fetched the same way as the blocks (§3.1). One row per
+  sale: month, block, abbreviated street, flat type, floor area, and price.
+- **Join:** the block and street use the same abbreviated forms as the Property
+  Information, so the block `id` built from them is the key. No geocoding is
+  involved. Sales of a block that is not in the output (demolished, or left
+  out of this run) are dropped.
+- **Window:** the 24 calendar months ending at the newest month in the
+  dataset, not at the run date, so the same input always gives the same
+  output. Twelve months was rejected: about a fifth of the blocks with sold
+  flats had no sale at all in it, against about an eighth over 24. A longer
+  window adds little coverage and mixes in prices from a different market.
+- **Per flat type, never per block.** Each block and flat type with a sale in
+  the window gets the median price, the median price per square foot, and the
+  number of sales. One median over a whole block was rejected: most blocks mix
+  types, and a 3-room sells for about a fifth less than a 4-room in the same
+  block, so it would mostly say which types happened to sell.
+- **Square feet,** converted from the dataset's square metres, because that is
+  how home prices are quoted in Singapore.
+- **No minimum number of sales.** Nearly half of the medians rest on one or two
+  sales; hiding them would empty much of the panel, so the count is published
+  beside the price instead.
+- **Flat type names** map to the unit-count keys of §3.3 (`4 ROOM` → `4room`).
+  An unknown name fails the run, like an unknown town code.
+- **Guards:** the run aborts with no writes if the window holds far fewer sales
+  than the live shards' counts add up to, or if too few of its sales match a
+  fetched block. The first catches most truncated downloads, the second a
+  change in how either dataset writes addresses. Known gaps, accepted: an
+  out-of-date file holds about as many sales in its own 24 months, and a file
+  cut near its end can lose about half the sales of a few towns while the total
+  stays above the limit.
+
 ## 4. Data Contract
 
 Two artifact types plus the town master list and the station list. The
@@ -490,6 +529,10 @@ Self-contained (repeats address fields).
     "total_dwelling_units": 200,
     "sold_units_by_type": { "3room": 40, "4room": 60, "5room": 20, "exec": 20 },   // only >0; keys/labels/order per the flat-type table in the plans (e.g. exec → "Executive")
     "rental_units_by_type": { "1room": 40, "2room": 20 },                          // public rental; only >0; omitted/{} when none
+    "resale_by_type": {                   // sales in the last 24 months (§3.7); only types with one; {} when none
+      "3room": { "price": 417500, "psf": 569, "sales": 10 }, // medians in whole dollars, and how many sales they rest on
+      "4room": { "price": 480000, "psf": 485, "sales": 1 }
+    },
     "nearest_stations": [                 // 1 to 3, nearest first, then distance order (§3.3); open lines only (§3.6)
       { "id": "ang-mo-kio", "name": "Ang Mo Kio", "codes": ["NS16"], "exit": "Exit A", "distance": 350 }, // the nearest: its distance mirrors the index
       { "id": "yio-chu-kang", "name": "Yio Chu Kang", "codes": ["NS15"], "exit": "Exit B", "distance": 940 }
@@ -524,6 +567,8 @@ that town's shard the first time and caches it in memory, then returns
   and each `exit` the name of at least one of that station's exits there.
   The first is the nearest station, and the block's `station_distance`
   equals its distance; the others are within 1 km, in distance order.
+- A block's `resale_by_type` is always present, empty when nothing sold, and
+  every entry rests on at least one sale.
 - Every station has at least one line code, and every code is on an open line.
 - Every exit's `station` is the `id` of a station in the same file.
 - Both files are written with fields in a fixed logical order, and with
@@ -674,8 +719,9 @@ without knowing about filters. They are not persisted either (§5.11).
   `await getBlockDetail(id, town)`, and renders the **entire panel** from the
   shard record: the header (full address `{blk_no} {street_full} {postal}`),
   then town, year completed, floors, total units, the nearest stations
-  (§5.12), and the units-by-flat-type breakdown as a **Sold** group and, when
-  present, a **Rental** group. One source, no split between index and shard.
+  (§5.12), and the units-by-flat-type breakdown as a **Sold** group, with its
+  resale prices (§5.13), and, when present, a **Rental** group. One source, no
+  split between index and shard.
 - While a coloring mode is on, the row for that value (year completed, floors,
   or nearest station) shows its band's color swatch. On mobile the open sheet
   covers the legend (§5.10), so the swatch is how the selected block's band
@@ -1166,6 +1212,32 @@ out.
 - **Filter (§5.11):** a range over the same distance.
 - **Not in this iteration:** the later refinements in §7.5.
 
+### 5.13 Resale prices
+
+The details panel shows what flats in the block have sold for (§3.7).
+
+- **One price per flat type,** in the panel's flat-type order: the median
+  price, the median price per square foot, and the number of sales. There is no
+  price for the block as a whole, since it would blend types that sell for very
+  different amounts.
+- **The number of sales always shows,** because a median of one sale is just
+  that sale, and the reader should be able to tell.
+- **One table under Sold** holds the units and the prices, a row per flat type
+  with a column each for units, price, price per square foot, and sales. A
+  separate prices section was rejected: it would list every flat type twice,
+  and the sales count means more beside the number of units.
+- **Rental is a table of the same style** with only flat type and units, since
+  rental flats can't be resold. Its units line up with the Sold table's.
+- **A sold type with no sale in the window keeps its row,** with dashes for the
+  prices and 0 sales, so a gap never looks like missing data. A "No recent
+  sales" note across the columns was rejected because it broke their alignment.
+  Many of these blocks are recent ones whose flats are probably too new to be
+  resold. Studio apartments always read this way: the resale dataset has none.
+- **Short flat-type names** ("Studio Apt", "Multi-Gen"), here and on the filter
+  chips, leave the prices enough room on a phone and in the equally narrow
+  desktop panel.
+- **The window is stated** under the table ("last 24 months").
+
 ## 6. Deployment & CI
 
 ### 6.1 Vercel
@@ -1194,7 +1266,9 @@ out.
   - no block changed but the station data did (a station or its codes, or an
     exit added, removed, or moved): `chore(data): monthly check, station data
     changed (2026-11-01)`, with the summary;
-  - only the failure list changed: `chore(data): monthly check, failed blocks
+  - the failure list changed: `chore(data): monthly check, failed blocks
+    changed (2026-11-01)`, with the summary;
+  - only resale prices changed: `chore(data): monthly check, resale prices
     changed (2026-11-01)`, with the summary.
 
   The first that applies wins; the body still lists every kind of change.
@@ -1211,7 +1285,9 @@ out.
   block whose nearest station or distance moved shows as a changed block like
   any other, as does one whose list of nearest stations (§3.3) changed; for
   the list only the names count, since the distances shift by a metre with
-  every small geocode move.
+  every small geocode move. Resale prices (§3.7) get one line with the number
+  of blocks whose prices changed, and don't make a block count as changed: the
+  window moves every month, so they change on thousands of blocks.
   It only describes the run, so any failure in it logs a warning and the data
   is committed with the plain message.
 - **Steps:** checkout → setup Python → install → run the pipeline. The run
@@ -1223,10 +1299,10 @@ out.
 - **Failure = safe:** if the OneMap token request, a data.gov.sg fetch, the
   station lookup (a station with no open-line code on OneMap or in the live
   data, or a OneMap error), or town decoding fails, or the
-  block- or station-count guard trips (§3.2, §3.6), the run stops before any
-  write, so nothing is committed and the last good data stays live. The failed
-  run shows in Actions, and GitHub notifies the user who created the workflow
-  or last changed its cron schedule.
+  block-count, station-count, or resale guard trips (§3.2, §3.6, §3.7), the
+  run stops before any write, so nothing is committed and the last good data
+  stays live. The failed run shows in Actions, and GitHub notifies the user who
+  created the workflow or last changed its cron schedule.
 
 **`ci.yml`** (quality gate on PRs + `main`):
 
@@ -1247,13 +1323,9 @@ implementation cycle.
 
 Coloring by year completed and floors shipped (§5.10). Still to come:
 
-- **More modes** once their data exists, starting with **median resale
-  price** (§7.4), a new entry in the coloring menu. The mobile sheet's
-  compact Color row (§5.10) only holds a few short choices, so it needs
-  revisiting when they arrive.
-- A **"no data" state** visually distinct from "low value", so an uncolored
-  block never reads as cheap or near. Year, floors, and MRT distance don't
-  need one, since every block has all three (§4.5); price will.
+- **Resale price,** with its "no data" state (§7.4). The mobile sheet's compact
+  Color row (§5.10) only holds a few short choices, so it needs revisiting when
+  it arrives.
 - **Refinements deferred on purpose**, to revisit after real use:
   - the palettes, starting with the low-contrast lightest band, and the band
     edges;
@@ -1294,21 +1366,33 @@ Still to come:
   generally needs a keyed, non-free provider and is out of scope under the
   free-tier constraint. A dark basemap would pair with a future dark theme.
 
-### 7.4 Resale prices & transactions
+### 7.4 Resale prices: coloring, filter, and transactions
 
-- **Source:** data.gov.sg Resale Flat Prices, one dataset powering both the
-  median price mode and the raw transaction list; recency window last 12 months
-  (widen or mark "no data" on thin coverage).
-- **Median price.** One **"Price"** mode with two lenses: **user-selectable flat
-  type** (default 4-room, matches how people shop) and a **blended $/sqm index**
-  (`median(resale_price / floor_area_sqm)`, better coverage since any
-  transaction contributes). Avoid a naive overall-median-across-types, which
-  silently blends 2-room and 5-room and misleads.
-- **Latest transactions.** Raw recent sales per block (the payload bloat driver
-  deferred from v1). Transaction history is the natural candidate to
-  shard/lazy-load separately if detail shards grow large; the object-storage
-  path (Vercel Blob / R2, still free tier) is the escape hatch if committed data
-  ever strains git.
+Median prices per flat type in the details panel shipped (§5.13). Still to
+come, in this order:
+
+- **Coloring by resale price.** One mode with a flat-type picker:
+  - **All types,** the default, colors by the median price per square foot over
+    all of the block's sales. Within a block the larger types differ by only a
+    few percent per square foot, so the mix of types that sold matters little
+    (2-room flats, at about a sixth more than 4-room, are the exception).
+    Defaulting to the 4-room price was rejected: it would leave about two
+    fifths of the blocks with sold flats uncolored.
+  - **One type** colors by that type's median price. Each type needs its own
+    bands, since 3-room and 5-room prices barely overlap.
+  - **No recent sales** is a neutral grey with its own legend entry, so an
+    uncolored block never reads as cheap.
+- **Filtering by resale price,** titled "Resale price ($k)". A block matches if
+  any of its types has a median in the range. While Sold flat types are chosen
+  (§5.11), only those types count, so "4-Room, $500k to $600k" means a 4-room
+  at that price. While the filter is on, blocks with no recent sales don't
+  match.
+- **The values both need** join the index (§4.1) with the change that first
+  reads them, since neither can wait for a shard.
+- **Latest transactions.** Raw recent sales per block. They are the natural
+  candidate to shard and lazy-load separately if the detail shards grow large;
+  the object-storage path (Vercel Blob / R2, still free tier) is the escape
+  hatch if committed data ever strains git.
 
 ### 7.5 Nearest station: later refinements
 
@@ -1365,7 +1449,8 @@ fully meet the licence's notice requirement.
 - **Content:** the licence notice ("Contains information from HDB Property
   Information accessed on {date} from data.gov.sg which is made available
   under the terms of the Singapore Open Data Licence version 1.0", each source
-  linked), the same notice for LTA's MRT Station Exit dataset (§3.6), the
+  linked), the same notices for LTA's MRT Station Exit dataset (§3.6) and
+  HDB's Resale Flat Prices (§3.7), the
   OneMap/SLA geocoding and line-code credit, the OpenStreetMap / OpenMapTiles /
   OpenFreeMap basemap credit, and a link to the source code.
 - **Data:** the date is `meta.json`'s `data_accessed` (§4.6), fetched when the

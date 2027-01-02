@@ -49,8 +49,8 @@ test("lists the sold and rental types in the details panel's order", () => {
     "4-Room",
     "5-Room",
     "Executive",
-    "Multi-Generation",
-    "Studio Apartment",
+    "Multi-Gen",
+    "Studio Apt",
   ]);
   expect(labels("Rental")).toEqual(["1-Room", "2-Room", "3-Room", "Other"]);
 });

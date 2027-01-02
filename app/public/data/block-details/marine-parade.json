@@ -11,6 +11,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 914000,
+        "psf": 712,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -34,6 +41,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 910000,
+        "psf": 713,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -68,6 +82,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1000000,
+        "psf": 737,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -100,6 +121,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1016500,
+        "psf": 785,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -137,6 +165,13 @@
     "rental_units_by_type": {
       "2room": 260
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 350000,
+        "psf": 625,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -173,6 +208,13 @@
     "rental_units_by_type": {
       "2room": 254
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 318000,
+        "psf": 687,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -206,6 +248,13 @@
     "sold_units_by_type": {
       "4room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 644,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -238,6 +287,13 @@
     "total_dwelling_units": 150,
     "sold_units_by_type": {
       "4room": 150
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 745000,
+        "psf": 787,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -273,6 +329,18 @@
       "3room": 54,
       "4room": 54
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 657,
+        "sales": 3
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 612,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -306,6 +374,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 954444,
+        "psf": 739,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -331,6 +406,18 @@
       "3room": 52,
       "4room": 54,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 469000,
+        "psf": 639,
+        "sales": 3
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 612,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -365,6 +452,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 955000,
+        "psf": 699,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -397,6 +491,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 945000,
+        "psf": 697,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -431,6 +532,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 980000,
+        "psf": 759,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -463,6 +571,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 860000,
+        "psf": 666,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -498,6 +613,13 @@
       "3room": 202,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 656,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -531,6 +653,13 @@
     "sold_units_by_type": {
       "3room": 194,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 469000,
+        "psf": 670,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -566,6 +695,13 @@
       "3room": 180,
       "5room": 12
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 490000,
+        "psf": 643,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -599,6 +735,13 @@
     "sold_units_by_type": {
       "3room": 202,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 472000,
+        "psf": 635,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -634,6 +777,18 @@
       "3room": 72,
       "4room": 54
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 406500,
+        "psf": 634,
+        "sales": 6
+      },
+      "4room": {
+        "price": 605000,
+        "psf": 685,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -667,6 +822,18 @@
     "sold_units_by_type": {
       "3room": 72,
       "4room": 54
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 468444,
+        "psf": 686,
+        "sales": 4
+      },
+      "4room": {
+        "price": 610000,
+        "psf": 691,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -702,6 +869,13 @@
       "3room": 146,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 657,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -734,6 +908,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 968000,
+        "psf": 749,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -768,6 +949,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 946500,
+        "psf": 740,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -800,6 +988,13 @@
     "total_dwelling_units": 150,
     "sold_units_by_type": {
       "4room": 150
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 697,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -835,6 +1030,13 @@
       "3room": 108,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 507500,
+        "psf": 620,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -868,6 +1070,13 @@
     "sold_units_by_type": {
       "3room": 160,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 462500,
+        "psf": 629,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -903,6 +1112,13 @@
       "3room": 140,
       "5room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 672,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -937,6 +1153,7 @@
     "rental_units_by_type": {
       "2room": 270
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -971,6 +1188,7 @@
     "rental_units_by_type": {
       "2room": 270
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -1005,6 +1223,7 @@
     "rental_units_by_type": {
       "2room": 270
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -1038,6 +1257,13 @@
     "sold_units_by_type": {
       "4room": 150
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630888,
+        "psf": 666,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -1070,6 +1296,13 @@
     "total_dwelling_units": 150,
     "sold_units_by_type": {
       "4room": 150
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 607,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1105,6 +1338,13 @@
       "3room": 110,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 686,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -1139,6 +1379,13 @@
       "3room": 108,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 622,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -1171,6 +1418,13 @@
     "total_dwelling_units": 150,
     "sold_units_by_type": {
       "3room": 150
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 485000,
+        "psf": 689,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1206,6 +1460,13 @@
       "3room": 150,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 494940,
+        "psf": 661,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -1238,6 +1499,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 705,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1272,6 +1540,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 675000,
+        "psf": 721,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1305,6 +1580,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 674000,
+        "psf": 720,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1337,6 +1619,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 694000,
+        "psf": 741,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1372,6 +1661,13 @@
       "3room": 170,
       "5room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 588,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1406,6 +1702,13 @@
       "3room": 172,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 489000,
+        "psf": 690,
+        "sales": 16
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1438,6 +1741,13 @@
     "total_dwelling_units": 180,
     "sold_units_by_type": {
       "3room": 180
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 654,
+        "sales": 15
+      }
     },
     "nearest_stations": [
       {
@@ -1473,6 +1783,13 @@
       "3room": 174,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 510000,
+        "psf": 675,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1505,6 +1822,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "3room": 110
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 709,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1539,6 +1863,7 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1571,6 +1896,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1020000,
+        "psf": 777,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1605,6 +1937,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1105000,
+        "psf": 855,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1637,6 +1976,13 @@
     "total_dwelling_units": 104,
     "sold_units_by_type": {
       "4room": 104
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 629000,
+        "psf": 713,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1671,6 +2017,13 @@
     "sold_units_by_type": {
       "4room": 104
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 667500,
+        "psf": 756,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1703,6 +2056,13 @@
     "total_dwelling_units": 104,
     "sold_units_by_type": {
       "4room": 104
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 642000,
+        "psf": 727,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1737,6 +2097,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1055000,
+        "psf": 817,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1770,6 +2137,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 980000,
+        "psf": 759,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1802,6 +2176,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1080000,
+        "psf": 847,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1837,6 +2218,18 @@
       "3room": 106,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 475444,
+        "psf": 629,
+        "sales": 2
+      },
+      "5room": {
+        "price": 910000,
+        "psf": 650,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "marine-terrace",
@@ -1870,6 +2263,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1906,6 +2300,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "marine-parade",
@@ -1939,6 +2334,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "marine-parade",

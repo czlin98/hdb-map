@@ -12,6 +12,18 @@
       "4room": 12,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 565,
+        "sales": 1
+      },
+      "5room": {
+        "price": 742500,
+        "psf": 590,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -45,6 +57,18 @@
     "sold_units_by_type": {
       "4room": 66,
       "5room": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 710000,
+        "psf": 589,
+        "sales": 1
+      },
+      "5room": {
+        "price": 868000,
+        "psf": 635,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -81,6 +105,18 @@
       "4room": 33,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 603,
+        "sales": 3
+      },
+      "4room": {
+        "price": 601500,
+        "psf": 564,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -114,6 +150,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1213444,
+        "psf": 775,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -137,6 +180,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "5room": 88
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 905944,
+        "psf": 638,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -171,6 +221,13 @@
     "sold_units_by_type": {
       "4room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 617500,
+        "psf": 624,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -199,6 +256,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 565,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -235,6 +299,18 @@
       "4room": 18,
       "5room": 1,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 552,
+        "sales": 5
+      },
+      "4room": {
+        "price": 626500,
+        "psf": 588,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -275,6 +351,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438888,
+        "psf": 609,
+        "sales": 3
+      },
+      "4room": {
+        "price": 537500,
+        "psf": 602,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -312,6 +400,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 422000,
+        "psf": 585,
+        "sales": 5
+      },
+      "4room": {
+        "price": 586500,
+        "psf": 592,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -348,6 +448,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 457500,
+        "psf": 518,
+        "sales": 4
+      },
+      "4room": {
+        "price": 535000,
+        "psf": 560,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -381,6 +493,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 595,
+        "sales": 1
+      },
+      "5room": {
+        "price": 802000,
+        "psf": 637,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -417,6 +541,13 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 456500,
+        "psf": 573,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -449,6 +580,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 505000,
+        "psf": 510,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -485,6 +623,13 @@
       "4room": 20,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 452944,
+        "psf": 569,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -519,6 +664,7 @@
     "rental_units_by_type": {
       "1room": 196
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -546,6 +692,13 @@
     "rental_units_by_type": {
       "2room": 109
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 294000,
+        "psf": 621,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -572,6 +725,18 @@
       "4room": 33,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 452500,
+        "psf": 568,
+        "sales": 4
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 549,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -597,6 +762,23 @@
       "3room": 115,
       "4room": 33,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 472000,
+        "psf": 522,
+        "sales": 7
+      },
+      "4room": {
+        "price": 564888,
+        "psf": 530,
+        "sales": 1
+      },
+      "5room": {
+        "price": 925000,
+        "psf": 581,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -627,6 +809,18 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 436500,
+        "psf": 578,
+        "sales": 8
+      },
+      "exec": {
+        "price": 1200000,
+        "psf": 688,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -664,6 +858,23 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 443000,
+        "psf": 614,
+        "sales": 5
+      },
+      "4room": {
+        "price": 488888,
+        "psf": 547,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1100000,
+        "psf": 631,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -699,6 +910,13 @@
       "4room": 20,
       "5room": 2,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 392500,
+        "psf": 544,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -738,6 +956,23 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 477500,
+        "psf": 601,
+        "sales": 2
+      },
+      "4room": {
+        "price": 535000,
+        "psf": 540,
+        "sales": 1
+      },
+      "5room": {
+        "price": 868000,
+        "psf": 602,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -772,6 +1007,7 @@
     "rental_units_by_type": {
       "1room": 192
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -807,6 +1043,18 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 408000,
+        "psf": 566,
+        "sales": 7
+      },
+      "4room": {
+        "price": 600000,
+        "psf": 606,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -841,6 +1089,7 @@
     "rental_units_by_type": {
       "2room": 160
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -877,6 +1126,18 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 417500,
+        "psf": 579,
+        "sales": 2
+      },
+      "4room": {
+        "price": 607000,
+        "psf": 613,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -912,6 +1173,13 @@
       "4room": 20,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 567,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -946,6 +1214,13 @@
       "3room": 122,
       "4room": 18,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 432000,
+        "psf": 599,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -983,6 +1258,13 @@
       "5room": 3,
       "exec": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 522,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1019,6 +1301,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 468000,
+        "psf": 596,
+        "sales": 1
+      },
+      "4room": {
+        "price": 600000,
+        "psf": 569,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1051,6 +1345,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 531,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1085,6 +1386,13 @@
     "sold_units_by_type": {
       "4room": 16,
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 732000,
+        "psf": 553,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1121,6 +1429,13 @@
       "4room": 4,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 503,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1153,6 +1468,13 @@
     "total_dwelling_units": 168,
     "sold_units_by_type": {
       "4room": 168
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 582500,
+        "psf": 552,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1189,6 +1511,18 @@
       "4room": 22,
       "5room": 2,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 423000,
+        "psf": 578,
+        "sales": 2
+      },
+      "4room": {
+        "price": 547500,
+        "psf": 547,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1233,6 +1567,13 @@
       "3room": 99,
       "4room": 21,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 407500,
+        "psf": 557,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1282,6 +1623,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 408888,
+        "psf": 555,
+        "sales": 3
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 559,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1326,6 +1679,18 @@
       "4room": 22,
       "5room": 1,
       "exec": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 421500,
+        "psf": 552,
+        "sales": 4
+      },
+      "4room": {
+        "price": 548000,
+        "psf": 547,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1375,6 +1740,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 398000,
+        "psf": 544,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1420,6 +1792,13 @@
       "5room": 2,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 409444,
+        "psf": 559,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1463,6 +1842,13 @@
       "3room": 130,
       "4room": 20,
       "5room": 5
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 395444,
+        "psf": 540,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1509,6 +1895,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 419944,
+        "psf": 565,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1551,6 +1944,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1574,6 +1968,13 @@
     "total_dwelling_units": 23,
     "sold_units_by_type": {
       "3room": 23
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 457000,
+        "psf": 518,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1608,6 +2009,13 @@
     "sold_units_by_type": {
       "3room": 84
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 579,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1637,6 +2045,18 @@
     "rental_units_by_type": {
       "2room": 4
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 352944,
+        "psf": 729,
+        "sales": 6
+      },
+      "3room": {
+        "price": 420000,
+        "psf": 635,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1661,6 +2081,18 @@
     "sold_units_by_type": {
       "4room": 14,
       "5room": 82
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 602,
+        "sales": 1
+      },
+      "5room": {
+        "price": 745000,
+        "psf": 545,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1691,6 +2123,18 @@
     },
     "rental_units_by_type": {
       "2room": 3
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 349500,
+        "psf": 722,
+        "sales": 4
+      },
+      "3room": {
+        "price": 430000,
+        "psf": 666,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1725,6 +2169,18 @@
     "sold_units_by_type": {
       "3room": 24,
       "4room": 144
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 537,
+        "sales": 1
+      },
+      "4room": {
+        "price": 540000,
+        "psf": 545,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1765,6 +2221,18 @@
     "rental_units_by_type": {
       "2room": 2
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 335500,
+        "psf": 693,
+        "sales": 1
+      },
+      "3room": {
+        "price": 428500,
+        "psf": 637,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1797,6 +2265,13 @@
     "total_dwelling_units": 140,
     "sold_units_by_type": {
       "4room": 140
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 542944,
+        "psf": 551,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1831,6 +2306,13 @@
     "sold_units_by_type": {
       "5room": 60
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 938000,
+        "psf": 677,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1863,6 +2345,13 @@
     "total_dwelling_units": 154,
     "sold_units_by_type": {
       "4room": 154
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 570,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1909,6 +2398,18 @@
       "5room": 3,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 567,
+        "sales": 5
+      },
+      "4room": {
+        "price": 574000,
+        "psf": 573,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -1941,6 +2442,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 544,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1977,6 +2485,13 @@
       "4room": 16,
       "5room": 2,
       "exec": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 413444,
+        "psf": 565,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -2021,6 +2536,13 @@
       "3room": 73,
       "4room": 15
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 412500,
+        "psf": 564,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2056,6 +2578,18 @@
       "4room": 24,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 546,
+        "sales": 10
+      },
+      "4room": {
+        "price": 534000,
+        "psf": 533,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2090,6 +2624,18 @@
       "3room": 122,
       "4room": 18,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 411444,
+        "psf": 571,
+        "sales": 4
+      },
+      "4room": {
+        "price": 528000,
+        "psf": 606,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2130,6 +2676,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 527,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -2164,6 +2717,7 @@
     "rental_units_by_type": {
       "2room": 160
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -2197,6 +2751,13 @@
     "sold_units_by_type": {
       "4room": 100
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 596,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -2229,6 +2790,13 @@
     "total_dwelling_units": 100,
     "sold_units_by_type": {
       "4room": 100
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 502,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2264,6 +2832,7 @@
     "rental_units_by_type": {
       "2room": 160
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -2296,6 +2865,13 @@
     "total_dwelling_units": 100,
     "sold_units_by_type": {
       "4room": 100
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 522,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2333,6 +2909,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 535,
+        "sales": 5
+      },
+      "exec": {
+        "price": 1330000,
+        "psf": 735,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -2366,6 +2954,13 @@
     "sold_units_by_type": {
       "4room": 108
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 512000,
+        "psf": 523,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -2398,6 +2993,13 @@
     "total_dwelling_units": 108,
     "sold_units_by_type": {
       "4room": 108
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530444,
+        "psf": 542,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2433,6 +3035,13 @@
       "3room": 196,
       "4room": 18,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 370000,
+        "psf": 513,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2473,6 +3082,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 367500,
+        "psf": 510,
+        "sales": 4
+      },
+      "4room": {
+        "price": 548000,
+        "psf": 629,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2511,6 +3132,18 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 385000,
+        "psf": 534,
+        "sales": 7
+      },
+      "4room": {
+        "price": 533000,
+        "psf": 604,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2557,6 +3190,18 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 582,
+        "sales": 5
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 600,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2601,6 +3246,18 @@
       "4room": 16,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430888,
+        "psf": 548,
+        "sales": 5
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 560,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2643,6 +3300,18 @@
     "sold_units_by_type": {
       "3room": 126,
       "4room": 18
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 547,
+        "sales": 8
+      },
+      "4room": {
+        "price": 438000,
+        "psf": 462,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2688,6 +3357,7 @@
       "1room": 200,
       "2room": 40
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2733,6 +3403,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 555,
+        "sales": 9
+      },
+      "4room": {
+        "price": 534000,
+        "psf": 605,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2777,6 +3459,13 @@
       "4room": 24,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 421500,
+        "psf": 584,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2813,6 +3502,13 @@
       "5room": 2,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 378000,
+        "psf": 524,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2847,6 +3543,18 @@
       "4room": 55,
       "5room": 33
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 551,
+        "sales": 1
+      },
+      "5room": {
+        "price": 850000,
+        "psf": 627,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2880,6 +3588,18 @@
     "sold_units_by_type": {
       "4room": 55,
       "5room": 33
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650800,
+        "psf": 593,
+        "sales": 1
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 563,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2916,6 +3636,13 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 607,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -2950,6 +3677,7 @@
     "rental_units_by_type": {
       "2room": 160
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -2986,6 +3714,18 @@
       "5room": 3,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 582,
+        "sales": 3
+      },
+      "4room": {
+        "price": 590088,
+        "psf": 596,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3018,6 +3758,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 541,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -3052,6 +3799,13 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 416000,
+        "psf": 586,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3085,6 +3839,7 @@
     "sold_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3121,6 +3876,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3154,6 +3910,18 @@
     "sold_units_by_type": {
       "2room": 156,
       "4room": 104
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 474000,
+        "psf": 1038,
+        "sales": 2
+      },
+      "4room": {
+        "price": 1021500,
+        "psf": 1020,
+        "sales": 24
+      }
     },
     "nearest_stations": [
       {
@@ -3189,6 +3957,18 @@
       "4room": 78,
       "5room": 122
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1080000,
+        "psf": 1045,
+        "sales": 17
+      },
+      "5room": {
+        "price": 1218444,
+        "psf": 995,
+        "sales": 14
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3223,6 +4003,18 @@
       "4room": 52,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1028000,
+        "psf": 1027,
+        "sales": 13
+      },
+      "5room": {
+        "price": 1200000,
+        "psf": 987,
+        "sales": 15
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3255,6 +4047,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 576,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3292,6 +4091,18 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 575,
+        "sales": 6
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 555,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3324,6 +4135,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 565,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3361,6 +4179,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460500,
+        "psf": 574,
+        "sales": 4
+      },
+      "4room": {
+        "price": 568000,
+        "psf": 574,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3397,6 +4227,7 @@
       "5room": 3,
       "exec": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3430,6 +4261,18 @@
     "sold_units_by_type": {
       "4room": 55,
       "5room": 33
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 592,
+        "sales": 1
+      },
+      "5room": {
+        "price": 820000,
+        "psf": 609,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3466,6 +4309,13 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 566,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3500,6 +4350,7 @@
     "rental_units_by_type": {
       "2room": 154
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -3534,6 +4385,7 @@
     "rental_units_by_type": {
       "2room": 154
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3568,6 +4420,7 @@
       "4room": 84,
       "5room": 56
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3602,6 +4455,7 @@
       "4room": 156,
       "5room": 84
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bright-hill",
@@ -3635,6 +4489,13 @@
     "sold_units_by_type": {
       "5room": 110
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 970000,
+        "psf": 690,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3667,6 +4528,13 @@
     "total_dwelling_units": 49,
     "sold_units_by_type": {
       "5room": 49
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1000000,
+        "psf": 688,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3704,6 +4572,7 @@
     "rental_units_by_type": {
       "other_room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3738,6 +4607,18 @@
       "3room": 130,
       "4room": 22,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 554,
+        "sales": 8
+      },
+      "4room": {
+        "price": 585000,
+        "psf": 555,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3775,6 +4656,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 579,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3809,6 +4697,7 @@
     "rental_units_by_type": {
       "1room": 264
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3843,6 +4732,13 @@
       "3room": 42,
       "4room": 6
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 439000,
+        "psf": 559,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3875,6 +4771,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 979944,
+        "psf": 674,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3910,6 +4813,13 @@
       "4room": 80,
       "5room": 53
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1038000,
+        "psf": 1039,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -3943,6 +4853,18 @@
     "sold_units_by_type": {
       "4room": 100,
       "5room": 50
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 997500,
+        "psf": 996,
+        "sales": 14
+      },
+      "5room": {
+        "price": 1182500,
+        "psf": 972,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3980,6 +4902,18 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 581,
+        "sales": 5
+      },
+      "4room": {
+        "price": 638000,
+        "psf": 605,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4005,6 +4939,18 @@
       "3room": 176,
       "4room": 22
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 598,
+        "sales": 7
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 550,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4029,6 +4975,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605444,
+        "psf": 580,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4052,6 +5005,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 564,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4078,6 +5038,18 @@
       "4room": 12,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 612000,
+        "psf": 586,
+        "sales": 1
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 582,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4103,6 +5075,13 @@
       "4room": 12,
       "5room": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 775000,
+        "psf": 585,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4127,6 +5106,13 @@
     "sold_units_by_type": {
       "4room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 890000,
+        "psf": 867,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4150,6 +5136,13 @@
     "total_dwelling_units": 74,
     "sold_units_by_type": {
       "4room": 74
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 888000,
+        "psf": 908,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4178,6 +5171,18 @@
       "4room": 36,
       "studio_apartment": 114
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 654000,
+        "psf": 868,
+        "sales": 6
+      },
+      "4room": {
+        "price": 935944,
+        "psf": 988,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4202,6 +5207,18 @@
     "sold_units_by_type": {
       "3room": 85,
       "4room": 87
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 632000,
+        "psf": 839,
+        "sales": 5
+      },
+      "4room": {
+        "price": 945294,
+        "psf": 934,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4228,6 +5245,18 @@
       "3room": 85,
       "4room": 83
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 700000,
+        "psf": 929,
+        "sales": 3
+      },
+      "4room": {
+        "price": 925000,
+        "psf": 914,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4252,6 +5281,18 @@
     "sold_units_by_type": {
       "4room": 103,
       "5room": 81
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 840000,
+        "psf": 821,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1040000,
+        "psf": 878,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -4278,6 +5319,18 @@
       "4room": 55,
       "5room": 116
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 956000,
+        "psf": 945,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1260000,
+        "psf": 984,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4302,6 +5355,13 @@
     "sold_units_by_type": {
       "4room": 107,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 894000,
+        "psf": 919,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4328,6 +5388,18 @@
       "3room": 85,
       "4room": 82
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 718000,
+        "psf": 953,
+        "sales": 3
+      },
+      "4room": {
+        "price": 898888,
+        "psf": 888,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4353,6 +5425,13 @@
       "4room": 12,
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 800000,
+        "psf": 604,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4377,6 +5456,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 583,
+        "sales": 1
+      },
+      "5room": {
+        "price": 708000,
+        "psf": 535,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4405,6 +5496,18 @@
       "5room": 3,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 528,
+        "sales": 11
+      },
+      "4room": {
+        "price": 563000,
+        "psf": 539,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4432,6 +5535,13 @@
     "rental_units_by_type": {
       "2room": 89
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 318000,
+        "psf": 671,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4456,6 +5566,13 @@
     "sold_units_by_type": {
       "4room": 117,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 865000,
+        "psf": 863,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4482,6 +5599,18 @@
       "4room": 54,
       "5room": 81
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 880000,
+        "psf": 861,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1062500,
+        "psf": 897,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4506,6 +5635,18 @@
     "sold_units_by_type": {
       "4room": 111,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 840000,
+        "psf": 857,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1104000,
+        "psf": 932,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4532,6 +5673,18 @@
       "4room": 7,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 551,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1068000,
+        "psf": 714,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4557,6 +5710,7 @@
     "rental_units_by_type": {
       "1room": 198
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4584,6 +5738,13 @@
       "5room": 3,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 448000,
+        "psf": 550,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4610,6 +5771,13 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 468000,
+        "psf": 585,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4635,6 +5803,13 @@
       "3room": 108,
       "4room": 22,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 461500,
+        "psf": 575,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4663,6 +5838,13 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 581,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4690,6 +5872,13 @@
     "rental_units_by_type": {
       "2room": 74
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 310000,
+        "psf": 633,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4713,6 +5902,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 649000,
+        "psf": 615,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4738,6 +5934,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605888,
+        "psf": 574,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4762,6 +5965,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 621,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4785,6 +5995,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 611944,
+        "psf": 580,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4813,6 +6030,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 568,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4837,6 +6061,13 @@
     "sold_units_by_type": {
       "3room": 132,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 446500,
+        "psf": 557,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4868,6 +6099,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 412500,
+        "psf": 549,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4893,6 +6131,13 @@
       "3room": 170,
       "4room": 22,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 427944,
+        "psf": 585,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4923,6 +6168,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 422500,
+        "psf": 564,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4949,6 +6201,18 @@
       "4room": 20,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 412000,
+        "psf": 563,
+        "sales": 7
+      },
+      "exec": {
+        "price": 1110000,
+        "psf": 633,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -4972,6 +6236,13 @@
     "total_dwelling_units": 100,
     "sold_units_by_type": {
       "4room": 100
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 491944,
+        "psf": 502,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4997,6 +6268,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 597,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5021,6 +6299,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 582,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5044,6 +6329,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 541,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -5072,6 +6364,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5099,6 +6392,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5123,6 +6417,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5149,6 +6444,18 @@
       "4room": 22,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 495000,
+        "psf": 622,
+        "sales": 5
+      },
+      "4room": {
+        "price": 615000,
+        "psf": 583,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5172,6 +6479,13 @@
     "total_dwelling_units": 176,
     "sold_units_by_type": {
       "4room": 176
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 597,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -5199,6 +6513,13 @@
       "4room": 22,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 472888,
+        "psf": 584,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5225,6 +6546,13 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 461944,
+        "psf": 584,
+        "sales": 14
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5249,6 +6577,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5273,6 +6602,18 @@
     "sold_units_by_type": {
       "3room": 121,
       "4room": 33
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 535000,
+        "psf": 565,
+        "sales": 1
+      },
+      "4room": {
+        "price": 672500,
+        "psf": 638,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5299,6 +6640,18 @@
       "4room": 87,
       "5room": 87
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 831888,
+        "psf": 814,
+        "sales": 5
+      },
+      "5room": {
+        "price": 951500,
+        "psf": 804,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5323,6 +6676,18 @@
     "sold_units_by_type": {
       "4room": 58,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 829000,
+        "psf": 811,
+        "sales": 2
+      },
+      "5room": {
+        "price": 994000,
+        "psf": 840,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5349,6 +6714,18 @@
       "4room": 87,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 808888,
+        "psf": 835,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1005000,
+        "psf": 849,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5373,6 +6750,18 @@
     "sold_units_by_type": {
       "4room": 87,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 799444,
+        "psf": 825,
+        "sales": 4
+      },
+      "5room": {
+        "price": 962900,
+        "psf": 813,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5399,6 +6788,18 @@
       "4room": 87,
       "5room": 58
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 795000,
+        "psf": 821,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1000000,
+        "psf": 845,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5423,6 +6824,7 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5446,6 +6848,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 710000,
+        "psf": 554,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5473,6 +6882,18 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 390000,
+        "psf": 541,
+        "sales": 3
+      },
+      "4room": {
+        "price": 501544,
+        "psf": 506,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5499,6 +6920,18 @@
       "4room": 22,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 402500,
+        "psf": 558,
+        "sales": 4
+      },
+      "4room": {
+        "price": 528888,
+        "psf": 534,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5524,6 +6957,18 @@
       "3room": 124,
       "4room": 22,
       "5room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 387500,
+        "psf": 537,
+        "sales": 8
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 525,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5552,6 +6997,13 @@
     "rental_units_by_type": {
       "2room": 139
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 318000,
+        "psf": 671,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5576,6 +7028,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5599,6 +7052,13 @@
     "total_dwelling_units": 3,
     "sold_units_by_type": {
       "3room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 391168,
+        "psf": 534,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5624,6 +7084,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 574,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5647,6 +7114,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 543500,
+        "psf": 549,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5672,6 +7146,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535944,
+        "psf": 541,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5696,6 +7177,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 495000,
+        "psf": 500,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5719,6 +7207,13 @@
     "total_dwelling_units": 176,
     "sold_units_by_type": {
       "4room": 176
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 535,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5750,6 +7245,13 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 439444,
+        "psf": 552,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5774,6 +7276,18 @@
     "sold_units_by_type": {
       "3room": 182,
       "4room": 26
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 444000,
+        "psf": 550,
+        "sales": 8
+      },
+      "4room": {
+        "price": 587500,
+        "psf": 551,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5801,6 +7315,18 @@
       "4room": 26,
       "5room": 1,
       "exec": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 454000,
+        "psf": 548,
+        "sales": 4
+      },
+      "4room": {
+        "price": 525000,
+        "psf": 493,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5832,6 +7358,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 540,
+        "sales": 6
+      },
+      "4room": {
+        "price": 561944,
+        "psf": 527,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5857,6 +7395,7 @@
     "rental_units_by_type": {
       "1room": 264
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5882,6 +7421,13 @@
       "3room": 111,
       "4room": 22,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 565,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5910,6 +7456,18 @@
       "5room": 1,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 566,
+        "sales": 3
+      },
+      "4room": {
+        "price": 660000,
+        "psf": 626,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5934,6 +7492,18 @@
     "sold_units_by_type": {
       "4room": 80,
       "5room": 20
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 748888,
+        "psf": 644,
+        "sales": 3
+      },
+      "5room": {
+        "price": 880000,
+        "psf": 615,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5961,6 +7531,13 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 592,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -5987,6 +7564,18 @@
       "4room": 22,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 462500,
+        "psf": 582,
+        "sales": 6
+      },
+      "4room": {
+        "price": 595888,
+        "psf": 565,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6010,6 +7599,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 526000,
+        "psf": 531,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6035,6 +7631,13 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 581,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6059,6 +7662,7 @@
     "sold_units_by_type": {
       "4room": 132
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6082,6 +7686,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 591944,
+        "psf": 598,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6107,6 +7718,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 838888,
+        "psf": 655,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6130,6 +7748,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 791944,
+        "psf": 618,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6155,6 +7780,18 @@
     "sold_units_by_type": {
       "3room": 88,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 582,
+        "sales": 5
+      },
+      "4room": {
+        "price": 505000,
+        "psf": 510,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6185,6 +7822,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440500,
+        "psf": 581,
+        "sales": 4
+      },
+      "4room": {
+        "price": 538000,
+        "psf": 543,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6212,6 +7861,13 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415444,
+        "psf": 576,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6238,6 +7894,18 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 472888,
+        "psf": 566,
+        "sales": 5
+      },
+      "exec": {
+        "price": 1050000,
+        "psf": 602,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6262,6 +7930,7 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6285,6 +7954,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 735000,
+        "psf": 574,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6310,6 +7986,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 545,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6333,6 +8016,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 808000,
+        "psf": 631,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6360,6 +8050,18 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 463500,
+        "psf": 581,
+        "sales": 2
+      },
+      "4room": {
+        "price": 488000,
+        "psf": 493,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6386,6 +8088,18 @@
       "4room": 22,
       "5room": 1,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 418444,
+        "psf": 558,
+        "sales": 8
+      },
+      "4room": {
+        "price": 531000,
+        "psf": 536,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6417,6 +8131,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 595,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6446,6 +8167,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 457500,
+        "psf": 570,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6477,6 +8205,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 406500,
+        "psf": 545,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6503,6 +8238,13 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 409888,
+        "psf": 554,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6527,6 +8269,7 @@
     "sold_units_by_type": {
       "3room": 23
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6550,6 +8293,13 @@
     "total_dwelling_units": 20,
     "sold_units_by_type": {
       "3room": 20
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 407000,
+        "psf": 556,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6575,6 +8325,7 @@
     "sold_units_by_type": {
       "3room": 19
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6601,6 +8352,7 @@
       "4room": 4,
       "5room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6625,6 +8377,7 @@
     "sold_units_by_type": {
       "3room": 15
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6649,6 +8402,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6674,6 +8428,7 @@
       "3room": 30,
       "exec": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6698,6 +8453,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6724,6 +8480,23 @@
       "4room": 66,
       "5room": 62
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 718000,
+        "psf": 981,
+        "sales": 3
+      },
+      "4room": {
+        "price": 956000,
+        "psf": 955,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1280000,
+        "psf": 1052,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6748,6 +8521,18 @@
     "sold_units_by_type": {
       "4room": 66,
       "5room": 128
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 939000,
+        "psf": 938,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1110000,
+        "psf": 913,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -6774,6 +8559,18 @@
       "3room": 64,
       "4room": 124
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 710000,
+        "psf": 970,
+        "sales": 3
+      },
+      "4room": {
+        "price": 969000,
+        "psf": 968,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6799,6 +8596,18 @@
       "3room": 174,
       "4room": 22,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 557,
+        "sales": 7
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 520,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6830,6 +8639,28 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 499,
+        "sales": 8
+      },
+      "4room": {
+        "price": 558888,
+        "psf": 519,
+        "sales": 1
+      },
+      "5room": {
+        "price": 930000,
+        "psf": 576,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1000000,
+        "psf": 566,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6853,6 +8684,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 750888,
+        "psf": 581,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6878,6 +8716,7 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6901,6 +8740,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 741888,
+        "psf": 574,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6927,6 +8773,18 @@
       "3room": 108,
       "4room": 22,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 560,
+        "sales": 1
+      },
+      "4room": {
+        "price": 543400,
+        "psf": 549,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6955,6 +8813,13 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 416944,
+        "psf": 570,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -6982,6 +8847,13 @@
       "5room": 3,
       "exec": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 560,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7007,6 +8879,7 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7037,6 +8910,23 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 418500,
+        "psf": 560,
+        "sales": 6
+      },
+      "4room": {
+        "price": 550500,
+        "psf": 556,
+        "sales": 2
+      },
+      "exec": {
+        "price": 1090000,
+        "psf": 675,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7064,6 +8954,18 @@
       "5room": 1,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 580,
+        "sales": 3
+      },
+      "4room": {
+        "price": 533000,
+        "psf": 532,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7087,6 +8989,13 @@
     "total_dwelling_units": 130,
     "sold_units_by_type": {
       "4room": 130
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 519000,
+        "psf": 524,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7113,6 +9022,13 @@
       "3room": 48,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 417000,
+        "psf": 546,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7138,6 +9054,7 @@
     "rental_units_by_type": {
       "2room": 220
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7161,6 +9078,13 @@
     "total_dwelling_units": 168,
     "sold_units_by_type": {
       "4room": 168
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 515,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7188,6 +9112,13 @@
       "4room": 22,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 399000,
+        "psf": 553,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7211,6 +9142,13 @@
     "total_dwelling_units": 144,
     "sold_units_by_type": {
       "4room": 144
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 520500,
+        "psf": 526,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -7238,6 +9176,13 @@
       "4room": 24,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 429444,
+        "psf": 586,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7264,6 +9209,18 @@
       "4room": 24,
       "5room": 1,
       "exec": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 552,
+        "sales": 5
+      },
+      "4room": {
+        "price": 500000,
+        "psf": 510,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7295,6 +9252,18 @@
     "rental_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 589,
+        "sales": 4
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 531,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7321,6 +9290,13 @@
       "4room": 24,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 452000,
+        "psf": 562,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7345,6 +9321,13 @@
     "sold_units_by_type": {
       "4room": 16,
       "5room": 94
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 745000,
+        "psf": 572,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7381,6 +9364,18 @@
       "4room": 20,
       "5room": 2,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 453500,
+        "psf": 564,
+        "sales": 6
+      },
+      "4room": {
+        "price": 558000,
+        "psf": 557,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7421,6 +9416,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 422888,
+        "psf": 578,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7459,6 +9461,18 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 456000,
+        "psf": 587,
+        "sales": 4
+      },
+      "exec": {
+        "price": 1210000,
+        "psf": 690,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7499,6 +9513,13 @@
     "rental_units_by_type": {
       "3room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 436944,
+        "psf": 582,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7537,6 +9558,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 452000,
+        "psf": 618,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7577,6 +9605,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 452500,
+        "psf": 627,
+        "sales": 4
+      },
+      "4room": {
+        "price": 600000,
+        "psf": 613,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7612,6 +9652,13 @@
     },
     "rental_units_by_type": {
       "2room": 101
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 328750,
+        "psf": 694,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7652,6 +9699,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 578,
+        "sales": 6
+      },
+      "4room": {
+        "price": 548888,
+        "psf": 560,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7679,6 +9738,13 @@
     "rental_units_by_type": {
       "2room": 102
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 335000,
+        "psf": 707,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7702,6 +9768,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 572,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7730,6 +9803,18 @@
       "5room": 1,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465888,
+        "psf": 606,
+        "sales": 5
+      },
+      "4room": {
+        "price": 566500,
+        "psf": 566,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7756,6 +9841,18 @@
       "4room": 20,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 585,
+        "sales": 5
+      },
+      "4room": {
+        "price": 542500,
+        "psf": 542,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7779,6 +9876,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 826500,
+        "psf": 651,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7804,6 +9908,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 785000,
+        "psf": 618,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7827,6 +9938,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 571,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -7855,6 +9973,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 615,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -7886,6 +10011,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 581,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7911,6 +10043,7 @@
       "3room": 1,
       "5room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7935,6 +10068,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7960,6 +10094,7 @@
       "3room": 1,
       "5room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -7983,6 +10118,13 @@
     "total_dwelling_units": 3,
     "sold_units_by_type": {
       "3room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 512,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8009,6 +10151,13 @@
       "3room": 126,
       "4room": 22,
       "exec": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 439000,
+        "psf": 564,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8040,6 +10189,13 @@
     "rental_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 439000,
+        "psf": 592,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8066,6 +10222,13 @@
       "4room": 22,
       "5room": 2,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 442000,
+        "psf": 561,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8094,6 +10257,18 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 547,
+        "sales": 7
+      },
+      "4room": {
+        "price": 510000,
+        "psf": 509,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8117,6 +10292,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 565,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8147,6 +10329,18 @@
     "rental_units_by_type": {
       "3room": 7
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 442888,
+        "psf": 557,
+        "sales": 13
+      },
+      "4room": {
+        "price": 540000,
+        "psf": 539,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8170,6 +10364,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 735844,
+        "psf": 579,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8198,6 +10399,13 @@
       "5room": 2,
       "exec": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 422500,
+        "psf": 549,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8224,6 +10432,18 @@
       "4room": 21,
       "5room": 3,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 567,
+        "sales": 6
+      },
+      "exec": {
+        "price": 928000,
+        "psf": 529,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8254,6 +10474,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 560,
+        "sales": 4
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 549,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8281,6 +10513,13 @@
     "rental_units_by_type": {
       "other_room": 1
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 523,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8305,6 +10544,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 542888,
+        "psf": 548,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8328,6 +10574,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 789444,
+        "psf": 622,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8356,6 +10609,13 @@
     "rental_units_by_type": {
       "other_room": 1
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 513000,
+        "psf": 518,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8379,6 +10639,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 538,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8405,6 +10672,7 @@
       "3room": 4,
       "4room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8435,6 +10703,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 432500,
+        "psf": 538,
+        "sales": 2
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 529,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8462,6 +10742,18 @@
       "5room": 3,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 397000,
+        "psf": 542,
+        "sales": 6
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 549,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8485,6 +10777,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 551,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8510,6 +10809,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 745000,
+        "psf": 582,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8533,6 +10839,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 730000,
+        "psf": 570,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8559,6 +10872,7 @@
       "3room": 16,
       "4room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8583,6 +10897,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8611,6 +10926,13 @@
     },
     "rental_units_by_type": {
       "3room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 550,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8641,6 +10963,13 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 414444,
+        "psf": 566,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -8673,6 +11002,18 @@
       "3room": 1,
       "other_room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 403000,
+        "psf": 555,
+        "sales": 13
+      },
+      "4room": {
+        "price": 511444,
+        "psf": 516,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8703,6 +11044,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 560,
+        "sales": 5
+      },
+      "4room": {
+        "price": 555500,
+        "psf": 561,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8731,6 +11084,18 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 408000,
+        "psf": 562,
+        "sales": 3
+      },
+      "4room": {
+        "price": 548888,
+        "psf": 554,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8761,6 +11126,18 @@
     "rental_units_by_type": {
       "other_room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 409500,
+        "psf": 559,
+        "sales": 4
+      },
+      "4room": {
+        "price": 538250,
+        "psf": 544,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8788,6 +11165,7 @@
     "rental_units_by_type": {
       "other_room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8815,6 +11193,7 @@
     "rental_units_by_type": {
       "other_room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8846,6 +11225,7 @@
       "3room": 2,
       "other_room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8877,6 +11257,7 @@
       "3room": 4,
       "other_room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8902,6 +11283,18 @@
       "3room": 198,
       "4room": 20,
       "5room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 555,
+        "sales": 11
+      },
+      "4room": {
+        "price": 490000,
+        "psf": 495,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8930,6 +11323,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 596,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8954,6 +11354,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 530,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -8977,6 +11384,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 537000,
+        "psf": 542,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -9008,6 +11422,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 462944,
+        "psf": 532,
+        "sales": 4
+      },
+      "4room": {
+        "price": 576000,
+        "psf": 588,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9037,6 +11463,18 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 458000,
+        "psf": 538,
+        "sales": 3
+      },
+      "4room": {
+        "price": 540000,
+        "psf": 551,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9063,6 +11501,13 @@
       "4room": 26,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 442500,
+        "psf": 558,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9088,6 +11533,13 @@
       "3room": 124,
       "4room": 26,
       "exec": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 548,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -9116,6 +11568,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 575,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9143,6 +11602,18 @@
       "5room": 3,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 589,
+        "sales": 5
+      },
+      "4room": {
+        "price": 600000,
+        "psf": 613,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9167,6 +11638,13 @@
     "sold_units_by_type": {
       "3room": 132,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 495000,
+        "psf": 624,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9193,6 +11671,13 @@
       "3room": 132,
       "4room": 22
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 652,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9217,6 +11702,18 @@
     "sold_units_by_type": {
       "4room": 30,
       "5room": 115
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 992000,
+        "psf": 1024,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1188000,
+        "psf": 954,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -9243,6 +11740,18 @@
       "4room": 30,
       "5room": 115
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 998888,
+        "psf": 1031,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1222500,
+        "psf": 989,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9268,6 +11777,18 @@
       "4room": 30,
       "5room": 115
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 1020000,
+        "psf": 1053,
+        "sales": 3
+      },
+      "5room": {
+        "price": 1285000,
+        "psf": 1045,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9292,6 +11813,18 @@
     "sold_units_by_type": {
       "4room": 86,
       "5room": 57
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 985000,
+        "psf": 1006,
+        "sales": 9
+      },
+      "5room": {
+        "price": 1480000,
+        "psf": 1155,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9320,6 +11853,18 @@
       "4room": 90,
       "studio_apartment": 31
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 722888,
+        "psf": 988,
+        "sales": 8
+      },
+      "4room": {
+        "price": 960000,
+        "psf": 959,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9347,6 +11892,18 @@
       "4room": 87,
       "studio_apartment": 30
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 742000,
+        "psf": 1014,
+        "sales": 3
+      },
+      "4room": {
+        "price": 1030000,
+        "psf": 1029,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9371,6 +11928,18 @@
     "sold_units_by_type": {
       "3room": 62,
       "4room": 186
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 776500,
+        "psf": 1061,
+        "sales": 8
+      },
+      "4room": {
+        "price": 1080000,
+        "psf": 1079,
+        "sales": 16
+      }
     },
     "nearest_stations": [
       {
@@ -9397,6 +11966,18 @@
       "4room": 81,
       "5room": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 861688,
+        "psf": 880,
+        "sales": 5
+      },
+      "5room": {
+        "price": 1000000,
+        "psf": 845,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9421,6 +12002,18 @@
     "sold_units_by_type": {
       "4room": 81,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 770000,
+        "psf": 769,
+        "sales": 7
+      },
+      "5room": {
+        "price": 1008888,
+        "psf": 852,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9447,6 +12040,18 @@
       "4room": 81,
       "5room": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 846500,
+        "psf": 869,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1032500,
+        "psf": 872,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -9471,6 +12076,18 @@
     "sold_units_by_type": {
       "4room": 108,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 796944,
+        "psf": 819,
+        "sales": 4
+      },
+      "5room": {
+        "price": 1068888,
+        "psf": 903,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9497,6 +12114,18 @@
       "3room": 128,
       "4room": 22,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 568,
+        "sales": 4
+      },
+      "4room": {
+        "price": 554000,
+        "psf": 566,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9534,6 +12163,18 @@
       "5room": 1,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 580,
+        "sales": 3
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 531,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "lentor",
@@ -9570,6 +12211,13 @@
       "5room": 1,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 423000,
+        "psf": 580,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "lentor",
@@ -9605,6 +12253,23 @@
       "4room": 22,
       "5room": 1,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 596,
+        "sales": 2
+      },
+      "4room": {
+        "price": 575000,
+        "psf": 587,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1300000,
+        "psf": 741,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9650,6 +12315,18 @@
       "4room": 22,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 375000,
+        "psf": 520,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1350000,
+        "psf": 705,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "lentor",
@@ -9693,6 +12370,18 @@
       "3room": 108,
       "4room": 22,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 468000,
+        "psf": 537,
+        "sales": 3
+      },
+      "4room": {
+        "price": 526000,
+        "psf": 537,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9739,6 +12428,18 @@
       "5room": 1,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 553,
+        "sales": 5
+      },
+      "4room": {
+        "price": 500000,
+        "psf": 499,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "lentor",
@@ -9784,6 +12485,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 412500,
+        "psf": 544,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -9826,6 +12534,18 @@
     "sold_units_by_type": {
       "4room": 80,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 627500,
+        "psf": 546,
+        "sales": 2
+      },
+      "5room": {
+        "price": 880944,
+        "psf": 620,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9870,6 +12590,18 @@
       "3room": 196,
       "4room": 60,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 581,
+        "sales": 5
+      },
+      "4room": {
+        "price": 545000,
+        "psf": 544,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9916,6 +12648,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 541,
+        "sales": 5
+      },
+      "4room": {
+        "price": 518888,
+        "psf": 530,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -9957,6 +12701,13 @@
     "total_dwelling_units": 240,
     "sold_units_by_type": {
       "4room": 240
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 517500,
+        "psf": 528,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -10000,6 +12751,13 @@
     "sold_units_by_type": {
       "exec": 52
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1128000,
+        "psf": 676,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -10041,6 +12799,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "exec": 52
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1050000,
+        "psf": 655,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10084,6 +12849,7 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -10125,6 +12891,13 @@
     "total_dwelling_units": 50,
     "sold_units_by_type": {
       "exec": 50
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1072500,
+        "psf": 654,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10169,6 +12942,13 @@
       "4room": 30,
       "5room": 68
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 865000,
+        "psf": 612,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -10210,6 +12990,13 @@
     "total_dwelling_units": 75,
     "sold_units_by_type": {
       "5room": 75
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 945000,
+        "psf": 660,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10254,6 +13041,13 @@
       "4room": 50,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 726500,
+        "psf": 631,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "mayflower",
@@ -10297,6 +13091,18 @@
       "4room": 16,
       "5room": 94
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 548888,
+        "psf": 510,
+        "sales": 1
+      },
+      "5room": {
+        "price": 737500,
+        "psf": 566,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "lentor",
@@ -10333,6 +13139,18 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 432500,
+        "psf": 591,
+        "sales": 6
+      },
+      "4room": {
+        "price": 610888,
+        "psf": 617,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "lentor",
@@ -10366,6 +13184,13 @@
     "sold_units_by_type": {
       "4room": 16,
       "5room": 94
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 608888,
+        "psf": 566,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10411,6 +13236,13 @@
       "4room": 22,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470888,
+        "psf": 589,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "lentor",
@@ -10446,6 +13278,18 @@
       "4room": 24,
       "5room": 2,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 427500,
+        "psf": 584,
+        "sales": 6
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 549,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10492,6 +13336,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 568,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -10526,6 +13377,7 @@
     "rental_units_by_type": {
       "2room": 240
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "lentor",
@@ -10569,6 +13421,13 @@
       "4room": 44,
       "5room": 33
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 655000,
+        "psf": 558,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -10606,6 +13465,18 @@
     "rental_units_by_type": {
       "3room": 2,
       "other_room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 575,
+        "sales": 3
+      },
+      "4room": {
+        "price": 514000,
+        "psf": 483,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10652,6 +13523,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 382000,
+        "psf": 530,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -10697,6 +13575,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 593,
+        "sales": 15
+      }
+    },
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -10739,6 +13624,13 @@
     "sold_units_by_type": {
       "3room": 24,
       "4room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 485000,
+        "psf": 549,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10784,6 +13676,13 @@
       "4room": 33,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 463000,
+        "psf": 611,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -10816,6 +13715,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 582,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -10851,6 +13757,18 @@
       "3room": 117,
       "4room": 33,
       "exec": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 581,
+        "sales": 3
+      },
+      "4room": {
+        "price": 562500,
+        "psf": 568,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10894,6 +13812,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 580,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -10931,6 +13856,18 @@
     },
     "rental_units_by_type": {
       "3room": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 574,
+        "sales": 5
+      },
+      "4room": {
+        "price": 570888,
+        "psf": 576,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10974,6 +13911,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 603800,
+        "psf": 616,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -11008,6 +13952,13 @@
       "3room": 117,
       "4room": 33,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 598,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11050,6 +14001,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 572,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -11094,6 +14052,7 @@
     "rental_units_by_type": {
       "2room": 240
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -11136,6 +14095,13 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 752500,
+        "psf": 568,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11180,6 +14146,18 @@
       "3room": 162,
       "4room": 24,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 458000,
+        "psf": 551,
+        "sales": 7
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 539,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11226,6 +14204,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 551,
+        "sales": 5
+      },
+      "4room": {
+        "price": 568000,
+        "psf": 528,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -11269,6 +14259,7 @@
     "rental_units_by_type": {
       "2room": 352
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -11311,6 +14302,18 @@
     "sold_units_by_type": {
       "3room": 144,
       "4room": 48
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 545,
+        "sales": 3
+      },
+      "4room": {
+        "price": 631000,
+        "psf": 569,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11355,6 +14358,7 @@
     "rental_units_by_type": {
       "2room": 192
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -11397,6 +14401,18 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 594888,
+        "psf": 553,
+        "sales": 2
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 522,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11443,6 +14459,18 @@
       "5room": 5,
       "exec": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 487500,
+        "psf": 561,
+        "sales": 6
+      },
+      "4room": {
+        "price": 648000,
+        "psf": 608,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -11486,6 +14514,13 @@
       "2room": 43,
       "3room": 98,
       "studio_apartment": 115
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 705000,
+        "psf": 978,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -11531,6 +14566,7 @@
       "3room": 32,
       "4room": 61
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -11566,6 +14602,7 @@
       "3room": 21,
       "4room": 90
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -11601,6 +14638,7 @@
       "3room": 34,
       "4room": 84
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "yio-chu-kang",
@@ -11635,6 +14673,18 @@
       "4room": 96,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 859000,
+        "psf": 877,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1000000,
+        "psf": 845,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11659,6 +14709,18 @@
     "sold_units_by_type": {
       "4room": 96,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 900000,
+        "psf": 929,
+        "sales": 1
+      },
+      "5room": {
+        "price": 1035888,
+        "psf": 867,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11685,6 +14747,13 @@
       "4room": 24,
       "5room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 831500,
+        "psf": 909,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11709,6 +14778,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11732,6 +14802,13 @@
     "total_dwelling_units": 19,
     "sold_units_by_type": {
       "3room": 19
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 635,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11757,6 +14834,13 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 608,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11781,6 +14865,13 @@
     "sold_units_by_type": {
       "3room": 28
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 635,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11804,6 +14895,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 855000,
+        "psf": 679,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11832,6 +14930,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11856,6 +14955,13 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 750000,
+        "psf": 586,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11879,6 +14985,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "5room": 76
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 820000,
+        "psf": 640,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11913,6 +15026,13 @@
     "sold_units_by_type": {
       "3room": 28
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 622,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11937,6 +15057,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11961,6 +15082,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -11984,6 +15106,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 822388,
+        "psf": 642,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -12018,6 +15147,7 @@
     "sold_units_by_type": {
       "3room": 6
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -12063,6 +15193,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "ang-mo-kio",
@@ -12104,6 +15235,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 755944,
+        "psf": 590,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {

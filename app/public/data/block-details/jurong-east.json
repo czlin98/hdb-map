@@ -13,6 +13,18 @@
       "4room": 40,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 571,
+        "sales": 7
+      },
+      "5room": {
+        "price": 820000,
+        "psf": 560,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -49,6 +61,13 @@
       "4room": 22,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 587,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -82,6 +101,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 685000,
+        "psf": 530,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -117,6 +143,13 @@
     "sold_units_by_type": {
       "3room": 20
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 581,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -151,6 +184,13 @@
     "sold_units_by_type": {
       "4room": 98
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 556000,
+        "psf": 568,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -184,6 +224,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 542,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -220,6 +267,18 @@
       "5room": 25,
       "exec": 35
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 750000,
+        "psf": 516,
+        "sales": 1
+      },
+      "exec": {
+        "price": 999000,
+        "psf": 536,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -254,6 +313,13 @@
     "sold_units_by_type": {
       "4room": 98
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 537000,
+        "psf": 523,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -287,6 +353,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 503,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -324,6 +397,18 @@
       "4room": 18,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 421500,
+        "psf": 576,
+        "sales": 8
+      },
+      "4room": {
+        "price": 540000,
+        "psf": 534,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -357,6 +442,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 695000,
+        "psf": 538,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -392,6 +484,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 488000,
+        "psf": 504,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -425,6 +524,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 535,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -464,6 +570,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 531,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -500,6 +613,13 @@
       "4room": 19,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 589,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -534,6 +654,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 667500,
+        "psf": 517,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -558,6 +685,18 @@
     "sold_units_by_type": {
       "3room": 153,
       "4room": 153
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 488888,
+        "psf": 631,
+        "sales": 11
+      },
+      "4room": {
+        "price": 641944,
+        "psf": 648,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -584,6 +723,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 869000,
+        "psf": 657,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -608,6 +754,13 @@
     "total_dwelling_units": 12,
     "sold_units_by_type": {
       "3room": 12
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 410000,
+        "psf": 560,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -636,6 +789,18 @@
       "4room": 5,
       "5room": 72
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 397500,
+        "psf": 551,
+        "sales": 2
+      },
+      "5room": {
+        "price": 737000,
+        "psf": 566,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -661,6 +826,18 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 528444,
+        "psf": 506,
+        "sales": 4
+      },
+      "5room": {
+        "price": 703000,
+        "psf": 535,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -688,6 +865,13 @@
       "3room": 54,
       "4room": 36
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 407500,
+        "psf": 565,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -714,6 +898,13 @@
       "3room": 56,
       "4room": 28
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 414444,
+        "psf": 575,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -739,6 +930,18 @@
     "sold_units_by_type": {
       "3room": 56,
       "4room": 56
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 424444,
+        "psf": 589,
+        "sales": 6
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 518,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -767,6 +970,18 @@
       "4room": 42,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 596,
+        "sales": 2
+      },
+      "4room": {
+        "price": 525000,
+        "psf": 513,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -792,6 +1007,13 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 58
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 665500,
+        "psf": 505,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -828,6 +1050,18 @@
       "4room": 227,
       "5room": 75
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 657,
+        "sales": 12
+      },
+      "5room": {
+        "price": 744000,
+        "psf": 586,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -855,6 +1089,13 @@
       "4room": 36,
       "5room": 2,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 555,
+        "sales": 13
+      }
     },
     "nearest_stations": [
       {
@@ -891,6 +1132,18 @@
       "3room": 110,
       "4room": 50
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 416500,
+        "psf": 578,
+        "sales": 12
+      },
+      "4room": {
+        "price": 526000,
+        "psf": 520,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -925,6 +1178,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 542,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -958,6 +1218,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 725000,
+        "psf": 561,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -997,6 +1264,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 388500,
+        "psf": 535,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -1030,6 +1304,13 @@
     "total_dwelling_units": 15,
     "sold_units_by_type": {
       "3room": 15
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 434000,
+        "psf": 480,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1066,6 +1347,7 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1099,6 +1381,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "exec": 88
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 880000,
+        "psf": 564,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1134,6 +1423,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 518000,
+        "psf": 523,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1167,6 +1463,13 @@
     "total_dwelling_units": 12,
     "sold_units_by_type": {
       "3room": 12
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1202,6 +1505,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 527500,
+        "psf": 539,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1236,6 +1546,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 544,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1269,6 +1586,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 728000,
+        "psf": 573,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -1305,6 +1629,18 @@
       "4room": 226,
       "5room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 621,
+        "sales": 7
+      },
+      "5room": {
+        "price": 860000,
+        "psf": 677,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -1329,6 +1665,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 512,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1364,6 +1707,13 @@
     "sold_units_by_type": {
       "3room": 15
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 580,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1397,6 +1747,13 @@
     "total_dwelling_units": 90,
     "sold_units_by_type": {
       "4room": 90
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 548888,
+        "psf": 560,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -1433,6 +1790,13 @@
       "3room": 8,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 548,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1457,6 +1821,7 @@
     "sold_units_by_type": {
       "4room": 24
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1481,6 +1846,13 @@
     "sold_units_by_type": {
       "5room": 31,
       "exec": 32
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 721500,
+        "psf": 497,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1516,6 +1888,13 @@
     "sold_units_by_type": {
       "4room": 88
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560500,
+        "psf": 572,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1541,6 +1920,7 @@
       "3room": 10,
       "4room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1568,6 +1948,18 @@
       "5room": 3,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 596,
+        "sales": 3
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 549,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1592,6 +1984,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 693500,
+        "psf": 537,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1615,6 +2014,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 685000,
+        "psf": 530,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1641,6 +2047,18 @@
       "4room": 65,
       "5room": 46
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 511250,
+        "psf": 556,
+        "sales": 2
+      },
+      "5room": {
+        "price": 710000,
+        "psf": 541,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1665,6 +2083,13 @@
     "sold_units_by_type": {
       "3room": 132,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1702,6 +2127,23 @@
       "3room": 114,
       "4room": 36
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 352500,
+        "psf": 697,
+        "sales": 6
+      },
+      "3room": {
+        "price": 516250,
+        "psf": 666,
+        "sales": 8
+      },
+      "4room": {
+        "price": 637500,
+        "psf": 681,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -1726,6 +2168,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 645000,
+        "psf": 499,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1763,6 +2212,18 @@
       "4room": 22,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 410500,
+        "psf": 542,
+        "sales": 8
+      },
+      "4room": {
+        "price": 488000,
+        "psf": 498,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -1799,6 +2260,13 @@
       "4room": 36,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 538,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -1833,6 +2301,18 @@
     "sold_units_by_type": {
       "3room": 70,
       "4room": 14
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 569,
+        "sales": 3
+      },
+      "4room": {
+        "price": 545000,
+        "psf": 539,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1869,6 +2349,13 @@
       "4room": 12,
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 623000,
+        "psf": 467,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -1903,6 +2390,7 @@
     "sold_units_by_type": {
       "3room": 15
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -1936,6 +2424,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 507500,
+        "psf": 513,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1971,6 +2466,7 @@
     "sold_units_by_type": {
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2004,6 +2500,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 682500,
+        "psf": 528,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2039,6 +2542,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 669500,
+        "psf": 518,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2073,6 +2583,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 460,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2098,6 +2615,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 68
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 627500,
+        "psf": 482,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2132,6 +2656,13 @@
     "total_dwelling_units": 63,
     "sold_units_by_type": {
       "3room": 63
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 558000,
+        "psf": 762,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2169,6 +2700,7 @@
       "1room": 81,
       "2room": 81
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2196,6 +2728,13 @@
       "4room": 24,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 581,
+        "sales": 12
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2221,6 +2760,7 @@
     "sold_units_by_type": {
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2246,6 +2786,13 @@
     "sold_units_by_type": {
       "3room": 88,
       "4room": 44
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 486,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2285,6 +2832,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 523,
+        "sales": 5
+      },
+      "4room": {
+        "price": 548444,
+        "psf": 528,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2321,6 +2880,18 @@
       "4room": 36,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 546,
+        "sales": 1
+      },
+      "4room": {
+        "price": 510000,
+        "psf": 510,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2355,6 +2926,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 474,
+        "sales": 1
+      },
+      "5room": {
+        "price": 633000,
+        "psf": 470,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2396,6 +2979,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 392500,
+        "psf": 523,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2430,6 +3020,18 @@
     "sold_units_by_type": {
       "3room": 112,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 544,
+        "sales": 3
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 499,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2466,6 +3068,18 @@
       "3room": 80,
       "4room": 22
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 404000,
+        "psf": 560,
+        "sales": 6
+      },
+      "4room": {
+        "price": 458000,
+        "psf": 434,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2500,6 +3114,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 483,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2525,6 +3146,13 @@
     "sold_units_by_type": {
       "3room": 88,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 407500,
+        "psf": 565,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -2560,6 +3188,13 @@
     "sold_units_by_type": {
       "4room": 112
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 516,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2586,6 +3221,13 @@
     },
     "rental_units_by_type": {
       "3room": 15
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 545,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2614,6 +3256,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 431500,
+        "psf": 536,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2641,6 +3290,7 @@
     "rental_units_by_type": {
       "3room": 5
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2670,6 +3320,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 414000,
+        "psf": 563,
+        "sales": 12
+      },
+      "4room": {
+        "price": 486444,
+        "psf": 465,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2694,6 +3356,13 @@
     "sold_units_by_type": {
       "4room": 20,
       "5room": 100
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 630000,
+        "psf": 484,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2720,6 +3389,7 @@
       "3room": 10,
       "4room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2744,6 +3414,13 @@
     "sold_units_by_type": {
       "4room": 16,
       "5room": 74
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 630000,
+        "psf": 475,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2771,6 +3448,18 @@
       "4room": 64,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 519,
+        "sales": 3
+      },
+      "4room": {
+        "price": 484000,
+        "psf": 481,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2796,6 +3485,7 @@
       "3room": 13,
       "4room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2820,6 +3510,18 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 68
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 460000,
+        "psf": 436,
+        "sales": 1
+      },
+      "5room": {
+        "price": 668000,
+        "psf": 493,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2857,6 +3559,23 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 533,
+        "sales": 8
+      },
+      "4room": {
+        "price": 498000,
+        "psf": 487,
+        "sales": 1
+      },
+      "5room": {
+        "price": 927777,
+        "psf": 634,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -2891,6 +3610,18 @@
       "4room": 45,
       "5room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 664000,
+        "psf": 611,
+        "sales": 2
+      },
+      "5room": {
+        "price": 800444,
+        "psf": 615,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2924,6 +3655,13 @@
     "total_dwelling_units": 86,
     "sold_units_by_type": {
       "4room": 86
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 552,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2960,6 +3698,18 @@
       "4room": 45,
       "5room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 616,
+        "sales": 3
+      },
+      "5room": {
+        "price": 767500,
+        "psf": 589,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -2994,6 +3744,13 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 15
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 556,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -3030,6 +3787,18 @@
       "4room": 45,
       "5room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 646500,
+        "psf": 601,
+        "sales": 2
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 596,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-batok",
@@ -3064,6 +3833,18 @@
     "sold_units_by_type": {
       "4room": 37,
       "5room": 74
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 695000,
+        "psf": 646,
+        "sales": 1
+      },
+      "5room": {
+        "price": 722500,
+        "psf": 557,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3100,6 +3881,18 @@
       "4room": 37,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 710000,
+        "psf": 657,
+        "sales": 2
+      },
+      "5room": {
+        "price": 725500,
+        "psf": 562,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-batok",
@@ -3135,6 +3928,18 @@
       "4room": 45,
       "5room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 646944,
+        "psf": 601,
+        "sales": 2
+      },
+      "5room": {
+        "price": 782888,
+        "psf": 601,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-batok",
@@ -3169,6 +3974,13 @@
     "sold_units_by_type": {
       "4room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 623500,
+        "psf": 571,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-batok",
@@ -3193,6 +4005,13 @@
     "sold_units_by_type": {
       "4room": 98
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 522,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-batok",
@@ -3216,6 +4035,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "4room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 571500,
+        "psf": 590,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3242,6 +4068,18 @@
       "4room": 37,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 582,
+        "sales": 2
+      },
+      "5room": {
+        "price": 808444,
+        "psf": 623,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-batok",
@@ -3266,6 +4104,18 @@
     "sold_units_by_type": {
       "4room": 37,
       "5room": 74
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 645000,
+        "psf": 596,
+        "sales": 2
+      },
+      "5room": {
+        "price": 792888,
+        "psf": 614,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3302,6 +4152,18 @@
       "4room": 37,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 646944,
+        "psf": 598,
+        "sales": 2
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 568,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-batok",
@@ -3337,6 +4199,18 @@
       "4room": 37,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 651944,
+        "psf": 606,
+        "sales": 2
+      },
+      "5room": {
+        "price": 818000,
+        "psf": 633,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "bukit-batok",
@@ -3370,6 +4244,13 @@
     "total_dwelling_units": 95,
     "sold_units_by_type": {
       "4room": 95
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600944,
+        "psf": 617,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3406,6 +4287,18 @@
       "4room": 37,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 690000,
+        "psf": 641,
+        "sales": 1
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 568,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3440,6 +4333,13 @@
     "sold_units_by_type": {
       "4room": 95
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 572888,
+        "psf": 591,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3464,6 +4364,13 @@
     "total_dwelling_units": 100,
     "sold_units_by_type": {
       "4room": 100
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 601500,
+        "psf": 621,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3491,6 +4398,18 @@
       "4room": 37,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 675000,
+        "psf": 621,
+        "sales": 3
+      },
+      "5room": {
+        "price": 775000,
+        "psf": 595,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3516,6 +4435,13 @@
     "sold_units_by_type": {
       "5room": 2,
       "exec": 111
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1034000,
+        "psf": 671,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -3543,6 +4469,18 @@
       "4room": 69,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 565,
+        "sales": 1
+      },
+      "5room": {
+        "price": 765000,
+        "psf": 578,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3567,6 +4505,13 @@
     "total_dwelling_units": 68,
     "sold_units_by_type": {
       "exec": 68
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1028000,
+        "psf": 659,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3594,6 +4539,18 @@
       "5room": 2,
       "exec": 111
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 553,
+        "sales": 1
+      },
+      "exec": {
+        "price": 1075000,
+        "psf": 706,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3619,6 +4576,18 @@
     "sold_units_by_type": {
       "4room": 37,
       "5room": 74
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 678000,
+        "psf": 606,
+        "sales": 1
+      },
+      "5room": {
+        "price": 820000,
+        "psf": 619,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3646,6 +4615,13 @@
       "5room": 2,
       "exec": 111
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1105000,
+        "psf": 726,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3671,6 +4647,13 @@
     "sold_units_by_type": {
       "5room": 2,
       "exec": 111
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1031000,
+        "psf": 665,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3698,6 +4681,18 @@
       "4room": 37,
       "5room": 74
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 595,
+        "sales": 3
+      },
+      "5room": {
+        "price": 755000,
+        "psf": 570,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3723,6 +4718,13 @@
     "sold_units_by_type": {
       "5room": 2,
       "exec": 111
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 992888,
+        "psf": 645,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3750,6 +4752,13 @@
       "5room": 2,
       "exec": 111
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1022500,
+        "psf": 662,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3775,6 +4784,13 @@
     "sold_units_by_type": {
       "exec": 111
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 988888,
+        "psf": 638,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3799,6 +4815,13 @@
     "total_dwelling_units": 68,
     "sold_units_by_type": {
       "exec": 68
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1018000,
+        "psf": 652,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3826,6 +4849,18 @@
       "4room": 45,
       "5room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 694444,
+        "psf": 620,
+        "sales": 2
+      },
+      "5room": {
+        "price": 850000,
+        "psf": 641,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3852,6 +4887,18 @@
       "4room": 42,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 598888,
+        "psf": 556,
+        "sales": 1
+      },
+      "5room": {
+        "price": 777500,
+        "psf": 595,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3876,6 +4923,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "exec": 80
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 988888,
+        "psf": 647,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3903,6 +4957,18 @@
       "4room": 45,
       "5room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 684500,
+        "psf": 611,
+        "sales": 2
+      },
+      "5room": {
+        "price": 852500,
+        "psf": 644,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3928,6 +4994,18 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 668888,
+        "psf": 621,
+        "sales": 1
+      },
+      "5room": {
+        "price": 778888,
+        "psf": 598,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3955,6 +5033,7 @@
       "2room": 56,
       "3room": 14
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -3982,6 +5061,7 @@
       "3room": 48,
       "4room": 132
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -4018,6 +5098,7 @@
       "3room": 23,
       "4room": 108
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -4052,6 +5133,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 460000,
+        "psf": 432,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -4080,6 +5168,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 539,
+        "sales": 7
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 514,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4105,6 +5205,13 @@
       "3room": 185,
       "4room": 21,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 392500,
+        "psf": 509,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4133,6 +5240,13 @@
       "5room": 1,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 399000,
+        "psf": 550,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4159,6 +5273,18 @@
       "4room": 33,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 392000,
+        "psf": 538,
+        "sales": 7
+      },
+      "4room": {
+        "price": 485000,
+        "psf": 479,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4183,6 +5309,13 @@
     "sold_units_by_type": {
       "4room": 20,
       "5room": 112
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 603000,
+        "psf": 463,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4211,6 +5344,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 386500,
+        "psf": 505,
+        "sales": 10
+      },
+      "4room": {
+        "price": 455250,
+        "psf": 450,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4235,6 +5380,18 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 548888,
+        "psf": 495,
+        "sales": 1
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 496,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4262,6 +5419,18 @@
       "4room": 75,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 502,
+        "sales": 5
+      },
+      "4room": {
+        "price": 570000,
+        "psf": 477,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4287,6 +5456,7 @@
       "4room": 24,
       "5room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4310,6 +5480,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 463500,
+        "psf": 435,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4337,6 +5514,13 @@
       "4room": 72,
       "5room": 48
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 620000,
+        "psf": 427,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4361,6 +5545,18 @@
     "sold_units_by_type": {
       "4room": 57,
       "5room": 39
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538000,
+        "psf": 481,
+        "sales": 3
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 450,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4387,6 +5583,13 @@
       "4room": 78,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 509000,
+        "psf": 453,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4411,6 +5614,18 @@
     "sold_units_by_type": {
       "3room": 54,
       "4room": 36
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 412888,
+        "psf": 518,
+        "sales": 6
+      },
+      "4room": {
+        "price": 565000,
+        "psf": 505,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4437,6 +5652,13 @@
       "4room": 69,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4461,6 +5683,13 @@
     "sold_units_by_type": {
       "3room": 60,
       "4room": 84
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 527,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4487,6 +5716,18 @@
       "4room": 114,
       "5room": 63
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 559000,
+        "psf": 470,
+        "sales": 6
+      },
+      "5room": {
+        "price": 663500,
+        "psf": 457,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4511,6 +5752,13 @@
     "sold_units_by_type": {
       "4room": 108,
       "5room": 54
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 666900,
+        "psf": 464,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4537,6 +5785,7 @@
       "3room": 17,
       "4room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4562,6 +5811,7 @@
       "2room": 62,
       "studio_apartment": 81
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4586,6 +5836,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4609,6 +5866,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 475000,
+        "psf": 446,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4636,6 +5900,18 @@
       "4room": 72,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 503,
+        "sales": 1
+      },
+      "5room": {
+        "price": 670000,
+        "psf": 461,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4661,6 +5937,18 @@
       "3room": 54,
       "4room": 36
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 527,
+        "sales": 1
+      },
+      "4room": {
+        "price": 540000,
+        "psf": 482,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4685,6 +5973,13 @@
     "sold_units_by_type": {
       "4room": 24,
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 625500,
+        "psf": 480,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4719,6 +6014,13 @@
     "sold_units_by_type": {
       "exec": 80
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 820000,
+        "psf": 511,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4751,6 +6053,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 780000,
+        "psf": 486,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4786,6 +6095,18 @@
       "4room": 57,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 543000,
+        "psf": 485,
+        "sales": 6
+      },
+      "5room": {
+        "price": 685000,
+        "psf": 478,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4809,6 +6130,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 780000,
+        "psf": 506,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4843,6 +6171,7 @@
     "sold_units_by_type": {
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4866,6 +6195,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 821444,
+        "psf": 519,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4901,6 +6237,18 @@
       "4room": 54,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 541444,
+        "psf": 479,
+        "sales": 2
+      },
+      "5room": {
+        "price": 668000,
+        "psf": 460,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4927,6 +6275,18 @@
       "4room": 48,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 417500,
+        "psf": 524,
+        "sales": 2
+      },
+      "4room": {
+        "price": 536000,
+        "psf": 479,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -4951,6 +6311,13 @@
     "sold_units_by_type": {
       "3room": 100,
       "5room": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 366500,
+        "psf": 451,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4981,6 +6348,18 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 409000,
+        "psf": 513,
+        "sales": 8
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5005,6 +6384,18 @@
     "sold_units_by_type": {
       "4room": 28,
       "5room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 499000,
+        "psf": 446,
+        "sales": 1
+      },
+      "5room": {
+        "price": 645000,
+        "psf": 452,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5031,6 +6422,18 @@
       "4room": 76,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 516500,
+        "psf": 453,
+        "sales": 2
+      },
+      "5room": {
+        "price": 661000,
+        "psf": 457,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5055,6 +6458,7 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5078,6 +6482,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "exec": 24
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 850000,
+        "psf": 530,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5103,6 +6514,13 @@
     "sold_units_by_type": {
       "exec": 16
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 777200,
+        "psf": 475,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5126,6 +6544,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 830000,
+        "psf": 516,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5151,6 +6576,13 @@
     "sold_units_by_type": {
       "exec": 84
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 795000,
+        "psf": 499,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5174,6 +6606,13 @@
     "total_dwelling_units": 18,
     "sold_units_by_type": {
       "4room": 18
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 469,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5200,6 +6639,13 @@
       "3room": 72,
       "4room": 48
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 552,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5224,6 +6670,13 @@
     "sold_units_by_type": {
       "3room": 100,
       "5room": 6
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 354000,
+        "psf": 444,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -5250,6 +6703,13 @@
     "sold_units_by_type": {
       "5room": 84
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 828000,
+        "psf": 549,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5274,6 +6734,18 @@
     "sold_units_by_type": {
       "3room": 72,
       "4room": 48
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 527,
+        "sales": 5
+      },
+      "4room": {
+        "price": 544000,
+        "psf": 486,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5302,6 +6774,7 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5326,6 +6799,7 @@
     "sold_units_by_type": {
       "3room": 13
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5350,6 +6824,7 @@
     "sold_units_by_type": {
       "3room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5383,6 +6858,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5406,6 +6882,13 @@
     "total_dwelling_units": 14,
     "sold_units_by_type": {
       "3room": 14
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 527,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5432,6 +6915,18 @@
       "3room": 104,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 367500,
+        "psf": 455,
+        "sales": 6
+      },
+      "5room": {
+        "price": 568000,
+        "psf": 403,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -5457,6 +6952,7 @@
     "sold_units_by_type": {
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5481,6 +6977,7 @@
     "sold_units_by_type": {
       "3room": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5515,6 +7012,13 @@
       "3room": 96,
       "5room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 350500,
+        "psf": 439,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -5539,6 +7043,13 @@
     "total_dwelling_units": 40,
     "sold_units_by_type": {
       "3room": 40
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 326000,
+        "psf": 444,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5566,6 +7077,18 @@
       "2room": 90,
       "3room": 105
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 348500,
+        "psf": 737,
+        "sales": 6
+      },
+      "3room": {
+        "price": 493000,
+        "psf": 716,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5590,6 +7113,18 @@
     "sold_units_by_type": {
       "2room": 120,
       "3room": 90
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 349000,
+        "psf": 737,
+        "sales": 9
+      },
+      "3room": {
+        "price": 466500,
+        "psf": 677,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -5617,6 +7152,7 @@
       "1room": 176,
       "2room": 55
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5643,6 +7179,7 @@
       "1room": 176,
       "2room": 55
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "chinese-garden",
@@ -5666,6 +7203,13 @@
     "total_dwelling_units": 40,
     "sold_units_by_type": {
       "3room": 40
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 312000,
+        "psf": 433,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5691,6 +7235,13 @@
     "total_dwelling_units": 40,
     "sold_units_by_type": {
       "3room": 40
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 332500,
+        "psf": 461,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5718,6 +7269,13 @@
       "3room": 94,
       "5room": 9
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 433,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -5742,6 +7300,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 615000,
+        "psf": 488,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5768,6 +7333,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 456000,
+        "psf": 437,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -5792,6 +7364,13 @@
     "total_dwelling_units": 112,
     "sold_units_by_type": {
       "5room": 112
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 584000,
+        "psf": 456,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5818,6 +7397,13 @@
     "sold_units_by_type": {
       "5room": 112
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 495000,
+        "psf": 442,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -5842,6 +7428,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 575000,
+        "psf": 457,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5868,6 +7461,13 @@
     "sold_units_by_type": {
       "5room": 112
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 501944,
+        "psf": 418,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -5892,6 +7492,13 @@
     "total_dwelling_units": 112,
     "sold_units_by_type": {
       "5room": 112
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 481500,
+        "psf": 430,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5918,6 +7525,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 468500,
+        "psf": 449,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -5943,6 +7557,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 475000,
+        "psf": 455,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -5967,6 +7588,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 465000,
+        "psf": 436,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5994,6 +7622,13 @@
       "3room": 162,
       "5room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 352500,
+        "psf": 455,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6019,6 +7654,13 @@
     "sold_units_by_type": {
       "3room": 162,
       "5room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 363000,
+        "psf": 468,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6046,6 +7688,13 @@
       "3room": 158,
       "5room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 368000,
+        "psf": 475,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6071,6 +7720,13 @@
     "sold_units_by_type": {
       "5room": 96
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 600000,
+        "psf": 476,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6095,6 +7751,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 483000,
+        "psf": 450,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6124,6 +7787,13 @@
     "rental_units_by_type": {
       "3room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 446,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6148,6 +7818,13 @@
     "total_dwelling_units": 30,
     "sold_units_by_type": {
       "3room": 30
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 345000,
+        "psf": 433,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -6175,6 +7852,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 478,
+        "sales": 1
+      },
+      "4room": {
+        "price": 472000,
+        "psf": 472,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6201,6 +7890,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 519,
+        "sales": 3
+      },
+      "4room": {
+        "price": 507500,
+        "psf": 507,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6226,6 +7927,13 @@
     "sold_units_by_type": {
       "exec": 22
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 800000,
+        "psf": 489,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6250,6 +7958,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "exec": 24
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 815000,
+        "psf": 515,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6277,6 +7992,13 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 375000,
+        "psf": 512,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6302,6 +8024,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 370000,
+        "psf": 506,
+        "sales": 3
+      },
+      "4room": {
+        "price": 472000,
+        "psf": 472,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6329,6 +8063,7 @@
       "3room": 10,
       "4room": 5
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6354,6 +8089,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 752778,
+        "psf": 479,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6378,6 +8120,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 768888,
+        "psf": 489,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6405,6 +8154,18 @@
       "4room": 82,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 457500,
+        "psf": 512,
+        "sales": 6
+      },
+      "5room": {
+        "price": 585000,
+        "psf": 449,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6430,6 +8191,18 @@
     "sold_units_by_type": {
       "4room": 78,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 490000,
+        "psf": 492,
+        "sales": 4
+      },
+      "5room": {
+        "price": 571000,
+        "psf": 438,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6457,6 +8230,13 @@
       "3room": 18,
       "4room": 13
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 355000,
+        "psf": 515,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6483,6 +8263,18 @@
       "3room": 74,
       "4room": 111
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 472044,
+        "psf": 655,
+        "sales": 2
+      },
+      "4room": {
+        "price": 658000,
+        "psf": 664,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6507,6 +8299,13 @@
     "total_dwelling_units": 148,
     "sold_units_by_type": {
       "4room": 148
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 606,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -6534,6 +8333,18 @@
       "3room": 111,
       "4room": 74
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 502500,
+        "psf": 697,
+        "sales": 14
+      },
+      "4room": {
+        "price": 669944,
+        "psf": 677,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6559,6 +8370,13 @@
     "sold_units_by_type": {
       "4room": 62,
       "5room": 83
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 507559,
+        "psf": 535,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6586,6 +8404,13 @@
       "4room": 96,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 608888,
+        "psf": 629,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6611,6 +8436,18 @@
     "sold_units_by_type": {
       "4room": 26,
       "5room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 568,
+        "sales": 1
+      },
+      "5room": {
+        "price": 720000,
+        "psf": 582,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -6638,6 +8475,18 @@
       "4room": 98,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 585,
+        "sales": 4
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 591,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "jurong-east",
@@ -6663,6 +8512,18 @@
     "sold_units_by_type": {
       "4room": 96,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 513944,
+        "psf": 531,
+        "sales": 4
+      },
+      "5room": {
+        "price": 623000,
+        "psf": 526,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {

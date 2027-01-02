@@ -12,6 +12,18 @@
       "3room": 200,
       "5room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 350000,
+        "psf": 520,
+        "sales": 7
+      },
+      "5room": {
+        "price": 735000,
+        "psf": 579,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -45,6 +57,13 @@
     "sold_units_by_type": {
       "4room": 108
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 514,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -69,6 +88,18 @@
     "sold_units_by_type": {
       "3room": 19,
       "4room": 71
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 458000,
+        "psf": 553,
+        "sales": 1
+      },
+      "4room": {
+        "price": 600000,
+        "psf": 541,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -95,6 +126,13 @@
       "4room": 30,
       "5room": 51
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 680000,
+        "psf": 468,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -119,6 +157,7 @@
     "sold_units_by_type": {
       "3room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -147,6 +186,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 533,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -171,6 +217,13 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 4
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 454000,
+        "psf": 572,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -197,6 +250,13 @@
       "3room": 103,
       "4room": 19,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 589,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -225,6 +285,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 552,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -250,6 +317,13 @@
       "3room": 9,
       "4room": 9,
       "5room": 24
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 1010000,
+        "psf": 667,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -277,6 +351,18 @@
       "4room": 20,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 458000,
+        "psf": 617,
+        "sales": 5
+      },
+      "4room": {
+        "price": 548888,
+        "psf": 560,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -301,6 +387,18 @@
     "sold_units_by_type": {
       "3room": 110,
       "4room": 38
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 602,
+        "sales": 5
+      },
+      "4room": {
+        "price": 577500,
+        "psf": 562,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -327,6 +425,13 @@
       "3room": 116,
       "4room": 32,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425250,
+        "psf": 588,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -355,6 +460,18 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 569,
+        "sales": 9
+      },
+      "4room": {
+        "price": 507500,
+        "psf": 518,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -381,6 +498,18 @@
       "4room": 24,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 551,
+        "sales": 5
+      },
+      "4room": {
+        "price": 498888,
+        "psf": 509,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -404,6 +533,13 @@
     "total_dwelling_units": 18,
     "sold_units_by_type": {
       "3room": 18
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 380000,
+        "psf": 527,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -429,6 +565,7 @@
     "sold_units_by_type": {
       "3room": 15
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -454,6 +591,18 @@
       "3room": 98,
       "4room": 20,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 624,
+        "sales": 5
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 592,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -481,6 +630,13 @@
       "4room": 9,
       "5room": 16
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 952500,
+        "psf": 655,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -506,6 +662,7 @@
       "3room": 21,
       "4room": 2
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -532,6 +689,18 @@
       "4room": 9,
       "5room": 32
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 480000,
+        "psf": 557,
+        "sales": 3
+      },
+      "5room": {
+        "price": 905000,
+        "psf": 614,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -556,6 +725,18 @@
     "sold_units_by_type": {
       "3room": 109,
       "4room": 18
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 471000,
+        "psf": 544,
+        "sales": 4
+      },
+      "4room": {
+        "price": 570000,
+        "psf": 582,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -583,6 +764,13 @@
       "4room": 20,
       "exec": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 468000,
+        "psf": 530,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -607,6 +795,13 @@
     "sold_units_by_type": {
       "3room": 132,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 456750,
+        "psf": 633,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -634,6 +829,13 @@
       "4room": 7,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 598,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -659,6 +861,13 @@
       "3room": 21,
       "4room": 3
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 586,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -682,6 +891,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 920000,
+        "psf": 576,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -709,6 +925,23 @@
       "4room": 115,
       "5room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 565,
+        "sales": 2
+      },
+      "4room": {
+        "price": 628888,
+        "psf": 556,
+        "sales": 1
+      },
+      "5room": {
+        "price": 794444,
+        "psf": 559,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -732,6 +965,13 @@
     "total_dwelling_units": 104,
     "sold_units_by_type": {
       "4room": 104
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 510,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -757,6 +997,7 @@
     "sold_units_by_type": {
       "5room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -780,6 +1021,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 890000,
+        "psf": 548,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -806,6 +1054,18 @@
       "4room": 130,
       "5room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 473,
+        "sales": 3
+      },
+      "5room": {
+        "price": 874000,
+        "psf": 576,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -829,6 +1089,13 @@
     "total_dwelling_units": 103,
     "sold_units_by_type": {
       "4room": 103
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 546,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -856,6 +1123,18 @@
       "4room": 112,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 621000,
+        "psf": 527,
+        "sales": 6
+      },
+      "5room": {
+        "price": 725888,
+        "psf": 511,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "bartley",
@@ -880,6 +1159,7 @@
     "sold_units_by_type": {
       "5room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -904,6 +1184,13 @@
     "sold_units_by_type": {
       "4room": 124,
       "5room": 8
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 491,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -930,6 +1217,18 @@
       "4room": 96,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 541,
+        "sales": 6
+      },
+      "5room": {
+        "price": 900000,
+        "psf": 633,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -954,6 +1253,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 594000,
+        "psf": 524,
+        "sales": 2
+      },
+      "5room": {
+        "price": 761944,
+        "psf": 536,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -980,6 +1291,18 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 555,
+        "sales": 1
+      },
+      "5room": {
+        "price": 732000,
+        "psf": 519,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1003,6 +1326,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "exec": 80
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 935000,
+        "psf": 594,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -1030,6 +1360,23 @@
       "4room": 108,
       "5room": 12
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 560,
+        "sales": 1
+      },
+      "4room": {
+        "price": 612500,
+        "psf": 527,
+        "sales": 2
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 521,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1054,6 +1401,13 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 12
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 568444,
+        "psf": 489,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1089,6 +1443,13 @@
     "sold_units_by_type": {
       "exec": 80
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 957500,
+        "psf": 590,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1113,6 +1474,13 @@
     "sold_units_by_type": {
       "exec": 80
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 979400,
+        "psf": 610,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1136,6 +1504,13 @@
     "total_dwelling_units": 180,
     "sold_units_by_type": {
       "4room": 180
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 430000,
+        "psf": 487,
+        "sales": 14
+      }
     },
     "nearest_stations": [
       {
@@ -1170,6 +1545,18 @@
     "sold_units_by_type": {
       "3room": 103,
       "4room": 41
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 443000,
+        "psf": 614,
+        "sales": 3
+      },
+      "4room": {
+        "price": 580444,
+        "psf": 571,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1214,6 +1601,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 520000,
+        "psf": 531,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1249,6 +1643,18 @@
       "4room": 12,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 626000,
+        "psf": 593,
+        "sales": 1
+      },
+      "5room": {
+        "price": 644444,
+        "psf": 485,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1283,6 +1689,7 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1317,6 +1724,13 @@
     "sold_units_by_type": {
       "4room": 75,
       "5room": 28
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 705000,
+        "psf": 636,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1362,6 +1776,18 @@
       "4room": 78,
       "5room": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 714000,
+        "psf": 644,
+        "sales": 2
+      },
+      "5room": {
+        "price": 818000,
+        "psf": 618,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1396,6 +1822,13 @@
     "sold_units_by_type": {
       "5room": 76
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 640000,
+        "psf": 495,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1429,6 +1862,13 @@
     "sold_units_by_type": {
       "4room": 36,
       "5room": 44
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 760000,
+        "psf": 579,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1465,6 +1905,13 @@
       "4room": 115,
       "5room": 34
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 708888,
+        "psf": 639,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "serangoon",
@@ -1489,6 +1936,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 606,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -1515,6 +1969,13 @@
       "4room": 93,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 631250,
+        "psf": 581,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1539,6 +2000,18 @@
     "sold_units_by_type": {
       "4room": 93,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 628444,
+        "psf": 578,
+        "sales": 2
+      },
+      "5room": {
+        "price": 794000,
+        "psf": 600,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1565,6 +2038,13 @@
       "4room": 70,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 649444,
+        "psf": 600,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1590,6 +2070,18 @@
       "4room": 97,
       "5room": 26
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 690000,
+        "psf": 628,
+        "sales": 3
+      },
+      "5room": {
+        "price": 790000,
+        "psf": 607,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1614,6 +2106,18 @@
     "sold_units_by_type": {
       "3room": 110,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 541,
+        "sales": 3
+      },
+      "4room": {
+        "price": 520000,
+        "psf": 493,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -1649,6 +2153,13 @@
       "4room": 39,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 619000,
+        "psf": 569,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1673,6 +2184,13 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 52
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 799000,
+        "psf": 608,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1699,6 +2217,18 @@
       "4room": 90,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 637500,
+        "psf": 586,
+        "sales": 4
+      },
+      "5room": {
+        "price": 770000,
+        "psf": 591,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1723,6 +2253,18 @@
     "sold_units_by_type": {
       "4room": 65,
       "5room": 26
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 551,
+        "sales": 3
+      },
+      "5room": {
+        "price": 750000,
+        "psf": 571,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -1750,6 +2292,13 @@
       "3room": 70,
       "studio_apartment": 64
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 490000,
+        "psf": 690,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -1775,6 +2324,13 @@
       "2room": 24,
       "3room": 70,
       "studio_apartment": 72
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 508000,
+        "psf": 715,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -1802,6 +2358,7 @@
       "1room": 99,
       "2room": 110
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -1828,6 +2385,7 @@
       "1room": 99,
       "2room": 109
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -1853,6 +2411,7 @@
       "4room": 44,
       "5room": 65
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -1878,6 +2437,7 @@
       "4room": 43,
       "5room": 65
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -1903,6 +2463,7 @@
       "4room": 54,
       "5room": 32
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -1928,6 +2489,7 @@
       "4room": 65,
       "5room": 22
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -1954,6 +2516,7 @@
       "3room": 11,
       "4room": 21
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -1980,6 +2543,7 @@
       "3room": 11,
       "4room": 21
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2006,6 +2570,7 @@
       "4room": 59,
       "5room": 35
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2032,6 +2597,7 @@
       "3room": 22,
       "4room": 11
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2058,6 +2624,7 @@
       "4room": 55,
       "5room": 32
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2084,6 +2651,7 @@
       "4room": 60,
       "5room": 35
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2107,6 +2675,13 @@
     "total_dwelling_units": 132,
     "sold_units_by_type": {
       "4room": 132
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 505,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2142,6 +2717,7 @@
       "4room": 44,
       "5room": 33
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2167,6 +2743,7 @@
       "4room": 44,
       "5room": 33
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2192,6 +2769,7 @@
       "4room": 42,
       "5room": 32
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2217,6 +2795,7 @@
       "4room": 42,
       "5room": 30
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "bartley",
@@ -2241,6 +2820,18 @@
     "sold_units_by_type": {
       "3room": 110,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 522,
+        "sales": 3
+      },
+      "4room": {
+        "price": 495000,
+        "psf": 469,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2279,6 +2870,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 352000,
+        "psf": 551,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -2313,6 +2911,18 @@
       "3room": 110,
       "4room": 22
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 528,
+        "sales": 7
+      },
+      "4room": {
+        "price": 505000,
+        "psf": 479,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2346,6 +2956,7 @@
     "sold_units_by_type": {
       "3room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2372,6 +2983,18 @@
       "4room": 22,
       "5room": 1,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 541,
+        "sales": 1
+      },
+      "4room": {
+        "price": 505000,
+        "psf": 479,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2408,6 +3031,7 @@
       "4room": 2,
       "exec": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2431,6 +3055,13 @@
     "total_dwelling_units": 34,
     "sold_units_by_type": {
       "3room": 34
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 560000,
+        "psf": 703,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -2457,6 +3088,7 @@
       "2room": 124,
       "4room": 62
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2482,6 +3114,7 @@
       "3room": 14,
       "4room": 88
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2508,6 +3141,7 @@
       "3room": 26,
       "4room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2534,6 +3168,7 @@
       "3room": 48,
       "4room": 34
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2558,6 +3193,18 @@
     "sold_units_by_type": {
       "3room": 110,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 423000,
+        "psf": 538,
+        "sales": 5
+      },
+      "4room": {
+        "price": 485000,
+        "psf": 460,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2592,6 +3239,13 @@
     "sold_units_by_type": {
       "4room": 92
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 728500,
+        "psf": 648,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2616,6 +3270,13 @@
     "sold_units_by_type": {
       "exec": 86
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1224000,
+        "psf": 763,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2639,6 +3300,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1250000,
+        "psf": 769,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2666,6 +3334,13 @@
       "4room": 22,
       "5room": 1,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 421500,
+        "psf": 533,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -2701,6 +3376,13 @@
       "4room": 40,
       "5room": 45
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1060000,
+        "psf": 694,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2726,6 +3408,13 @@
       "4room": 22,
       "5room": 80
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1028000,
+        "psf": 673,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2749,6 +3438,13 @@
     "total_dwelling_units": 124,
     "sold_units_by_type": {
       "4room": 124
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 599,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -2775,6 +3471,13 @@
       "4room": 8,
       "5room": 20
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 1000000,
+        "psf": 668,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2800,6 +3503,18 @@
       "4room": 48,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 618888,
+        "psf": 543,
+        "sales": 2
+      },
+      "5room": {
+        "price": 960000,
+        "psf": 628,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2823,6 +3538,13 @@
     "total_dwelling_units": 28,
     "sold_units_by_type": {
       "exec": 28
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1085000,
+        "psf": 650,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -2848,6 +3570,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 636000,
+        "psf": 568,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2871,6 +3600,13 @@
     "total_dwelling_units": 125,
     "sold_units_by_type": {
       "exec": 125
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1100000,
+        "psf": 681,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -2897,6 +3633,18 @@
       "4room": 22,
       "5room": 94
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 758888,
+        "psf": 641,
+        "sales": 3
+      },
+      "5room": {
+        "price": 972500,
+        "psf": 645,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -2921,6 +3669,13 @@
     "sold_units_by_type": {
       "4room": 121,
       "5room": 12
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 536,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -2947,6 +3702,13 @@
       "3room": 180,
       "4room": 26,
       "exec": 1
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 406500,
+        "psf": 553,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -2982,6 +3744,18 @@
       "3room": 56,
       "4room": 56
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 590,
+        "sales": 3
+      },
+      "4room": {
+        "price": 615944,
+        "psf": 550,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -3006,6 +3780,13 @@
     "sold_units_by_type": {
       "3room": 100,
       "4room": 58
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 461400,
+        "psf": 574,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -3032,6 +3813,13 @@
       "3room": 115,
       "4room": 67
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 437500,
+        "psf": 589,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -3056,6 +3844,13 @@
     "sold_units_by_type": {
       "3room": 16,
       "4room": 8
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 508000,
+        "psf": 513,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3082,6 +3877,18 @@
       "3room": 91,
       "4room": 69
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420500,
+        "psf": 574,
+        "sales": 8
+      },
+      "4room": {
+        "price": 583000,
+        "psf": 595,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -3106,6 +3913,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 72
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 670888,
+        "psf": 499,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3132,6 +3946,13 @@
       "3room": 14,
       "4room": 5
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -3156,6 +3977,13 @@
     "sold_units_by_type": {
       "3room": 111,
       "4room": 22
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 631,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3183,6 +4011,18 @@
       "4room": 67,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 589,
+        "sales": 7
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 559,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -3207,6 +4047,13 @@
     "sold_units_by_type": {
       "4room": 18,
       "5room": 78
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 685500,
+        "psf": 526,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -3233,6 +4080,7 @@
     "rental_units_by_type": {
       "2room": 247
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3267,6 +4115,18 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 610,
+        "sales": 1
+      },
+      "4room": {
+        "price": 523000,
+        "psf": 522,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -3291,6 +4151,18 @@
     "sold_units_by_type": {
       "4room": 18,
       "5room": 78
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 474,
+        "sales": 1
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 522,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3317,6 +4189,18 @@
       "3room": 115,
       "4room": 67
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 424000,
+        "psf": 588,
+        "sales": 6
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 544,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -3340,6 +4224,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 519,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -3366,6 +4257,18 @@
       "3room": 24,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 432800,
+        "psf": 600,
+        "sales": 1
+      },
+      "4room": {
+        "price": 530000,
+        "psf": 541,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -3390,6 +4293,18 @@
     "sold_units_by_type": {
       "3room": 72,
       "4room": 48
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 455000,
+        "psf": 571,
+        "sales": 2
+      },
+      "4room": {
+        "price": 605000,
+        "psf": 511,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3416,6 +4331,18 @@
       "4room": 36,
       "5room": 132
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 559,
+        "sales": 1
+      },
+      "5room": {
+        "price": 785000,
+        "psf": 548,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3440,6 +4367,18 @@
     "sold_units_by_type": {
       "3room": 24,
       "4room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 534,
+        "sales": 1
+      },
+      "4room": {
+        "price": 650000,
+        "psf": 575,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3467,6 +4406,18 @@
       "4room": 66,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 578,
+        "sales": 3
+      },
+      "4room": {
+        "price": 658000,
+        "psf": 561,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3493,6 +4444,7 @@
       "4room": 8,
       "exec": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3517,6 +4469,13 @@
     "sold_units_by_type": {
       "4room": 16,
       "5room": 94
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 694844,
+        "psf": 488,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -3545,6 +4504,13 @@
       "5room": 1,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 451000,
+        "psf": 605,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3570,6 +4536,18 @@
       "3room": 110,
       "4room": 66,
       "5room": 2
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 607,
+        "sales": 3
+      },
+      "4room": {
+        "price": 568000,
+        "psf": 567,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3597,6 +4575,13 @@
       "4room": 23,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 452500,
+        "psf": 592,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3621,6 +4606,18 @@
     "sold_units_by_type": {
       "4room": 30,
       "5room": 114
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 531,
+        "sales": 1
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 518,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -3647,6 +4644,13 @@
       "3room": 86,
       "4room": 19
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 582,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3670,6 +4674,13 @@
     "total_dwelling_units": 20,
     "sold_units_by_type": {
       "5room": 20
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 800000,
+        "psf": 543,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3700,6 +4711,13 @@
       "2room": 48,
       "3room": 30
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 439000,
+        "psf": 647,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3723,6 +4741,13 @@
     "total_dwelling_units": 105,
     "sold_units_by_type": {
       "4room": 105
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 542500,
+        "psf": 551,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -3751,6 +4776,18 @@
     },
     "rental_units_by_type": {
       "3room": 3
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 437500,
+        "psf": 607,
+        "sales": 2
+      },
+      "4room": {
+        "price": 553944,
+        "psf": 559,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3781,6 +4818,13 @@
       "2room": 20,
       "3room": 24
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 693,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3805,6 +4849,18 @@
     "sold_units_by_type": {
       "3room": 80,
       "4room": 40
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 442500,
+        "psf": 614,
+        "sales": 3
+      },
+      "4room": {
+        "price": 518344,
+        "psf": 518,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -3831,6 +4887,13 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 407500,
+        "psf": 546,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3855,6 +4918,18 @@
     "sold_units_by_type": {
       "3room": 60,
       "4room": 60
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 624,
+        "sales": 1
+      },
+      "4room": {
+        "price": 598000,
+        "psf": 573,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -3881,6 +4956,13 @@
       "4room": 24,
       "5room": 116
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 499,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3905,6 +4987,18 @@
     "sold_units_by_type": {
       "3room": 100,
       "4room": 60
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 593,
+        "sales": 9
+      },
+      "4room": {
+        "price": 548000,
+        "psf": 538,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -3931,6 +5025,13 @@
       "3room": 91,
       "4room": 45
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 449000,
+        "psf": 623,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3956,6 +5057,13 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 582,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -3979,6 +5087,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 545,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4005,6 +5120,13 @@
       "4room": 16,
       "5room": 84
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 529,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4028,6 +5150,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 557500,
+        "psf": 498,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4056,6 +5185,18 @@
       "5room": 2,
       "exec": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 603,
+        "sales": 11
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 579,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4082,6 +5223,18 @@
       "4room": 72,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 624,
+        "sales": 3
+      },
+      "4room": {
+        "price": 575000,
+        "psf": 574,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4105,6 +5258,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 594000,
+        "psf": 531,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -4131,6 +5291,7 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4154,6 +5315,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 505,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4180,6 +5348,7 @@
       "3room": 8,
       "4room": 4
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4203,6 +5372,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 535888,
+        "psf": 539,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -4228,6 +5404,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 515000,
+        "psf": 526,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4251,6 +5434,13 @@
     "total_dwelling_units": 8,
     "sold_units_by_type": {
       "exec": 8
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 910000,
+        "psf": 545,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4277,6 +5467,13 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 655000,
+        "psf": 497,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4302,6 +5499,7 @@
       "3room": 16,
       "4room": 32
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4325,6 +5523,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 584,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4351,6 +5556,13 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 499,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4374,6 +5586,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 535000,
+        "psf": 546,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -4399,6 +5618,7 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4422,6 +5642,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 527000,
+        "psf": 533,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -4448,6 +5675,18 @@
       "3room": 16,
       "4room": 32
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 527,
+        "sales": 1
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 559,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4473,6 +5712,13 @@
       "3room": 20,
       "4room": 4
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 452500,
+        "psf": 566,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4497,6 +5743,13 @@
     "sold_units_by_type": {
       "exec": 82
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 918000,
+        "psf": 569,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4520,6 +5773,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 898888,
+        "psf": 572,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4546,6 +5806,13 @@
       "4room": 11,
       "5room": 9
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 552,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4569,6 +5836,13 @@
     "total_dwelling_units": 52,
     "sold_units_by_type": {
       "5room": 52
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 715000,
+        "psf": 531,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4595,6 +5869,18 @@
       "4room": 64,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 675000,
+        "psf": 603,
+        "sales": 1
+      },
+      "5room": {
+        "price": 775000,
+        "psf": 585,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4619,6 +5905,7 @@
     "sold_units_by_type": {
       "5room": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4643,6 +5930,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 528,
+        "sales": 1
+      },
+      "5room": {
+        "price": 735000,
+        "psf": 555,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -4671,6 +5970,18 @@
       "4room": 21,
       "studio_apartment": 51
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 603000,
+        "psf": 836,
+        "sales": 1
+      },
+      "4room": {
+        "price": 754444,
+        "psf": 762,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4698,6 +6009,18 @@
       "4room": 21,
       "studio_apartment": 51
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 640000,
+        "psf": 887,
+        "sales": 1
+      },
+      "4room": {
+        "price": 798000,
+        "psf": 806,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4722,6 +6045,18 @@
     "sold_units_by_type": {
       "3room": 32,
       "4room": 96
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 639000,
+        "psf": 886,
+        "sales": 4
+      },
+      "4room": {
+        "price": 825000,
+        "psf": 828,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -4748,6 +6083,18 @@
       "3room": 32,
       "4room": 96
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 561500,
+        "psf": 779,
+        "sales": 2
+      },
+      "4room": {
+        "price": 835000,
+        "psf": 843,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4772,6 +6119,18 @@
     "sold_units_by_type": {
       "3room": 32,
       "4room": 96
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 635000,
+        "psf": 880,
+        "sales": 3
+      },
+      "4room": {
+        "price": 833000,
+        "psf": 838,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -4798,6 +6157,18 @@
       "3room": 32,
       "4room": 64
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 630088,
+        "psf": 874,
+        "sales": 3
+      },
+      "4room": {
+        "price": 822500,
+        "psf": 831,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -4822,6 +6193,13 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 15
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 821000,
+        "psf": 620,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4858,6 +6236,18 @@
       "5room": 66,
       "exec": 2
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 708400,
+        "psf": 658,
+        "sales": 4
+      },
+      "5room": {
+        "price": 870000,
+        "psf": 674,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -4892,6 +6282,18 @@
       "4room": 60,
       "5room": 66,
       "exec": 2
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 688000,
+        "psf": 633,
+        "sales": 2
+      },
+      "5room": {
+        "price": 929000,
+        "psf": 710,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4928,6 +6330,18 @@
       "5room": 66,
       "exec": 2
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 683500,
+        "psf": 635,
+        "sales": 2
+      },
+      "5room": {
+        "price": 922000,
+        "psf": 702,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -4960,6 +6374,13 @@
     "total_dwelling_units": 68,
     "sold_units_by_type": {
       "exec": 68
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1096500,
+        "psf": 707,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -4994,6 +6415,13 @@
     "sold_units_by_type": {
       "exec": 68
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1177700,
+        "psf": 776,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -5026,6 +6454,13 @@
     "total_dwelling_units": 79,
     "sold_units_by_type": {
       "4room": 79
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 725000,
+        "psf": 732,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5062,6 +6497,13 @@
       "4room": 48,
       "studio_apartment": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 694000,
+        "psf": 701,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5088,6 +6530,13 @@
       "4room": 54,
       "studio_apartment": 79
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 735000,
+        "psf": 742,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5112,6 +6561,18 @@
     "sold_units_by_type": {
       "4room": 68,
       "5room": 81
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 812500,
+        "psf": 803,
+        "sales": 6
+      },
+      "5room": {
+        "price": 1055000,
+        "psf": 860,
+        "sales": 11
+      }
     },
     "nearest_stations": [
       {
@@ -5138,6 +6599,18 @@
       "4room": 87,
       "5room": 49
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 822944,
+        "psf": 813,
+        "sales": 8
+      },
+      "5room": {
+        "price": 1045000,
+        "psf": 852,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5162,6 +6635,18 @@
     "sold_units_by_type": {
       "3room": 91,
       "4room": 23
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 443444,
+        "psf": 601,
+        "sales": 6
+      },
+      "4room": {
+        "price": 575000,
+        "psf": 581,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5195,6 +6680,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 556,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5230,6 +6722,13 @@
       "3room": 24,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 437500,
+        "psf": 583,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5264,6 +6763,18 @@
       "3room": 24,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 555,
+        "sales": 1
+      },
+      "4room": {
+        "price": 575000,
+        "psf": 574,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5287,6 +6798,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 688000,
+        "psf": 615,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5312,6 +6830,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 602,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5335,6 +6860,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1050000,
+        "psf": 641,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -5361,6 +6893,18 @@
       "4room": 24,
       "5room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 632,
+        "sales": 1
+      },
+      "5room": {
+        "price": 766500,
+        "psf": 589,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5386,6 +6930,13 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 785000,
+        "psf": 603,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5410,6 +6961,13 @@
     "sold_units_by_type": {
       "3room": 24,
       "4room": 16
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 427500,
+        "psf": 593,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5443,6 +7001,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 572,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5478,6 +7043,7 @@
       "3room": 24,
       "4room": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5510,6 +7076,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 592,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5544,6 +7117,7 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5577,6 +7151,18 @@
     "sold_units_by_type": {
       "3room": 72,
       "4room": 36
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 624,
+        "sales": 4
+      },
+      "4room": {
+        "price": 590000,
+        "psf": 589,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -5621,6 +7207,13 @@
       "4room": 16,
       "5room": 80
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 675000,
+        "psf": 523,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5663,6 +7256,13 @@
     "sold_units_by_type": {
       "4room": 84,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 566,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5707,6 +7307,18 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 545,
+        "sales": 2
+      },
+      "5room": {
+        "price": 730888,
+        "psf": 552,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5749,6 +7361,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 654444,
+        "psf": 572,
+        "sales": 4
+      },
+      "5room": {
+        "price": 711000,
+        "psf": 537,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -5793,6 +7417,18 @@
       "4room": 96,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 625,
+        "sales": 1
+      },
+      "5room": {
+        "price": 718000,
+        "psf": 551,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5836,6 +7472,13 @@
       "4room": 60,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 700000,
+        "psf": 585,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5870,6 +7513,7 @@
       "4room": 81,
       "5room": 18
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5903,6 +7547,18 @@
     "sold_units_by_type": {
       "4room": 72,
       "5room": 18
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 680444,
+        "psf": 636,
+        "sales": 2
+      },
+      "5room": {
+        "price": 846944,
+        "psf": 645,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -5938,6 +7594,18 @@
       "4room": 93,
       "5room": 21
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 690000,
+        "psf": 611,
+        "sales": 5
+      },
+      "5room": {
+        "price": 854000,
+        "psf": 610,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5972,6 +7640,13 @@
       "4room": 57,
       "5room": 21
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 750000,
+        "psf": 664,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -5997,6 +7672,13 @@
       "4room": 45,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 690000,
+        "psf": 611,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -6020,6 +7702,13 @@
     "total_dwelling_units": 26,
     "sold_units_by_type": {
       "exec": 26
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 995944,
+        "psf": 636,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6054,6 +7743,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1008000,
+        "psf": 641,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -6086,6 +7782,13 @@
     "total_dwelling_units": 28,
     "sold_units_by_type": {
       "exec": 28
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1030000,
+        "psf": 655,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6120,6 +7823,13 @@
     "sold_units_by_type": {
       "exec": 44
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1057500,
+        "psf": 651,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -6152,6 +7862,13 @@
     "total_dwelling_units": 14,
     "sold_units_by_type": {
       "exec": 14
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 913888,
+        "psf": 586,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6186,6 +7903,13 @@
     "sold_units_by_type": {
       "4room": 45,
       "5room": 18
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 647500,
+        "psf": 551,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -6230,6 +7954,13 @@
       "4room": 72,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 725000,
+        "psf": 619,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -6273,6 +8004,13 @@
       "4room": 84,
       "5room": 24
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 775000,
+        "psf": 595,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -6314,6 +8052,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 603944,
+        "psf": 534,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6358,6 +8103,13 @@
       "4room": 72,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 499,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -6401,6 +8153,18 @@
       "4room": 72,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 577,
+        "sales": 1
+      },
+      "5room": {
+        "price": 728000,
+        "psf": 550,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -6442,6 +8206,13 @@
     "total_dwelling_units": 32,
     "sold_units_by_type": {
       "4room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 531,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6486,6 +8257,13 @@
       "4room": 66,
       "5room": 30
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 608000,
+        "psf": 528,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -6529,6 +8307,18 @@
       "4room": 52,
       "5room": 34
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 618888,
+        "psf": 558,
+        "sales": 3
+      },
+      "5room": {
+        "price": 854000,
+        "psf": 606,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -6570,6 +8360,13 @@
     "total_dwelling_units": 12,
     "sold_units_by_type": {
       "exec": 12
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000000,
+        "psf": 636,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -6614,6 +8411,7 @@
       "4room": 5,
       "5room": 3
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -6657,6 +8455,18 @@
       "4room": 17,
       "5room": 34
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 638000,
+        "psf": 575,
+        "sales": 1
+      },
+      "5room": {
+        "price": 760000,
+        "psf": 574,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -6698,6 +8508,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "4room": 80
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 532,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6741,6 +8558,13 @@
     "sold_units_by_type": {
       "4room": 96
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 545,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -6782,6 +8606,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 990000,
+        "psf": 630,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -6826,6 +8657,13 @@
       "4room": 40,
       "5room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 649000,
+        "psf": 531,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -6868,6 +8706,13 @@
     "sold_units_by_type": {
       "4room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 553,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -6909,6 +8754,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 994000,
+        "psf": 628,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -6953,6 +8805,13 @@
       "4room": 40,
       "5room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 565,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -6994,6 +8853,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "4room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 598000,
+        "psf": 529,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7038,6 +8904,13 @@
       "4room": 64,
       "5room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 688000,
+        "psf": 581,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -7079,6 +8952,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "4room": 72
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 554,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7122,6 +9002,13 @@
     "sold_units_by_type": {
       "exec": 28
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 964888,
+        "psf": 614,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -7163,6 +9050,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1019000,
+        "psf": 643,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7207,6 +9101,13 @@
       "4room": 72,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 632500,
+        "psf": 562,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -7249,6 +9150,13 @@
     "sold_units_by_type": {
       "4room": 72
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 724000,
+        "psf": 644,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -7290,6 +9198,13 @@
     "total_dwelling_units": 80,
     "sold_units_by_type": {
       "4room": 80
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 680000,
+        "psf": 607,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7334,6 +9249,13 @@
       "4room": 12,
       "5room": 56
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 870000,
+        "psf": 657,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -7358,6 +9280,13 @@
     "sold_units_by_type": {
       "4room": 12,
       "5room": 56
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 928444,
+        "psf": 698,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7384,6 +9313,13 @@
       "4room": 30,
       "5room": 45
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 931944,
+        "psf": 669,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -7408,6 +9344,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 30
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 720000,
+        "psf": 631,
+        "sales": 3
+      },
+      "5room": {
+        "price": 930000,
+        "psf": 708,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -7434,6 +9382,18 @@
       "4room": 57,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 554,
+        "sales": 4
+      },
+      "5room": {
+        "price": 880000,
+        "psf": 649,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -7459,6 +9419,18 @@
       "4room": 27,
       "5room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 523,
+        "sales": 1
+      },
+      "5room": {
+        "price": 830000,
+        "psf": 617,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -7482,6 +9454,13 @@
     "total_dwelling_units": 78,
     "sold_units_by_type": {
       "5room": 78
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 849000,
+        "psf": 634,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7508,6 +9487,18 @@
       "4room": 39,
       "5room": 39
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 563,
+        "sales": 1
+      },
+      "5room": {
+        "price": 775000,
+        "psf": 576,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -7533,6 +9524,13 @@
       "4room": 33,
       "5room": 45
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 776500,
+        "psf": 563,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -7557,6 +9555,18 @@
     "sold_units_by_type": {
       "4room": 140,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 680500,
+        "psf": 680,
+        "sales": 14
+      },
+      "5room": {
+        "price": 880000,
+        "psf": 729,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -7592,6 +9602,23 @@
       "3room": 50,
       "4room": 90,
       "5room": 32
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 548000,
+        "psf": 760,
+        "sales": 5
+      },
+      "4room": {
+        "price": 693888,
+        "psf": 701,
+        "sales": 5
+      },
+      "5room": {
+        "price": 802500,
+        "psf": 663,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7636,6 +9663,18 @@
       "4room": 68,
       "5room": 68
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 692500,
+        "psf": 696,
+        "sales": 6
+      },
+      "5room": {
+        "price": 858000,
+        "psf": 712,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kangkar",
@@ -7679,6 +9718,18 @@
       "3room": 24,
       "4room": 132
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 510888,
+        "psf": 708,
+        "sales": 3
+      },
+      "4room": {
+        "price": 675000,
+        "psf": 682,
+        "sales": 11
+      }
+    },
     "nearest_stations": [
       {
         "id": "kangkar",
@@ -7713,6 +9764,23 @@
       "3room": 24,
       "4room": 98,
       "5room": 34
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 569000,
+        "psf": 789,
+        "sales": 2
+      },
+      "4room": {
+        "price": 692944,
+        "psf": 700,
+        "sales": 10
+      },
+      "5room": {
+        "price": 862000,
+        "psf": 715,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -7758,6 +9826,23 @@
       "4room": 34,
       "5room": 102
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 540000,
+        "psf": 738,
+        "sales": 1
+      },
+      "4room": {
+        "price": 720000,
+        "psf": 719,
+        "sales": 5
+      },
+      "5room": {
+        "price": 838888,
+        "psf": 690,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "kangkar",
@@ -7792,6 +9877,18 @@
       "3room": 68,
       "4room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 564000,
+        "psf": 771,
+        "sales": 6
+      },
+      "4room": {
+        "price": 695000,
+        "psf": 694,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "kangkar",
@@ -7817,6 +9914,23 @@
       "3room": 34,
       "4room": 68,
       "5room": 34
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 500000,
+        "psf": 683,
+        "sales": 3
+      },
+      "4room": {
+        "price": 671500,
+        "psf": 671,
+        "sales": 4
+      },
+      "5room": {
+        "price": 842500,
+        "psf": 693,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -7852,6 +9966,18 @@
       "4room": 34,
       "5room": 102
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 629,
+        "sales": 3
+      },
+      "5room": {
+        "price": 848000,
+        "psf": 697,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kangkar",
@@ -7886,6 +10012,23 @@
       "3room": 34,
       "4room": 102,
       "5room": 68
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 601444,
+        "psf": 834,
+        "sales": 2
+      },
+      "4room": {
+        "price": 762500,
+        "psf": 770,
+        "sales": 8
+      },
+      "5room": {
+        "price": 987944,
+        "psf": 819,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -7931,6 +10074,23 @@
       "4room": 34,
       "5room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 598000,
+        "psf": 829,
+        "sales": 1
+      },
+      "4room": {
+        "price": 790000,
+        "psf": 798,
+        "sales": 5
+      },
+      "5room": {
+        "price": 955000,
+        "psf": 814,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -7975,6 +10135,23 @@
       "4room": 34,
       "5room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 626500,
+        "psf": 869,
+        "sales": 4
+      },
+      "4room": {
+        "price": 813440,
+        "psf": 821,
+        "sales": 2
+      },
+      "5room": {
+        "price": 950000,
+        "psf": 810,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8010,6 +10187,18 @@
       "4room": 102,
       "5room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 592000,
+        "psf": 821,
+        "sales": 3
+      },
+      "4room": {
+        "price": 793944,
+        "psf": 802,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8044,6 +10233,18 @@
       "3room": 108,
       "4room": 36
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 580000,
+        "psf": 804,
+        "sales": 11
+      },
+      "4room": {
+        "price": 825000,
+        "psf": 807,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kangkar",
@@ -8068,6 +10269,18 @@
     "sold_units_by_type": {
       "4room": 107,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 759000,
+        "psf": 766,
+        "sales": 6
+      },
+      "5room": {
+        "price": 992000,
+        "psf": 801,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8094,6 +10307,18 @@
       "4room": 80,
       "5room": 50
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 772944,
+        "psf": 781,
+        "sales": 12
+      },
+      "5room": {
+        "price": 960000,
+        "psf": 792,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "kangkar",
@@ -8118,6 +10343,18 @@
     "sold_units_by_type": {
       "4room": 62,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 780000,
+        "psf": 787,
+        "sales": 7
+      },
+      "5room": {
+        "price": 881944,
+        "psf": 732,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8153,6 +10390,18 @@
       "4room": 54,
       "5room": 86
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 817544,
+        "psf": 799,
+        "sales": 4
+      },
+      "5room": {
+        "price": 898888,
+        "psf": 742,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kangkar",
@@ -8186,6 +10435,18 @@
     "sold_units_by_type": {
       "4room": 90,
       "5room": 36
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 797944,
+        "psf": 806,
+        "sales": 4
+      },
+      "5room": {
+        "price": 960000,
+        "psf": 776,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8231,6 +10492,18 @@
       "4room": 54,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 440000,
+        "psf": 639,
+        "sales": 3
+      },
+      "4room": {
+        "price": 540000,
+        "psf": 580,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8255,6 +10528,13 @@
     "sold_units_by_type": {
       "4room": 62,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 630,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8281,6 +10561,18 @@
       "4room": 62,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 604,
+        "sales": 3
+      },
+      "5room": {
+        "price": 777884,
+        "psf": 597,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8305,6 +10597,18 @@
     "sold_units_by_type": {
       "4room": 62,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 527000,
+        "psf": 573,
+        "sales": 3
+      },
+      "5room": {
+        "price": 752000,
+        "psf": 577,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8331,6 +10635,13 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 653,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8354,6 +10665,13 @@
     "total_dwelling_units": 114,
     "sold_units_by_type": {
       "4room": 114
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 559888,
+        "psf": 614,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8379,6 +10697,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 586,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8402,6 +10727,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 999000,
+        "psf": 629,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8427,6 +10759,13 @@
     "sold_units_by_type": {
       "4room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 537500,
+        "psf": 578,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8450,6 +10789,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "4room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538000,
+        "psf": 595,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8476,6 +10822,18 @@
       "3room": 96,
       "4room": 48
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 675,
+        "sales": 6
+      },
+      "4room": {
+        "price": 567000,
+        "psf": 613,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8500,6 +10858,18 @@
     "sold_units_by_type": {
       "4room": 101,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550800,
+        "psf": 609,
+        "sales": 5
+      },
+      "5room": {
+        "price": 818888,
+        "psf": 629,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8526,6 +10896,18 @@
       "4room": 74,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 625,
+        "sales": 2
+      },
+      "5room": {
+        "price": 785000,
+        "psf": 603,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8551,6 +10933,13 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 365000,
+        "psf": 530,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8575,6 +10964,13 @@
     "sold_units_by_type": {
       "4room": 114
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 661888,
+        "psf": 591,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8598,6 +10994,13 @@
     "total_dwelling_units": 114,
     "sold_units_by_type": {
       "4room": 114
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 579000,
+        "psf": 610,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -8624,6 +11027,13 @@
       "3room": 16,
       "4room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 611,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8648,6 +11058,18 @@
     "sold_units_by_type": {
       "3room": 40,
       "4room": 24
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 488000,
+        "psf": 708,
+        "sales": 1
+      },
+      "4room": {
+        "price": 590000,
+        "psf": 645,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8674,6 +11096,13 @@
       "4room": 78,
       "5room": 58
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 945000,
+        "psf": 726,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8697,6 +11126,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "exec": 120
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1008000,
+        "psf": 646,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -8723,6 +11159,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 510000,
+        "psf": 640,
+        "sales": 1
+      },
+      "4room": {
+        "price": 570000,
+        "psf": 507,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8748,6 +11196,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 483000,
+        "psf": 606,
+        "sales": 2
+      },
+      "4room": {
+        "price": 670000,
+        "psf": 593,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8772,6 +11232,13 @@
     "sold_units_by_type": {
       "4room": 40,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 533,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -8807,6 +11274,18 @@
       "4room": 88,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 603,
+        "sales": 3
+      },
+      "5room": {
+        "price": 780000,
+        "psf": 599,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8840,6 +11319,18 @@
     "sold_units_by_type": {
       "4room": 88,
       "5room": 60
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 592000,
+        "psf": 575,
+        "sales": 3
+      },
+      "5room": {
+        "price": 780000,
+        "psf": 599,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -8875,6 +11366,13 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 488000,
+        "psf": 613,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8908,6 +11406,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 584,
+        "sales": 2
+      },
+      "4room": {
+        "price": 662500,
+        "psf": 586,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -8943,6 +11453,13 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 597,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -8976,6 +11493,18 @@
     "sold_units_by_type": {
       "4room": 62,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590888,
+        "psf": 654,
+        "sales": 1
+      },
+      "5room": {
+        "price": 683444,
+        "psf": 525,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9011,6 +11540,18 @@
       "4room": 62,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 625,
+        "sales": 3
+      },
+      "5room": {
+        "price": 680000,
+        "psf": 522,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -9043,6 +11584,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "exec": 120
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 970000,
+        "psf": 621,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -9077,6 +11625,13 @@
     "sold_units_by_type": {
       "4room": 90
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 654000,
+        "psf": 559,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -9109,6 +11664,13 @@
     "total_dwelling_units": 102,
     "sold_units_by_type": {
       "4room": 102
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 628000,
+        "psf": 537,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9143,6 +11705,13 @@
     "sold_units_by_type": {
       "4room": 66
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 573000,
+        "psf": 502,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -9175,6 +11744,13 @@
     "total_dwelling_units": 69,
     "sold_units_by_type": {
       "4room": 69
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 678888,
+        "psf": 601,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9218,6 +11794,13 @@
     "sold_units_by_type": {
       "exec": 66
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 954000,
+        "psf": 603,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -9260,6 +11843,13 @@
     "sold_units_by_type": {
       "exec": 60
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1005000,
+        "psf": 622,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -9293,6 +11883,18 @@
     "sold_units_by_type": {
       "4room": 70,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 563,
+        "sales": 4
+      },
+      "5room": {
+        "price": 708000,
+        "psf": 544,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9337,6 +11939,13 @@
       "4room": 70,
       "5room": 40
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 553,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -9380,6 +11989,18 @@
       "4room": 81,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 623000,
+        "psf": 546,
+        "sales": 2
+      },
+      "5room": {
+        "price": 722500,
+        "psf": 553,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -9412,6 +12033,13 @@
     "total_dwelling_units": 32,
     "sold_units_by_type": {
       "4room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 521,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9455,6 +12083,13 @@
     "sold_units_by_type": {
       "4room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 690000,
+        "psf": 613,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -9496,6 +12131,13 @@
     "total_dwelling_units": 8,
     "sold_units_by_type": {
       "exec": 8
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 935000,
+        "psf": 560,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -9540,6 +12182,18 @@
       "4room": 52,
       "5room": 18
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 645000,
+        "psf": 582,
+        "sales": 1
+      },
+      "5room": {
+        "price": 815000,
+        "psf": 596,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -9582,6 +12236,13 @@
     "sold_units_by_type": {
       "4room": 80
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 573,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -9623,6 +12284,13 @@
     "total_dwelling_units": 108,
     "sold_units_by_type": {
       "4room": 108
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 611000,
+        "psf": 551,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -9667,6 +12335,13 @@
       "4room": 64,
       "5room": 8
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 617500,
+        "psf": 557,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -9709,6 +12384,7 @@
     "sold_units_by_type": {
       "4room": 76
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -9750,6 +12426,13 @@
     "total_dwelling_units": 92,
     "sold_units_by_type": {
       "4room": 92
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 638888,
+        "psf": 582,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9794,6 +12477,7 @@
       "4room": 48,
       "5room": 40
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -9836,6 +12520,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 545,
+        "sales": 4
+      },
+      "5room": {
+        "price": 690000,
+        "psf": 530,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -9880,6 +12576,13 @@
       "4room": 70,
       "5room": 17
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630444,
+        "psf": 566,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -9923,6 +12626,18 @@
       "4room": 81,
       "5room": 9
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 601000,
+        "psf": 542,
+        "sales": 1
+      },
+      "5room": {
+        "price": 700000,
+        "psf": 529,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -9965,6 +12680,7 @@
     "sold_units_by_type": {
       "4room": 100
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10006,6 +12722,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600444,
+        "psf": 534,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10049,6 +12772,13 @@
     "sold_units_by_type": {
       "exec": 50
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 989444,
+        "psf": 621,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10090,6 +12820,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "exec": 56
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000000,
+        "psf": 650,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10133,6 +12870,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 978000,
+        "psf": 633,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10175,6 +12919,7 @@
     "sold_units_by_type": {
       "exec": 10
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10216,6 +12961,13 @@
     "total_dwelling_units": 60,
     "sold_units_by_type": {
       "exec": 60
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1052388,
+        "psf": 656,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -10259,6 +13011,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 922500,
+        "psf": 599,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10300,6 +13059,13 @@
     "total_dwelling_units": 56,
     "sold_units_by_type": {
       "exec": 56
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 914700,
+        "psf": 594,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10344,6 +13110,18 @@
       "4room": 61,
       "5room": 22
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 558,
+        "sales": 3
+      },
+      "5room": {
+        "price": 760000,
+        "psf": 579,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10386,6 +13164,13 @@
     "sold_units_by_type": {
       "4room": 61,
       "5room": 22
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 533,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10430,6 +13215,13 @@
       "4room": 54,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 557,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10472,6 +13264,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 559,
+        "sales": 1
+      },
+      "5room": {
+        "price": 738888,
+        "psf": 582,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -10516,6 +13320,18 @@
       "4room": 58,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 628000,
+        "psf": 589,
+        "sales": 1
+      },
+      "5room": {
+        "price": 818000,
+        "psf": 644,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -10550,6 +13366,18 @@
       "4room": 60,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 534,
+        "sales": 5
+      },
+      "5room": {
+        "price": 735000,
+        "psf": 584,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -10583,6 +13411,13 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 616000,
+        "psf": 575,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10627,6 +13462,18 @@
       "4room": 54,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 605000,
+        "psf": 574,
+        "sales": 3
+      },
+      "5room": {
+        "price": 765000,
+        "psf": 602,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10670,6 +13517,13 @@
       "4room": 58,
       "5room": 48
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 745000,
+        "psf": 592,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -10703,6 +13557,13 @@
     "sold_units_by_type": {
       "4room": 58,
       "5room": 48
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 599500,
+        "psf": 557,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10738,6 +13599,18 @@
       "4room": 62,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 575944,
+        "psf": 541,
+        "sales": 2
+      },
+      "5room": {
+        "price": 727500,
+        "psf": 575,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -10772,6 +13645,13 @@
       "4room": 62,
       "5room": 45
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 809000,
+        "psf": 619,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10805,6 +13685,13 @@
     "sold_units_by_type": {
       "exec": 66
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 885000,
+        "psf": 587,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10829,6 +13716,13 @@
     "sold_units_by_type": {
       "exec": 66
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 946900,
+        "psf": 628,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10852,6 +13746,13 @@
     "total_dwelling_units": 66,
     "sold_units_by_type": {
       "exec": 66
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 897500,
+        "psf": 596,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -10886,6 +13787,13 @@
     "sold_units_by_type": {
       "4room": 67,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 618888,
+        "psf": 575,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -10930,6 +13838,7 @@
       "2room": 69,
       "studio_apartment": 75
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -10973,6 +13882,7 @@
       "2room": 70,
       "studio_apartment": 78
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -11015,6 +13925,13 @@
     "sold_units_by_type": {
       "3room": 42
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 355500,
+        "psf": 512,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11049,6 +13966,18 @@
       "4room": 60,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 564000,
+        "psf": 624,
+        "sales": 2
+      },
+      "5room": {
+        "price": 788000,
+        "psf": 600,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11072,6 +14001,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 563,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11097,6 +14033,13 @@
     "sold_units_by_type": {
       "4room": 108
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 549444,
+        "psf": 571,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11120,6 +14063,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "4room": 16
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 518,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11145,6 +14095,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 544444,
+        "psf": 602,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11168,6 +14125,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 601500,
+        "psf": 594,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11194,6 +14158,18 @@
       "4room": 64,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 586,
+        "sales": 2
+      },
+      "5room": {
+        "price": 688000,
+        "psf": 524,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11217,6 +14193,13 @@
     "total_dwelling_units": 32,
     "sold_units_by_type": {
       "4room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 500,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11242,6 +14225,7 @@
     "sold_units_by_type": {
       "exec": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11266,6 +14250,13 @@
     "sold_units_by_type": {
       "5room": 72
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 791500,
+        "psf": 603,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11289,6 +14280,13 @@
     "total_dwelling_units": 114,
     "sold_units_by_type": {
       "4room": 114
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 589444,
+        "psf": 546,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -11315,6 +14313,13 @@
       "4room": 28,
       "5room": 12
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 650000,
+        "psf": 499,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11339,6 +14344,13 @@
     "sold_units_by_type": {
       "4room": 110
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 501500,
+        "psf": 534,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11362,6 +14374,13 @@
     "total_dwelling_units": 110,
     "sold_units_by_type": {
       "4room": 110
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 553,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11395,6 +14414,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 980000,
+        "psf": 605,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11430,6 +14456,18 @@
       "4room": 88,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 568,
+        "sales": 3
+      },
+      "5room": {
+        "price": 715000,
+        "psf": 549,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -11464,6 +14502,18 @@
       "3room": 68,
       "4room": 68
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 610,
+        "sales": 2
+      },
+      "4room": {
+        "price": 550000,
+        "psf": 527,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11488,6 +14538,7 @@
     "sold_units_by_type": {
       "4room": 24
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11513,6 +14564,13 @@
       "3room": 128,
       "5room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 619,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11536,6 +14594,13 @@
     "total_dwelling_units": 121,
     "sold_units_by_type": {
       "3room": 121
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 588,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -11561,6 +14626,13 @@
     "sold_units_by_type": {
       "exec": 24
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 950000,
+        "psf": 569,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11584,6 +14656,13 @@
     "total_dwelling_units": 24,
     "sold_units_by_type": {
       "exec": 24
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 865000,
+        "psf": 543,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -11609,6 +14688,13 @@
     "sold_units_by_type": {
       "3room": 132
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 431944,
+        "psf": 591,
+        "sales": 10
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11633,6 +14719,13 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 603,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -11660,6 +14753,7 @@
       "4room": 8,
       "5room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -11684,6 +14778,13 @@
     "sold_units_by_type": {
       "3room": 68,
       "4room": 68
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 646,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -11710,6 +14811,18 @@
       "4room": 88,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 500000,
+        "psf": 553,
+        "sales": 2
+      },
+      "5room": {
+        "price": 804444,
+        "psf": 613,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -11733,6 +14846,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "exec": 76
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 986500,
+        "psf": 621,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -11759,6 +14879,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 416444,
+        "psf": 605,
+        "sales": 4
+      },
+      "4room": {
+        "price": 616000,
+        "psf": 550,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -11783,6 +14915,13 @@
     "sold_units_by_type": {
       "4room": 78,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 513000,
+        "psf": 567,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -11809,6 +14948,13 @@
       "3room": 111,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 415000,
+        "psf": 634,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -11834,6 +14980,18 @@
       "3room": 80,
       "4room": 32
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 435000,
+        "psf": 631,
+        "sales": 3
+      },
+      "4room": {
+        "price": 558000,
+        "psf": 582,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -11857,6 +15015,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 950000,
+        "psf": 589,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -11882,6 +15047,13 @@
     "sold_units_by_type": {
       "exec": 64
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 988888,
+        "psf": 621,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -11905,6 +15077,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 537500,
+        "psf": 586,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -11930,6 +15109,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 542000,
+        "psf": 592,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "kovan",
@@ -11953,6 +15139,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 514444,
+        "psf": 569,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -11978,6 +15171,7 @@
     "sold_units_by_type": {
       "exec": 16
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -12002,6 +15196,7 @@
     "sold_units_by_type": {
       "exec": 20
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "kovan",
@@ -12025,6 +15220,13 @@
     "total_dwelling_units": 16,
     "sold_units_by_type": {
       "exec": 16
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 964000,
+        "psf": 594,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12050,6 +15252,13 @@
     "sold_units_by_type": {
       "5room": 64
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 808000,
+        "psf": 626,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12073,6 +15282,13 @@
     "total_dwelling_units": 121,
     "sold_units_by_type": {
       "3room": 121
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 618,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -12098,6 +15314,13 @@
     "sold_units_by_type": {
       "5room": 64
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 710638,
+        "psf": 550,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12121,6 +15344,13 @@
     "total_dwelling_units": 116,
     "sold_units_by_type": {
       "3room": 116
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 405000,
+        "psf": 627,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12146,6 +15376,13 @@
     "sold_units_by_type": {
       "3room": 120
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 430000,
+        "psf": 619,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12169,6 +15406,13 @@
     "total_dwelling_units": 8,
     "sold_units_by_type": {
       "exec": 8
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 990000,
+        "psf": 609,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12194,6 +15438,7 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12217,6 +15462,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "4room": 120
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 519000,
+        "psf": 574,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -12242,6 +15494,13 @@
     "sold_units_by_type": {
       "5room": 64
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 720000,
+        "psf": 557,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12265,6 +15524,13 @@
     "total_dwelling_units": 148,
     "sold_units_by_type": {
       "4room": 148
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538800,
+        "psf": 596,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12290,6 +15556,13 @@
     "sold_units_by_type": {
       "exec": 8
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 948000,
+        "psf": 603,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12313,6 +15586,13 @@
     "total_dwelling_units": 120,
     "sold_units_by_type": {
       "3room": 120
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 400000,
+        "psf": 612,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -12338,6 +15618,13 @@
     "sold_units_by_type": {
       "5room": 64
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 690000,
+        "psf": 534,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12361,6 +15648,13 @@
     "total_dwelling_units": 18,
     "sold_units_by_type": {
       "exec": 18
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 920000,
+        "psf": 585,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12386,6 +15680,13 @@
     "sold_units_by_type": {
       "5room": 64
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 700000,
+        "psf": 542,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12410,6 +15711,13 @@
     "sold_units_by_type": {
       "exec": 20
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 800000,
+        "psf": 509,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12433,6 +15741,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "5room": 64
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 698000,
+        "psf": 540,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -12459,6 +15774,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 461000,
+        "psf": 579,
+        "sales": 6
+      },
+      "4room": {
+        "price": 585444,
+        "psf": 528,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12482,6 +15809,13 @@
     "total_dwelling_units": 8,
     "sold_units_by_type": {
       "exec": 8
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 980000,
+        "psf": 619,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12508,6 +15842,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 584,
+        "sales": 4
+      },
+      "4room": {
+        "price": 593444,
+        "psf": 530,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12532,6 +15878,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 478888,
+        "psf": 601,
+        "sales": 3
+      },
+      "4room": {
+        "price": 590000,
+        "psf": 523,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12558,6 +15916,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 479000,
+        "psf": 601,
+        "sales": 2
+      },
+      "4room": {
+        "price": 625000,
+        "psf": 549,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12582,6 +15952,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 66
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 465000,
+        "psf": 584,
+        "sales": 2
+      },
+      "4room": {
+        "price": 620000,
+        "psf": 559,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12608,6 +15990,18 @@
       "4room": 20,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 626500,
+        "psf": 522,
+        "sales": 2
+      },
+      "5room": {
+        "price": 660000,
+        "psf": 503,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12633,6 +16027,18 @@
       "3room": 66,
       "4room": 66
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 596,
+        "sales": 2
+      },
+      "4room": {
+        "price": 614000,
+        "psf": 551,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12657,6 +16063,7 @@
     "sold_units_by_type": {
       "exec": 12
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12681,6 +16088,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 470000,
+        "psf": 590,
+        "sales": 1
+      },
+      "4room": {
+        "price": 660000,
+        "psf": 590,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -12707,6 +16126,18 @@
       "4room": 20,
       "5room": 12
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 537,
+        "sales": 1
+      },
+      "5room": {
+        "price": 645000,
+        "psf": 491,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12731,6 +16162,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 468000,
+        "psf": 588,
+        "sales": 1
+      },
+      "4room": {
+        "price": 580000,
+        "psf": 518,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -12757,6 +16200,13 @@
       "3room": 16,
       "4room": 16
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 540000,
+        "psf": 597,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12781,6 +16231,13 @@
     "sold_units_by_type": {
       "3room": 60,
       "4room": 40
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 418000,
+        "psf": 607,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -12807,6 +16264,13 @@
       "3room": 74,
       "4room": 74
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 460000,
+        "psf": 668,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12831,6 +16295,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 532500,
+        "psf": 554,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12854,6 +16325,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "4room": 96
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 567,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12881,6 +16359,18 @@
       "4room": 48,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 421944,
+        "psf": 612,
+        "sales": 4
+      },
+      "4room": {
+        "price": 565000,
+        "psf": 590,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12905,6 +16395,18 @@
     "sold_units_by_type": {
       "3room": 75,
       "4room": 43
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 425000,
+        "psf": 617,
+        "sales": 3
+      },
+      "4room": {
+        "price": 529000,
+        "psf": 569,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -12931,6 +16433,13 @@
       "3room": 16,
       "4room": 16
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 395000,
+        "psf": 573,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -12954,6 +16463,13 @@
     "total_dwelling_units": 88,
     "sold_units_by_type": {
       "4room": 88
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 561444,
+        "psf": 502,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -12980,6 +16496,13 @@
       "3room": 61,
       "4room": 12
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 417500,
+        "psf": 606,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13004,6 +16527,13 @@
     "sold_units_by_type": {
       "3room": 61,
       "4room": 23
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 433000,
+        "psf": 629,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -13030,6 +16560,18 @@
       "3room": 50,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428000,
+        "psf": 621,
+        "sales": 3
+      },
+      "4room": {
+        "price": 535000,
+        "psf": 585,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13054,6 +16596,18 @@
     "sold_units_by_type": {
       "3room": 57,
       "4room": 8
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 429000,
+        "psf": 623,
+        "sales": 6
+      },
+      "4room": {
+        "price": 533000,
+        "psf": 583,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13081,6 +16635,18 @@
       "4room": 13,
       "5room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 419000,
+        "psf": 608,
+        "sales": 2
+      },
+      "4room": {
+        "price": 536500,
+        "psf": 573,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13105,6 +16671,18 @@
     "sold_units_by_type": {
       "4room": 100,
       "5room": 58
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 510000,
+        "psf": 538,
+        "sales": 1
+      },
+      "5room": {
+        "price": 663000,
+        "psf": 509,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -13131,6 +16709,18 @@
       "3room": 8,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 438000,
+        "psf": 636,
+        "sales": 1
+      },
+      "4room": {
+        "price": 510000,
+        "psf": 557,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13155,6 +16745,18 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 444000,
+        "psf": 557,
+        "sales": 4
+      },
+      "4room": {
+        "price": 598000,
+        "psf": 539,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13181,6 +16783,18 @@
       "3room": 66,
       "4room": 44
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 474000,
+        "psf": 595,
+        "sales": 4
+      },
+      "4room": {
+        "price": 612944,
+        "psf": 553,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13205,6 +16819,18 @@
     "sold_units_by_type": {
       "4room": 92,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 538888,
+        "psf": 573,
+        "sales": 3
+      },
+      "5room": {
+        "price": 765000,
+        "psf": 587,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13231,6 +16857,7 @@
       "3room": 24,
       "4room": 8
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13255,6 +16882,13 @@
     "sold_units_by_type": {
       "3room": 24,
       "4room": 8
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 522500,
+        "psf": 571,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13288,6 +16922,13 @@
     "total_dwelling_units": 148,
     "sold_units_by_type": {
       "4room": 148
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 542500,
+        "psf": 593,
+        "sales": 10
+      }
     },
     "nearest_stations": [
       {
@@ -13323,6 +16964,13 @@
       "3room": 24,
       "4room": 8
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 445000,
+        "psf": 646,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13356,6 +17004,13 @@
     "sold_units_by_type": {
       "3room": 66,
       "4room": 44
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 475000,
+        "psf": 596,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13394,6 +17049,13 @@
     "rental_units_by_type": {
       "3room": 1
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 462000,
+        "psf": 580,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13417,6 +17079,13 @@
     "total_dwelling_units": 148,
     "sold_units_by_type": {
       "4room": 148
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 525000,
+        "psf": 548,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -13443,6 +17112,18 @@
       "3room": 50,
       "4room": 13
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 450000,
+        "psf": 653,
+        "sales": 1
+      },
+      "4room": {
+        "price": 490000,
+        "psf": 536,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13468,6 +17149,18 @@
       "4room": 76,
       "5room": 14
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 576,
+        "sales": 1
+      },
+      "5room": {
+        "price": 735000,
+        "psf": 569,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13491,6 +17184,13 @@
     "total_dwelling_units": 92,
     "sold_units_by_type": {
       "5room": 92
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 825000,
+        "psf": 639,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13516,6 +17216,7 @@
     "sold_units_by_type": {
       "exec": 73
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13539,6 +17240,13 @@
     "total_dwelling_units": 64,
     "sold_units_by_type": {
       "exec": 64
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 966000,
+        "psf": 636,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -13573,6 +17281,13 @@
     "sold_units_by_type": {
       "5room": 128
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 830000,
+        "psf": 643,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13605,6 +17320,13 @@
     "total_dwelling_units": 96,
     "sold_units_by_type": {
       "5room": 96
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 810000,
+        "psf": 627,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -13639,6 +17361,13 @@
     "sold_units_by_type": {
       "4room": 75
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 548,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13671,6 +17400,13 @@
     "total_dwelling_units": 122,
     "sold_units_by_type": {
       "4room": 122
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 600000,
+        "psf": 557,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -13705,6 +17441,7 @@
     "sold_units_by_type": {
       "3room": 30
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13738,6 +17475,18 @@
     "sold_units_by_type": {
       "3room": 47,
       "4room": 111
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 420000,
+        "psf": 582,
+        "sales": 3
+      },
+      "4room": {
+        "price": 560000,
+        "psf": 556,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -13773,6 +17522,13 @@
       "3room": 96,
       "4room": 24
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 463500,
+        "psf": 582,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13806,6 +17562,18 @@
     "sold_units_by_type": {
       "3room": 91,
       "4room": 23
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 448000,
+        "psf": 610,
+        "sales": 7
+      },
+      "4room": {
+        "price": 570000,
+        "psf": 569,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -13841,6 +17609,18 @@
       "3room": 47,
       "4room": 111
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 428500,
+        "psf": 544,
+        "sales": 2
+      },
+      "4room": {
+        "price": 570000,
+        "psf": 569,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13874,6 +17654,13 @@
     "sold_units_by_type": {
       "exec": 72
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1000000,
+        "psf": 628,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13906,6 +17693,13 @@
     "total_dwelling_units": 112,
     "sold_units_by_type": {
       "4room": 112
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 530000,
+        "psf": 541,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -13941,6 +17735,18 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 546,
+        "sales": 1
+      },
+      "5room": {
+        "price": 719400,
+        "psf": 552,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -13974,6 +17780,18 @@
     "sold_units_by_type": {
       "3room": 18,
       "4room": 94
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 448000,
+        "psf": 621,
+        "sales": 1
+      },
+      "4room": {
+        "price": 551000,
+        "psf": 563,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -14009,6 +17827,13 @@
       "3room": 18,
       "4room": 112
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 600,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14043,6 +17868,13 @@
       "4room": 18,
       "5room": 78
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 723000,
+        "psf": 533,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14076,6 +17908,13 @@
     "sold_units_by_type": {
       "4room": 112
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 552500,
+        "psf": 563,
+        "sales": 6
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14108,6 +17947,13 @@
     "total_dwelling_units": 72,
     "sold_units_by_type": {
       "exec": 72
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 944444,
+        "psf": 581,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -14143,6 +17989,13 @@
       "3room": 12,
       "4room": 2
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 458000,
+        "psf": 665,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14168,6 +18021,7 @@
       "3room": 8,
       "4room": 5
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14193,6 +18047,7 @@
       "3room": 8,
       "4room": 5
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14219,6 +18074,7 @@
       "4room": 2,
       "5room": 1
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14243,6 +18099,13 @@
     "sold_units_by_type": {
       "4room": 92,
       "5room": 16
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 650000,
+        "psf": 570,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14269,6 +18132,13 @@
       "4room": 78,
       "5room": 6
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 795000,
+        "psf": 605,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14294,6 +18164,13 @@
       "4room": 62,
       "5room": 13
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 761944,
+        "psf": 672,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14318,6 +18195,7 @@
     "sold_units_by_type": {
       "exec": 57
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14341,6 +18219,13 @@
     "total_dwelling_units": 63,
     "sold_units_by_type": {
       "exec": 63
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1053444,
+        "psf": 647,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -14367,6 +18252,18 @@
       "4room": 72,
       "5room": 10
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 764000,
+        "psf": 664,
+        "sales": 2
+      },
+      "5room": {
+        "price": 806500,
+        "psf": 614,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14391,6 +18288,18 @@
     "sold_units_by_type": {
       "4room": 35,
       "5room": 52
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 791500,
+        "psf": 758,
+        "sales": 4
+      },
+      "5room": {
+        "price": 898888,
+        "psf": 720,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14417,6 +18326,18 @@
       "4room": 44,
       "5room": 65
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 764500,
+        "psf": 717,
+        "sales": 2
+      },
+      "5room": {
+        "price": 880000,
+        "psf": 699,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14442,6 +18363,13 @@
       "4room": 52,
       "5room": 65
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 950000,
+        "psf": 758,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14465,6 +18393,13 @@
     "total_dwelling_units": 55,
     "sold_units_by_type": {
       "exec": 55
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1150000,
+        "psf": 752,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14490,6 +18425,13 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 1160000,
+        "psf": 776,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14514,6 +18456,7 @@
     "sold_units_by_type": {
       "exec": 56
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14537,6 +18480,13 @@
     "total_dwelling_units": 66,
     "sold_units_by_type": {
       "exec": 66
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 1275000,
+        "psf": 843,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -14563,6 +18513,13 @@
       "4room": 107,
       "5room": 23
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 556,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14587,6 +18544,13 @@
     "sold_units_by_type": {
       "4room": 130
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 538000,
+        "psf": 545,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -14610,6 +18574,13 @@
     "total_dwelling_units": 136,
     "sold_units_by_type": {
       "4room": 136
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 545000,
+        "psf": 550,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -14636,6 +18607,18 @@
       "4room": 52,
       "5room": 40
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 590000,
+        "psf": 548,
+        "sales": 1
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 571,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "buangkok",
@@ -14660,6 +18643,18 @@
     "sold_units_by_type": {
       "4room": 52,
       "5room": 40
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 628000,
+        "psf": 578,
+        "sales": 1
+      },
+      "5room": {
+        "price": 805000,
+        "psf": 618,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -14686,6 +18681,13 @@
       "4room": 43,
       "5room": 43
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 799000,
+        "psf": 613,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14710,6 +18712,13 @@
     "sold_units_by_type": {
       "4room": 43,
       "5room": 43
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 608888,
+        "psf": 566,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14736,6 +18745,18 @@
       "4room": 58,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 570,
+        "sales": 3
+      },
+      "5room": {
+        "price": 735000,
+        "psf": 569,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14761,6 +18782,7 @@
       "4room": 58,
       "5room": 48
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14785,6 +18807,13 @@
     "sold_units_by_type": {
       "4room": 61,
       "5room": 48
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 790000,
+        "psf": 612,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -14811,6 +18840,18 @@
       "4room": 58,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 590,
+        "sales": 2
+      },
+      "5room": {
+        "price": 763444,
+        "psf": 591,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14835,6 +18876,13 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 567,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14861,6 +18909,13 @@
       "4room": 41,
       "5room": 45
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 738000,
+        "psf": 571,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14885,6 +18940,13 @@
     "sold_units_by_type": {
       "4room": 41,
       "5room": 45
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 788000,
+        "psf": 610,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14911,6 +18973,18 @@
       "4room": 57,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 615000,
+        "psf": 571,
+        "sales": 2
+      },
+      "5room": {
+        "price": 740000,
+        "psf": 573,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14935,6 +19009,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 580000,
+        "psf": 539,
+        "sales": 1
+      },
+      "5room": {
+        "price": 752000,
+        "psf": 582,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -14961,6 +19047,13 @@
       "4room": 54,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 623000,
+        "psf": 579,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -14985,6 +19078,18 @@
     "sold_units_by_type": {
       "4room": 50,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 623000,
+        "psf": 579,
+        "sales": 3
+      },
+      "5room": {
+        "price": 773888,
+        "psf": 599,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -15011,6 +19116,18 @@
       "4room": 50,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 625000,
+        "psf": 581,
+        "sales": 1
+      },
+      "5room": {
+        "price": 796500,
+        "psf": 617,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15035,6 +19152,18 @@
     "sold_units_by_type": {
       "4room": 53,
       "5room": 42
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 570,
+        "sales": 3
+      },
+      "5room": {
+        "price": 777400,
+        "psf": 602,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15061,6 +19190,18 @@
       "4room": 50,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 585,
+        "sales": 3
+      },
+      "5room": {
+        "price": 730000,
+        "psf": 565,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15085,6 +19226,18 @@
     "sold_units_by_type": {
       "4room": 54,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 561,
+        "sales": 3
+      },
+      "5room": {
+        "price": 790000,
+        "psf": 612,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -15111,6 +19264,18 @@
       "4room": 38,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 595,
+        "sales": 1
+      },
+      "5room": {
+        "price": 810000,
+        "psf": 627,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15135,6 +19300,18 @@
     "sold_units_by_type": {
       "3room": 30,
       "4room": 60
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 565000,
+        "psf": 783,
+        "sales": 3
+      },
+      "4room": {
+        "price": 770000,
+        "psf": 778,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -15161,6 +19338,18 @@
       "3room": 44,
       "4room": 75
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 578888,
+        "psf": 803,
+        "sales": 1
+      },
+      "4room": {
+        "price": 730000,
+        "psf": 737,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15185,6 +19374,13 @@
     "sold_units_by_type": {
       "3room": 30,
       "4room": 75
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 725000,
+        "psf": 728,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -15211,6 +19407,18 @@
       "4room": 26,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 534,
+        "sales": 3
+      },
+      "5room": {
+        "price": 790000,
+        "psf": 607,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15235,6 +19443,13 @@
     "sold_units_by_type": {
       "4room": 39,
       "5room": 52
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 767500,
+        "psf": 586,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15261,6 +19476,13 @@
       "4room": 62,
       "5room": 20
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 830000,
+        "psf": 632,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15286,6 +19508,13 @@
       "4room": 52,
       "5room": 20
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 604444,
+        "psf": 556,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15309,6 +19538,13 @@
     "total_dwelling_units": 78,
     "sold_units_by_type": {
       "exec": 78
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 947500,
+        "psf": 624,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -15335,6 +19571,18 @@
       "4room": 39,
       "5room": 52
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 550,
+        "sales": 2
+      },
+      "5room": {
+        "price": 790000,
+        "psf": 597,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15359,6 +19607,18 @@
     "sold_units_by_type": {
       "4room": 73,
       "5room": 46
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 520,
+        "sales": 5
+      },
+      "5room": {
+        "price": 790000,
+        "psf": 612,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -15385,6 +19645,18 @@
       "4room": 60,
       "5room": 46
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 520,
+        "sales": 1
+      },
+      "5room": {
+        "price": 785000,
+        "psf": 608,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15409,6 +19681,13 @@
     "sold_units_by_type": {
       "4room": 52,
       "5room": 26
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 534,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -15435,6 +19714,18 @@
       "4room": 32,
       "5room": 46
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 560000,
+        "psf": 505,
+        "sales": 1
+      },
+      "5room": {
+        "price": 738000,
+        "psf": 571,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15459,6 +19750,18 @@
     "sold_units_by_type": {
       "4room": 32,
       "5room": 46
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 602000,
+        "psf": 559,
+        "sales": 2
+      },
+      "5room": {
+        "price": 771000,
+        "psf": 592,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -15485,6 +19788,18 @@
       "4room": 56,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 598000,
+        "psf": 550,
+        "sales": 1
+      },
+      "5room": {
+        "price": 840000,
+        "psf": 645,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15510,6 +19825,7 @@
       "4room": 45,
       "5room": 60
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15534,6 +19850,13 @@
     "sold_units_by_type": {
       "4room": 90,
       "5room": 24
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 561,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15560,6 +19883,18 @@
       "4room": 48,
       "5room": 54
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 594166,
+        "psf": 547,
+        "sales": 4
+      },
+      "5room": {
+        "price": 771444,
+        "psf": 592,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15585,6 +19920,18 @@
       "4room": 75,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 611500,
+        "psf": 562,
+        "sales": 4
+      },
+      "5room": {
+        "price": 775944,
+        "psf": 596,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15608,6 +19955,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 695000,
+        "psf": 559,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -15633,6 +19987,13 @@
     "sold_units_by_type": {
       "5room": 84
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 730000,
+        "psf": 587,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15656,6 +20017,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "5room": 84
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 710000,
+        "psf": 574,
+        "sales": 4
+      }
     },
     "nearest_stations": [
       {
@@ -15681,6 +20049,13 @@
     "sold_units_by_type": {
       "5room": 84
     },
+    "resale_by_type": {
+      "5room": {
+        "price": 736444,
+        "psf": 592,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -15704,6 +20079,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 819000,
+        "psf": 555,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15729,6 +20111,13 @@
     "sold_units_by_type": {
       "exec": 84
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 865000,
+        "psf": 587,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -15753,6 +20142,13 @@
     "sold_units_by_type": {
       "exec": 84
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 861500,
+        "psf": 584,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -15776,6 +20172,13 @@
     "total_dwelling_units": 86,
     "sold_units_by_type": {
       "5room": 86
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 690888,
+        "psf": 553,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -15802,6 +20205,18 @@
       "4room": 56,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 575000,
+        "psf": 529,
+        "sales": 1
+      },
+      "5room": {
+        "price": 750888,
+        "psf": 577,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -15826,6 +20241,18 @@
     "sold_units_by_type": {
       "4room": 48,
       "5room": 54
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 593000,
+        "psf": 550,
+        "sales": 4
+      },
+      "5room": {
+        "price": 778444,
+        "psf": 598,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -15852,6 +20279,18 @@
       "4room": 116,
       "5room": 24
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 611000,
+        "psf": 565,
+        "sales": 2
+      },
+      "5room": {
+        "price": 780000,
+        "psf": 599,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -15875,6 +20314,13 @@
     "total_dwelling_units": 86,
     "sold_units_by_type": {
       "5room": 86
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 680000,
+        "psf": 549,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -15900,6 +20346,13 @@
     "sold_units_by_type": {
       "exec": 84
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 840000,
+        "psf": 570,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -15924,6 +20377,7 @@
     "sold_units_by_type": {
       "4room": 108
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -15947,6 +20401,13 @@
     "total_dwelling_units": 108,
     "sold_units_by_type": {
       "4room": 108
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 585000,
+        "psf": 594,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -15973,6 +20434,13 @@
       "4room": 112,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 618888,
+        "psf": 569,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -15996,6 +20464,13 @@
     "total_dwelling_units": 86,
     "sold_units_by_type": {
       "5room": 86
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 670088,
+        "psf": 537,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -16021,6 +20496,13 @@
     "sold_units_by_type": {
       "exec": 84
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 855000,
+        "psf": 580,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16044,6 +20526,13 @@
     "total_dwelling_units": 86,
     "sold_units_by_type": {
       "5room": 86
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 755000,
+        "psf": 610,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -16069,6 +20558,13 @@
     "sold_units_by_type": {
       "exec": 84
     },
+    "resale_by_type": {
+      "exec": {
+        "price": 848000,
+        "psf": 575,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16092,6 +20588,13 @@
     "total_dwelling_units": 84,
     "sold_units_by_type": {
       "exec": 84
+    },
+    "resale_by_type": {
+      "exec": {
+        "price": 888888,
+        "psf": 603,
+        "sales": 3
+      }
     },
     "nearest_stations": [
       {
@@ -16118,6 +20621,18 @@
       "4room": 56,
       "5room": 28
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 593500,
+        "psf": 551,
+        "sales": 4
+      },
+      "5room": {
+        "price": 730000,
+        "psf": 560,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "hougang",
@@ -16142,6 +20657,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 567500,
+        "psf": 586,
+        "sales": 2
+      },
+      "5room": {
+        "price": 670000,
+        "psf": 566,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -16168,6 +20695,13 @@
       "4room": 60,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 588,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16192,6 +20726,18 @@
     "sold_units_by_type": {
       "4room": 47,
       "5room": 45
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 609000,
+        "psf": 629,
+        "sales": 1
+      },
+      "5room": {
+        "price": 656250,
+        "psf": 554,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -16218,6 +20764,18 @@
       "4room": 60,
       "5room": 60
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 565000,
+        "psf": 583,
+        "sales": 1
+      },
+      "5room": {
+        "price": 660500,
+        "psf": 558,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16243,6 +20801,18 @@
       "4room": 56,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 588000,
+        "psf": 607,
+        "sales": 3
+      },
+      "5room": {
+        "price": 640000,
+        "psf": 541,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16266,6 +20836,13 @@
     "total_dwelling_units": 112,
     "sold_units_by_type": {
       "4room": 112
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 558000,
+        "psf": 610,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -16292,6 +20869,18 @@
       "4room": 44,
       "5room": 42
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 620000,
+        "psf": 640,
+        "sales": 1
+      },
+      "5room": {
+        "price": 630000,
+        "psf": 532,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16315,6 +20904,13 @@
     "total_dwelling_units": 115,
     "sold_units_by_type": {
       "4room": 115
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 601,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -16341,6 +20937,18 @@
       "4room": 47,
       "5room": 45
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 595000,
+        "psf": 614,
+        "sales": 1
+      },
+      "5room": {
+        "price": 585000,
+        "psf": 494,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16365,6 +20973,18 @@
     "sold_units_by_type": {
       "4room": 60,
       "5room": 32
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 579444,
+        "psf": 598,
+        "sales": 2
+      },
+      "5room": {
+        "price": 675000,
+        "psf": 570,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -16391,6 +21011,13 @@
       "4room": 60,
       "5room": 32
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 568000,
+        "psf": 586,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16415,6 +21042,13 @@
     "sold_units_by_type": {
       "4room": 64,
       "5room": 34
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 568,
+        "sales": 1
+      }
     },
     "nearest_stations": [
       {
@@ -16441,6 +21075,18 @@
       "4room": 32,
       "5room": 48
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 610000,
+        "psf": 630,
+        "sales": 1
+      },
+      "5room": {
+        "price": 634500,
+        "psf": 536,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16465,6 +21111,13 @@
     "sold_units_by_type": {
       "4room": 104
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 517500,
+        "psf": 566,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16488,6 +21141,13 @@
     "total_dwelling_units": 104,
     "sold_units_by_type": {
       "5room": 104
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 637500,
+        "psf": 538,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -16514,6 +21174,18 @@
       "4room": 68,
       "5room": 36
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 550000,
+        "psf": 568,
+        "sales": 1
+      },
+      "5room": {
+        "price": 650000,
+        "psf": 549,
+        "sales": 1
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16537,6 +21209,13 @@
     "total_dwelling_units": 104,
     "sold_units_by_type": {
       "5room": 104
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 682000,
+        "psf": 576,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -16562,6 +21241,13 @@
     "sold_units_by_type": {
       "4room": 102
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 570000,
+        "psf": 623,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16585,6 +21271,13 @@
     "total_dwelling_units": 104,
     "sold_units_by_type": {
       "5room": 104
+    },
+    "resale_by_type": {
+      "5room": {
+        "price": 625000,
+        "psf": 528,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -16611,6 +21304,18 @@
       "2room": 70,
       "3room": 70
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 365000,
+        "psf": 721,
+        "sales": 7
+      },
+      "3room": {
+        "price": 507750,
+        "psf": 704,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16635,6 +21340,18 @@
     "sold_units_by_type": {
       "2room": 70,
       "3room": 70
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 372000,
+        "psf": 735,
+        "sales": 5
+      },
+      "3room": {
+        "price": 518000,
+        "psf": 718,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -16662,6 +21379,7 @@
       "1room": 150,
       "2room": 45
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16688,6 +21406,7 @@
       "1room": 150,
       "2room": 45
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16711,6 +21430,13 @@
     "total_dwelling_units": 131,
     "sold_units_by_type": {
       "4room": 131
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 647500,
+        "psf": 649,
+        "sales": 12
+      }
     },
     "nearest_stations": [
       {
@@ -16737,6 +21463,18 @@
       "2room": 128,
       "3room": 80
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 375000,
+        "psf": 741,
+        "sales": 10
+      },
+      "3room": {
+        "price": 520000,
+        "psf": 710,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16762,6 +21500,18 @@
       "3room": 33,
       "4room": 100
     },
+    "resale_by_type": {
+      "3room": {
+        "price": 500000,
+        "psf": 683,
+        "sales": 1
+      },
+      "4room": {
+        "price": 653000,
+        "psf": 659,
+        "sales": 7
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16785,6 +21535,13 @@
     "total_dwelling_units": 75,
     "sold_units_by_type": {
       "4room": 75
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 655444,
+        "psf": 655,
+        "sales": 6
+      }
     },
     "nearest_stations": [
       {
@@ -16810,6 +21567,13 @@
     "sold_units_by_type": {
       "4room": 76
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 668000,
+        "psf": 667,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "fernvale",
@@ -16833,6 +21597,13 @@
     "total_dwelling_units": 76,
     "sold_units_by_type": {
       "4room": 76
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 640000,
+        "psf": 639,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -16859,6 +21630,23 @@
       "2room": 119,
       "3room": 26,
       "4room": 43
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 376500,
+        "psf": 744,
+        "sales": 8
+      },
+      "3room": {
+        "price": 519000,
+        "psf": 709,
+        "sales": 4
+      },
+      "4room": {
+        "price": 662000,
+        "psf": 661,
+        "sales": 5
+      }
     },
     "nearest_stations": [
       {
@@ -16904,6 +21692,23 @@
       "3room": 30,
       "4room": 75
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 397500,
+        "psf": 786,
+        "sales": 8
+      },
+      "3room": {
+        "price": 512500,
+        "psf": 700,
+        "sales": 2
+      },
+      "4room": {
+        "price": 650000,
+        "psf": 649,
+        "sales": 9
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16948,6 +21753,23 @@
       "3room": 30,
       "4room": 75
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 360000,
+        "psf": 807,
+        "sales": 3
+      },
+      "3room": {
+        "price": 520000,
+        "psf": 710,
+        "sales": 2
+      },
+      "4room": {
+        "price": 642000,
+        "psf": 641,
+        "sales": 5
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -16983,6 +21805,23 @@
       "3room": 30,
       "4room": 99
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 361944,
+        "psf": 885,
+        "sales": 2
+      },
+      "3room": {
+        "price": 508000,
+        "psf": 694,
+        "sales": 2
+      },
+      "4room": {
+        "price": 650000,
+        "psf": 649,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17017,6 +21856,23 @@
       "2room": 84,
       "3room": 27,
       "4room": 42
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 385000,
+        "psf": 774,
+        "sales": 4
+      },
+      "3room": {
+        "price": 513000,
+        "psf": 691,
+        "sales": 5
+      },
+      "4room": {
+        "price": 668888,
+        "psf": 668,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {
@@ -17060,6 +21916,18 @@
     "sold_units_by_type": {
       "2room": 126,
       "3room": 28
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 382500,
+        "psf": 771,
+        "sales": 14
+      },
+      "3room": {
+        "price": 525278,
+        "psf": 707,
+        "sales": 8
+      }
     },
     "nearest_stations": [
       {
@@ -17105,6 +21973,23 @@
       "3room": 28,
       "4room": 41
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 372500,
+        "psf": 809,
+        "sales": 8
+      },
+      "3room": {
+        "price": 539000,
+        "psf": 726,
+        "sales": 6
+      },
+      "4room": {
+        "price": 675888,
+        "psf": 675,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17149,6 +22034,23 @@
       "3room": 14,
       "4room": 56
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 377944,
+        "psf": 767,
+        "sales": 6
+      },
+      "3room": {
+        "price": 541600,
+        "psf": 729,
+        "sales": 2
+      },
+      "4room": {
+        "price": 660944,
+        "psf": 660,
+        "sales": 14
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17190,6 +22092,13 @@
     "total_dwelling_units": 111,
     "sold_units_by_type": {
       "4room": 111
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 661944,
+        "psf": 661,
+        "sales": 28
+      }
     },
     "nearest_stations": [
       {
@@ -17234,6 +22143,18 @@
       "2room": 90,
       "3room": 30
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 384000,
+        "psf": 762,
+        "sales": 6
+      },
+      "3room": {
+        "price": 545000,
+        "psf": 745,
+        "sales": 3
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17276,6 +22197,18 @@
     "sold_units_by_type": {
       "2room": 90,
       "3room": 30
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 368000,
+        "psf": 810,
+        "sales": 7
+      },
+      "3room": {
+        "price": 530000,
+        "psf": 724,
+        "sales": 2
+      }
     },
     "nearest_stations": [
       {
@@ -17320,6 +22253,18 @@
       "2room": 105,
       "3room": 30
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 418000,
+        "psf": 826,
+        "sales": 1
+      },
+      "3room": {
+        "price": 538000,
+        "psf": 735,
+        "sales": 2
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17361,6 +22306,13 @@
     "total_dwelling_units": 119,
     "sold_units_by_type": {
       "4room": 119
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 635000,
+        "psf": 638,
+        "sales": 14
+      }
     },
     "nearest_stations": [
       {
@@ -17404,6 +22356,13 @@
     "sold_units_by_type": {
       "4room": 120
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 670000,
+        "psf": 669,
+        "sales": 19
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17445,6 +22404,13 @@
     "total_dwelling_units": 104,
     "sold_units_by_type": {
       "4room": 104
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 630000,
+        "psf": 636,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -17489,6 +22455,18 @@
       "4room": 82,
       "5room": 56
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 640944,
+        "psf": 640,
+        "sales": 12
+      },
+      "5room": {
+        "price": 794000,
+        "psf": 653,
+        "sales": 4
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17532,6 +22510,18 @@
       "4room": 60,
       "5room": 104
     },
+    "resale_by_type": {
+      "4room": {
+        "price": 666000,
+        "psf": 665,
+        "sales": 3
+      },
+      "5room": {
+        "price": 805000,
+        "psf": 662,
+        "sales": 13
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17574,6 +22564,18 @@
     "sold_units_by_type": {
       "4room": 90,
       "5room": 75
+    },
+    "resale_by_type": {
+      "4room": {
+        "price": 660000,
+        "psf": 659,
+        "sales": 7
+      },
+      "5room": {
+        "price": 775000,
+        "psf": 633,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -17619,6 +22621,23 @@
       "3room": 33,
       "4room": 50
     },
+    "resale_by_type": {
+      "2room": {
+        "price": 386000,
+        "psf": 763,
+        "sales": 9
+      },
+      "3room": {
+        "price": 510000,
+        "psf": 697,
+        "sales": 1
+      },
+      "4room": {
+        "price": 693500,
+        "psf": 690,
+        "sales": 8
+      }
+    },
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17653,6 +22672,23 @@
       "2room": 96,
       "3room": 31,
       "4room": 47
+    },
+    "resale_by_type": {
+      "2room": {
+        "price": 375000,
+        "psf": 741,
+        "sales": 5
+      },
+      "3room": {
+        "price": 541500,
+        "psf": 740,
+        "sales": 4
+      },
+      "4room": {
+        "price": 640000,
+        "psf": 639,
+        "sales": 7
+      }
     },
     "nearest_stations": [
       {
@@ -17689,6 +22725,7 @@
       "1room": 136,
       "2room": 170
     },
+    "resale_by_type": {},
     "nearest_stations": [
       {
         "id": "tongkang",
@@ -17731,6 +22768,18 @@
     "sold_units_by_type": {
       "3room": 31,
       "4room": 95
+    },
+    "resale_by_type": {
+      "3room": {
+        "price": 525000,
+        "psf": 717,
+        "sales": 1
+      },
+      "4room": {
+        "price": 688000,
+        "psf": 680,
+        "sales": 9
+      }
     },
     "nearest_stations": [
       {

@@ -13,8 +13,8 @@ export const SOLD_FLAT_TYPES: FlatTypeDef[] = [
   { key: "4room", label: "4-Room" },
   { key: "5room", label: "5-Room" },
   { key: "exec", label: "Executive" },
-  { key: "multigen", label: "Multi-Generation" },
-  { key: "studio_apartment", label: "Studio Apartment" },
+  { key: "multigen", label: "Multi-Gen" },
+  { key: "studio_apartment", label: "Studio Apt" },
 ];
 
 export const RENTAL_FLAT_TYPES: FlatTypeDef[] = [
@@ -27,9 +27,9 @@ export const RENTAL_FLAT_TYPES: FlatTypeDef[] = [
 export function orderedUnits(
   counts: FlatTypeCounts | undefined,
   order: FlatTypeDef[],
-): { label: string; count: number }[] {
+): { key: string; label: string; count: number }[] {
   if (!counts) return [];
   return order
     .filter((t) => (counts[t.key] ?? 0) > 0)
-    .map((t) => ({ label: t.label, count: counts[t.key] }));
+    .map((t) => ({ key: t.key, label: t.label, count: counts[t.key] }));
 }

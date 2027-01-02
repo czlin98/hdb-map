@@ -43,6 +43,7 @@ def to_detail_entry(rec: dict) -> dict:
     }
     if rec["rental_units_by_type"]:
         entry["rental_units_by_type"] = rec["rental_units_by_type"]
+    entry["resale_by_type"] = rec["resale_by_type"]
     entry["nearest_stations"] = rec["nearest_stations"]
     return entry
 

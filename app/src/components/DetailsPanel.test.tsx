@@ -49,9 +49,44 @@ test("DetailsContent renders header, fields, and Sold/Rental groups", () => {
     screen.getByRole("heading", { name: "123 ANG MO KIO AVENUE 3 560123" }),
   ).toBeInTheDocument();
   expect(screen.getByText("1978")).toBeInTheDocument();
-  expect(screen.getByText("Sold")).toBeInTheDocument();
-  expect(screen.getByText(/3-Room/)).toBeInTheDocument();
-  expect(screen.getByText("Rental")).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "Sold" })).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "Rental" })).toBeInTheDocument();
+});
+
+// Each row's cells as text, the header row first.
+function tableRows(name: string) {
+  return within(screen.getByRole("table", { name }))
+    .getAllByRole("row")
+    .map((row) => Array.from(row.children, (cell) => cell.textContent));
+}
+
+test("the Sold table prices each flat type, with dashes and 0 for a type without a sale", () => {
+  render(<DetailsContent detail={sampleShard["123-ang-mo-kio-ave-3"]} />);
+  expect(tableRows("Sold")).toEqual([
+    ["Flat type", "Units", "Resale", "$ psf", "Sales"],
+    ["3-Room", "40", "$418k", "569", "10"],
+    ["4-Room", "60", "–", "–", "0"],
+  ]);
+  expect(screen.getByText("Median resale prices over the last 24 months")).toBeInTheDocument();
+});
+
+test("the Rental table has units only", () => {
+  render(<DetailsContent detail={sampleShard["123-ang-mo-kio-ave-3"]} />);
+  expect(tableRows("Rental")).toEqual([
+    ["Flat type", "Units"],
+    ["1-Room", "20"],
+  ]);
+});
+
+test("a rental-only block has no Sold table and no resale note", () => {
+  const detail = {
+    ...sampleShard["123-ang-mo-kio-ave-3"],
+    sold_units_by_type: {},
+    resale_by_type: {},
+  };
+  render(<DetailsContent detail={detail} />);
+  expect(screen.queryByRole("table", { name: "Sold" })).not.toBeInTheDocument();
+  expect(screen.queryByText(/Median resale prices/)).not.toBeInTheDocument();
 });
 
 test("DetailsContent omits the Rental group when there is no rental", () => {
